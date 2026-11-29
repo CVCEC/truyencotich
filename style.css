@@ -326,3 +326,45 @@ img, svg { -webkit-user-drag: none; user-select: none; -webkit-user-select: none
 .terms-box hr { border: 0; border-top: 1px solid var(--line); margin: 12px 0; }
 .print-only { display: none; }
 @media print { body > *:not(.print-only) { display: none !important; } body::before { display: none; } .print-only { display: block; padding: 40px; font-size: 18px; text-align: center; } }
+
+/* ── song ngữ (29-11-2026): ngôn ngữ theo bộ mẫu (TTV.ngonNgu); body.lang-en = chế độ English ── */
+.en-toggle { display: inline-flex; align-items: center; gap: 2px; letter-spacing: .02em; }
+.en-toggle[hidden] { display: none; }
+.en-toggle .en-chu { font-weight: 800; }
+.panel-head .sub { margin-top: 4px; color: var(--muted); font-weight: 700; }
+body.lang-en .tx-vi { display: none; }
+body.lang-en .terms-box h2 .tx-en { color: inherit; font-weight: 900; }
+body.lang-en .terms-box p.tx-en { font-size: .95rem; color: var(--ink); }
+
+/* vùng chạm tối thiểu 44px (quy tắc 11) */
+.icon-btn { width: 44px; height: 44px; }
+.en-toggle { height: 44px; }
+.nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.steps a { min-height: 44px; }
+.btn.small { min-height: 44px; }
+.filters button, .wchip, .starters button { min-height: 44px; }
+.pop .x { width: 44px; height: 44px; right: 4px; top: 4px; }
+.pop .w-big { padding-right: 40px; }
+.dots { gap: 0; }
+.dots button { width: 44px; height: 44px; border: 0; background: none; position: relative; }
+/* điện thoại: chấm trang chỉ để xem tiến độ (nút mũi tên và vuốt để lật trang) */
+@media (max-width: 560px) { .dots button { width: 20px; height: 24px; pointer-events: none; } }
+.dots button::before { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; border: 2px solid var(--wood); background: var(--card); box-sizing: border-box; }
+.dots button[aria-current="true"] { background: none; transform: none; }
+.dots button[aria-current="true"]::before { background: var(--wood); transform: scale(1.2); }
+.dots button.seen { background: none; }
+.dots button.seen::before { background: var(--straw-l); }
+.dots button.seen[aria-current="true"]::before { background: var(--wood); }
+
+/* điện thoại 390px: không tràn ngang, chữ dài tiếng Anh xuống dòng gọn */
+body { overflow-x: clip; }
+@media (max-width: 480px) {
+  .tools { gap: 4px; }
+  .pill { padding: 6px 10px; }
+  .en-toggle { padding: 0 10px; }
+  .panel-foot .btn { flex: 1 1 auto; min-width: 0; }
+  .feel button { min-width: 0; flex: 1 1 calc(33% - 10px); }
+  .today-btn small { white-space: normal; }
+  .book-ctrl { gap: 8px; }
+}
+@media (max-width: 360px) { .en-toggle .en-chu { display: none; } }
