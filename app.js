@@ -389,12 +389,25 @@
       ${p < n + 1 ? `<button class="corner" data-act="next" aria-label="${T('Lật trang', 'Turn the page')}"></button>` : ''}</article>`;
   }
   const chip = (t, w) => `<button type="button" class="wchip w-open${S.words[t.id + '|' + w] ? ' got' : ''}" data-w="${esc(w)}" lang="vi">${S.words[t.id + '|' + w] ? ICON.check : ''}${esc(w)}</button>`;
+  /* điện thoại (≤ 560px): chấm trang chỉ để xem tiến độ (lật bằng nút mũi tên hoặc vuốt), nên vẽ bằng <span>, ẩn với trình đọc màn hình
+     (số trang đã có ở "Trang p/n"); màn rộng: chấm là nút 44×44 để nhảy trang. */
+  const dotsHep = window.matchMedia ? window.matchMedia('(max-width: 560px)') : null;
+  let dotsT = null;
   function drawDots(t) {
     const d = document.getElementById('dots'); if (!d) return;
+    dotsT = t;
     const seen = (S.prog[t.id] && S.prog[t.id].seen) || 0;
-    d.innerHTML = Array.from({ length: lastPage(t) + 1 }, (_, i) => `<button data-act="goto-page" data-p="${i}" aria-label="${i === 0 ? T('Bìa', 'Cover') : i > t.pages.length ? T('Trang cuối', 'Last page') : T('Trang ', 'Page ') + i}" ${i === cur.page ? 'aria-current="true"' : ''} class="${i <= seen ? 'seen' : ''}"></button>`).join('');
+    const hep = !!(dotsHep && dotsHep.matches);
+    if (hep) d.setAttribute('aria-hidden', 'true'); else d.removeAttribute('aria-hidden');
+    d.innerHTML = Array.from({ length: lastPage(t) + 1 }, (_, i) => hep
+      ? `<span class="${[i <= seen ? 'seen' : '', i === cur.page ? 'cur' : ''].join(' ').trim()}"></span>`
+      : `<button data-act="goto-page" data-p="${i}" aria-label="${i === 0 ? T('Bìa', 'Cover') : i > t.pages.length ? T('Trang cuối', 'Last page') : T('Trang ', 'Page ') + i}" ${i === cur.page ? 'aria-current="true"' : ''} class="${i <= seen ? 'seen' : ''}"></button>`).join('');
     const prev = document.querySelector('[data-act="prev"]'), next = document.querySelector('.book-ctrl [data-act="next"]');
     if (prev) prev.disabled = cur.page === 0; if (next) next.disabled = cur.page >= lastPage(t);
+  }
+  if (dotsHep) {
+    const veLaiDots = () => { if (dotsT && cur && document.getElementById('dots')) drawDots(dotsT); };
+    if (dotsHep.addEventListener) dotsHep.addEventListener('change', veLaiDots); else if (dotsHep.addListener) dotsHep.addListener(veLaiDots);
   }
   let turning = false;
   function turn(t, to) {
