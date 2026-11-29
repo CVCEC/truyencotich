@@ -46,6 +46,7 @@ p { margin: 0; }
 .tools { display: flex; gap: 6px; align-items: center; flex: none; }
 .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--straw-l); font-weight: 900; font-variant-numeric: tabular-nums; text-decoration: none; }
 .pill svg { width: 20px; height: 20px; }
+.pill { min-height: 44px; }  /* ô sao: vùng chạm ≥ 44px (quy tắc 11) */
 .icon-btn { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--line); background: var(--card); display: grid; place-items: center; }
 .icon-btn svg { width: 20px; height: 20px; }
 .en-toggle { height: 40px; min-width: 44px; padding: 0 10px; border-radius: 999px; border: 2px solid var(--line); background: var(--card); font-weight: 900; font-size: 0.85rem; letter-spacing: .06em; color: var(--muted); }
@@ -57,7 +58,7 @@ p { margin: 0; }
 }
 main { padding-block: 22px 40px; min-height: 60vh; }
 .foot { padding-block: 26px 0; text-align: center; color: var(--muted); font-size: var(--step--1); }
-.foot a { font-weight: 800; }
+.foot a { font-weight: 800; display: inline-flex; align-items: center; min-height: 44px; }
 
 /* ── nút, chữ phụ ── */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 20px; border-radius: 999px; border: 2px solid var(--ink); background: var(--card); font-weight: 900; text-decoration: none; box-shadow: 0 3px 0 var(--ink); transition: transform .08s; text-align: center; }
@@ -347,9 +348,12 @@ body.lang-en .terms-box p.tx-en { font-size: .95rem; color: var(--ink); }
 .pop .w-big { padding-right: 40px; }
 .dots { gap: 0; }
 .dots button { width: 44px; height: 44px; border: 0; background: none; position: relative; }
-/* điện thoại: chấm trang chỉ để xem tiến độ (nút mũi tên và vuốt để lật trang) */
-@media (max-width: 560px) { .dots button { width: 20px; height: 24px; pointer-events: none; } }
-.dots button::before { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; border: 2px solid var(--wood); background: var(--card); box-sizing: border-box; }
+/* điện thoại: chấm trang chỉ để xem tiến độ (nút mũi tên và vuốt để lật trang), vẽ bằng <span> aria-hidden (app.js drawDots) */
+.dots > span { display: block; width: 20px; height: 24px; position: relative; pointer-events: none; }
+.dots > span.cur::before { background: var(--wood); transform: scale(1.2); }
+.dots > span.seen::before { background: var(--straw-l); }
+.dots > span.seen.cur::before { background: var(--wood); }
+.dots button::before, .dots > span::before { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; border: 2px solid var(--wood); background: var(--card); box-sizing: border-box; }
 .dots button[aria-current="true"] { background: none; transform: none; }
 .dots button[aria-current="true"]::before { background: var(--wood); transform: scale(1.2); }
 .dots button.seen { background: none; }
