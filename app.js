@@ -1,5 +1,5 @@
 /* Trâu Con Kể Chuyện — ứng dụng (không cần thư viện ngoài)
-   Trang: #trang-dau · #ba-muoi-ngay · #so-tu · #huong-dan · #t01 … #t30 (thêm -doc, -xep… để mở thẳng một phần)
+   Trang: #trang-dau · #ba-muoi-ngay · #so-tu · #t01 … #t30 (thêm -doc, -xep… để mở thẳng một phần)
    Song ngữ (29-11-2026): ngôn ngữ giao diện do bộ mẫu quyết định (TTV.ngonNgu(): "vi" | "en").
    Chế độ English: mọi lời hướng dẫn, nút, thông báo là tiếng Anh; lời truyện, từ cần nhớ, câu hỏi về truyện giữ tiếng Việt (lang="vi"). */
 (function () {
@@ -184,7 +184,6 @@
     'nav-home': ['Trang đầu', 'Home'],
     'nav-30': ['30 ngày kể chuyện', '30 days of stories'],
     'nav-words': ['Sổ từ của em', 'My word book'],
-    'nav-guide': ['Bố mẹ, thầy cô', 'Parents & teachers'],
     'stars-title': ['Ngôi sao các bạn đã có', 'Stars you have earned'],
     'terms-title': ['Lưu ý về sử dụng tài liệu', 'Terms of use'],
     'foot-back': ['‹ Về Trường Tiếng Việt Của Em', '‹ Back to Trường Tiếng Việt Của Em'],
@@ -227,7 +226,7 @@
           <p class="lead">${T('Chào các bạn! Mình là Trâu Con. Mỗi ngày mình kể cho các bạn nghe một câu chuyện cổ tích Việt Nam nhé!', 'Hi! I\'m Little Buffalo (Trâu Con). Every day I tell you one Vietnamese folk tale, then we play and think about it together. The stories are in Vietnamese; the instructions are in English.')}</p>
           <div class="row">
             <a class="btn primary today-btn" href="#t${pad(td.id)}"><span><small>${T(`Truyện hôm nay · Ngày ${td.id}`, `Today's story · Day ${td.id}`)}</small>${VI(esc(td.title))}</span>${ICON.right}</a>
-            <a class="btn ghost" href="#huong-dan">${T('Dành cho bố mẹ, thầy cô', 'For parents & teachers')}</a>
+            <a class="ttv-nut-phu ttv-nut-nho so-tay" href="https://vietclass.cvcec.org/guide-book/#goc-cotich" data-ttv-so-tay="cotich">${T('Sổ tay hướng dẫn', 'Guide book')}</a>
           </div>
           <div class="progress"><div class="bar" role="progressbar" aria-label="${T('Số truyện đã xong', 'Stories finished')}" aria-valuemin="0" aria-valuemax="30" aria-valuenow="${done}"><i style="width:${(done / ALL.length) * 100}%"></i></div><b>${done}/${ALL.length} ${T('truyện', 'stories')}</b><span class="muted">· ${totalStars()} ${T('sao', 'stars')}</span></div>
         </div>
@@ -238,11 +237,6 @@
           ${[['all', 'Tất cả', 'All'], ['Cổ tích', 'Cổ tích', 'Folk tales'], ['Truyền thuyết', 'Truyền thuyết', 'Legends'], ['Ngụ ngôn', 'Ngụ ngôn', 'Fables']].map(([k, l, le]) => `<button type="button" data-act="filter" data-k="${k}" aria-pressed="${filter === k}">${T(l, le)}</button>`).join('')}
         </div>
         <div class="grid" style="margin-top:16px">${ALL.filter((t) => filter === 'all' || t.genre === filter).map((t) => card(t, td)).join('')}</div>
-      </section>
-      <section class="section card guide-teaser">
-        <img src="${IMG('wave')}" alt="">
-        <div><h2 style="font-size:var(--step-1)">${T('Mỗi ngày khoảng 20 phút', 'About 20 minutes a day')}</h2><p class="muted">${T('Gặp nhân vật → đọc sách lật → thông điệp → bốn trò chơi → viết suy ngẫm. Tiến độ được lưu trên máy của các bạn.', 'Meet the characters → read the flip book → the message → four games → write a reflection. Your progress is saved on this device.')}</p></div>
-        <a class="btn small" href="#huong-dan">${T('Xem hướng dẫn', 'How it works')}</a>
       </section>`;
     if (window.TTV && window.TTV.trangTriCanh) window.TTV.trangTriCanh();
     if (scrollToGrid) document.getElementById('luoi').scrollIntoView();
@@ -264,44 +258,7 @@
       <div class="section"><a class="btn" href="#ba-muoi-ngay">${ICON.left} ${T('Về 30 ngày kể chuyện', 'Back to 30 days of stories')}</a></div>`;
   }
 
-  /* ════════ HƯỚNG DẪN ════════ */
-  function viewGuide() {
-    const vi = `
-      <div class="section-head"><h1 style="font-size:var(--step-3)">Dành cho bố mẹ và thầy cô</h1></div>
-      <div class="guide">
-        <div class="card"><h3>Mỗi ngày một truyện, khoảng 20 phút</h3><ol>
-          <li><b>Nhân vật</b>: xem tranh bìa, làm quen các nhân vật. Hỏi con: “Con đoán truyện sẽ kể chuyện gì?”</li>
-          <li><b>Đọc truyện</b>: sách lật từng trang. Chữ tô vàng là <b>từ cần nhớ</b>; chạm vào để xem nghĩa, nghe đọc và cất vào Sổ từ. Nút “Nghe đọc” đọc to cả trang.</li>
-          <li><b>Thông điệp</b>: lời nhắn nhủ của câu chuyện (có câu tục ngữ liên quan nếu có).</li>
-          <li><b>Xếp tranh</b>: xếp tranh đúng thứ tự, sau đó con nhìn tranh <b>kể lại</b> bằng lời của mình. Đây là phần luyện nói quan trọng nhất.</li>
-          <li><b>Đố từ</b> và <b>Điền từ</b>: ôn từ cần nhớ trong truyện.</li>
-          <li><b>Tình huống</b>: câu hỏi trắc nghiệm về cách các nhân vật hành xử, và “nếu là con, con sẽ làm gì?”.</li>
-          <li><b>Suy ngẫm</b>: chọn cảm xúc và viết vài câu. Bấm “Sao chép” để gửi bài cho thầy cô qua tin nhắn.</li>
-        </ol></div>
-        <div class="card"><h3>Ngôi sao và tiến độ</h3><p>Mỗi truyện có 6 ngôi sao. Truyện hôm nay là truyện đầu tiên chưa đủ sao. Các truyện đều mở sẵn để thầy cô chọn truyện theo bài học. Tiến độ lưu trên trình duyệt của từng máy, không cần đăng nhập; đổi máy hoặc xoá dữ liệu trình duyệt thì bắt đầu lại.</p></div>
-        <div class="card"><h3>Gợi ý tiếng Anh</h3><p>Chọn <b>EN · English</b> (nút ở góc trên, hoặc nút EN của cổng) để chuyển toàn bộ lời hướng dẫn sang tiếng Anh; lời truyện, từ cần nhớ và câu hỏi về truyện vẫn giữ tiếng Việt. Nghĩa tiếng Anh của từ cần nhớ luôn có khi chạm vào từ.</p></div>
-        <div class="card"><h3>Về nội dung</h3><p>Ba mươi truyện cổ tích, truyền thuyết và ngụ ngôn dân gian Việt Nam được Trường Tiếng Việt Của Em kể lại ngắn gọn cho trẻ 5–12 tuổi. Một số chi tiết đáng sợ trong bản gốc được kể nhẹ nhàng hơn. Bố mẹ có thể kể thêm bản đầy đủ khi con lớn hơn.</p></div>
-      </div>
-      <div class="section"><a class="btn primary" href="#t${pad(todayStory().id)}">Bắt đầu truyện hôm nay ${ICON.right}</a></div>`;
-    const en = `
-      <div class="section-head"><h1 style="font-size:var(--step-3)">For parents and teachers</h1></div>
-      <div class="guide">
-        <div class="card"><h3>One story a day, about 20 minutes</h3><ol>
-          <li><b>Characters</b>: look at the cover picture and meet the characters. Ask: “What do you think the story will be about?”</li>
-          <li><b>Read</b>: a flip book, one page at a time. Yellow words are <b>words to remember</b>; tap one to see its meaning, hear it and save it to the word book. The “Listen to this page” button reads the whole page aloud in Vietnamese.</li>
-          <li><b>Message</b>: what the story teaches (with a related Vietnamese saying when there is one).</li>
-          <li><b>Order</b>: put the pictures in the right order, then look at them and <b>retell</b> the story in your own words. This is the most important speaking practice.</li>
-          <li><b>Word quiz</b> and <b>Fill in</b>: review the words to remember from the story.</li>
-          <li><b>Situations</b>: multiple-choice questions about how the characters behave, and “what would you do?”.</li>
-          <li><b>Reflect</b>: choose a feeling and write a few sentences. Press “Copy” to send the writing to your teacher by message.</li>
-        </ol></div>
-        <div class="card"><h3>Stars and progress</h3><p>Each story has 6 stars. Today's story is the first story that does not have all its stars yet. All stories are open, so teachers can choose one to match a lesson. Progress is saved in the browser on each device, with no sign-in needed; on a new device, or after clearing browser data, you start again.</p></div>
-        <div class="card"><h3>English help</h3><p>With <b>EN · English</b> selected (the button at the top, or the portal's EN button), all instructions are in English, while the story text, words to remember and questions about the story stay in Vietnamese, because they are what you are learning. Every word to remember shows its English meaning when you tap it.</p></div>
-        <div class="card"><h3>About the stories</h3><p>Thirty Vietnamese folk tales, legends and fables, retold briefly by Trường Tiếng Việt Của Em for children aged 5–12 and beginners of all ages. Some frightening details of the original versions are told more gently. Families can tell the full version later.</p></div>
-      </div>
-      <div class="section"><a class="btn primary" href="#t${pad(todayStory().id)}">Start today's story ${ICON.right}</a></div>`;
-    app.innerHTML = EN() ? en : vi;
-  }
+  /* Hướng dẫn cho bố mẹ, thầy cô: chuyển sang Sổ tay hướng dẫn của cổng (CVCEC duyệt 30-11-2026) */
 
   /* ════════ TRANG TRUYỆN ════════ */
   let cur = null;   // { t, step, page, redraw, … }
@@ -722,7 +679,6 @@
     if (m && byId[+m[1]]) { mark('ba-muoi-ngay'); if (!choPhep(+m[1])) return; viewStory(byId[+m[1]], m[2] || 'nv'); window.scrollTo(0, 0); return; }
     cur = null;
     if (h === 'so-tu') { mark('so-tu'); viewNotebook(); }
-    else if (h === 'huong-dan') { mark('huong-dan'); viewGuide(); }
     else if (h === 'ba-muoi-ngay') { mark('ba-muoi-ngay'); viewHome(!giuCuon); return; }
     else if (h === 'dieu-khoan') { mark('trang-dau'); viewHome(); if (!giuCuon) document.getElementById('dieu-khoan').scrollIntoView(); return; }
     else { mark('trang-dau'); viewHome(); }
