@@ -86,12 +86,12 @@
 
   /* ── lời Trâu Con (luôn xưng "mình", gọi "các bạn") ── */
   const SAY = {
-    ok: ['Giỏi quá! Các bạn đúng rồi!', 'Tuyệt vời! Mình biết các bạn làm được mà!', 'Chính xác! Các bạn nhớ truyện giỏi ghê!', 'Hay lắm! Mình vui quá đi!'],
-    bad: ['Chưa đúng rồi. Các bạn thử lại nhé, mình tin các bạn!', 'Gần đúng rồi! Các bạn nghĩ thêm chút nữa nhé!', 'Ồ, chưa phải. Các bạn đọc lại thật chậm rồi chọn lại nhé!']
+    ok: ['Đúng rồi! Giỏi quá!', 'Đúng rồi! Mình biết các bạn làm được mà!', 'Đúng rồi! Các bạn nhớ truyện giỏi ghê!', 'Đúng rồi! Mình vui quá đi!'],
+    bad: ['Thử lại nhé! Mình tin các bạn!', 'Thử lại nhé! Các bạn nghĩ thêm chút nữa.', 'Thử lại nhé! Các bạn đọc lại thật chậm rồi chọn.']
   };
   const SAY_EN = {
-    ok: ['Correct! Well done!', 'Wonderful! I knew you could do it!', 'Exactly right! You remember the story so well!', 'Great job! That makes me so happy!'],
-    bad: ['Not quite. Try again — I believe in you!', 'Almost! Think a little more.', 'Oh, not that one. Read it again slowly, then choose again.']
+    ok: ['Correct! Well done!', 'Correct! I knew you could do it!', 'Correct! You remember the story so well!', 'Correct! That makes me so happy!'],
+    bad: ['Try again! I believe in you!', 'Try again! Think a little more.', 'Try again! Read it again slowly, then choose.']
   };
 
   /* ── âm thanh nhỏ ── */
