@@ -1,4 +1,4 @@
-/* Trâu Con Kể Chuyện — tranh minh họa SVG (khung 320 × 200)
+/* Trâu Con Kể Chuyện — tranh minh hoạ SVG (khung 320 × 200)
    Phần đầu chép nguyên từ Kho Báu Lời Ông Bà để tranh hai trang giống nhau.
    Vẽ đơn giản theo bảng màu Trường Tiếng Việt Của Em.
    Muốn thay bằng tranh vẽ riêng: đặt file assets/art/<id>.png (hoặc .svg) và thêm id vào ART.custom. */
@@ -392,7 +392,7 @@ window.ART = (function () {
     mountain: (x, y, s) => mountain(x, y, 160 * s, 100 * s, C.leaf), well: (x, y) => well(x, y), drops: (x, y, s) => drops([[x, y, s], [x + 14, y + 10, s * 0.8], [x - 12, y + 14, s * 0.7]]), riceRows: (x, y) => riceRows(y), notes: (x, y, s) => notes(x, y, s)
   };
 
-  /* ── "câu tả cảnh": "nền vật@x,y,s:tùy-chọn vật2@x …" ── */
+  /* ── "câu tả cảnh": "nền vật@x,y,s:tuỳ-chọn vật2@x …" ── */
   function parseOpts(list, into) {
     list.forEach((t) => { if (!t) return; const i = t.indexOf('='); if (i < 0) into[t] = true; else { const k = t.slice(0, i), v = t.slice(i + 1); into[k] = isNaN(+v) ? v : +v; } });
     return into;

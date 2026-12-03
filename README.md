@@ -21,7 +21,7 @@ Nút **EN** ở góc trên hiện lời giải thích tiếng Anh ngắn ở m�
 |---|---|
 | `index.html` | Trang chính |
 | `truyen-01-10.js`, `truyen-11-20.js`, `truyen-21-30.js` | **Nội dung 30 truyện**. Sửa lời truyện, từ vựng, câu hỏi ở đây (cách viết có ghi ở đầu file `truyen-01-10.js`) |
-| `art.js` | Tranh minh họa SVG theo màu thương hiệu (cùng bộ hình với Kho Báu Lời Ông Bà) và “câu tả cảnh” để vẽ tranh từng trang |
+| `art.js` | Tranh minh hoạ SVG theo màu thương hiệu (cùng bộ hình với Kho Báu Lời Ông Bà) và “câu tả cảnh” để vẽ tranh từng trang |
 | `app.js` | Phần chạy trang, sách lật và trò chơi |
 | `style.css` | Giao diện riêng của trang. Màu và phông trỏ sang biến `--ttv-*` của bộ mẫu chung |
 | `CLAUDE.md` | Nội quy chung của các trang Trường Tiếng Việt Của Em (chép từ CVCEC/mau-chung) |
@@ -108,7 +108,7 @@ Cùng lần gọi `TTV.ghiKetQua`, bốn trò có câu hỏi gửi thêm `cau: [
 
 `doc` (đọc sách lật) và `sn` (suy ngẫm – bài viết tự do của học sinh, chỉ lưu trên máy) không có câu chấm đúng/sai nên không gửi `cau`. Bộ mẫu cũ bỏ qua trường này.
 
-Ngôi sao, Sổ từ và bài suy ngẫm được lưu trên trình duyệt của từng máy (không cần đăng nhập). Đổi máy hoặc xóa dữ liệu trình duyệt thì bắt đầu lại.
+Ngôi sao, Sổ từ và bài suy ngẫm được lưu trên trình duyệt của từng máy (không cần đăng nhập). Đổi máy hoặc xoá dữ liệu trình duyệt thì bắt đầu lại.
 
 ## Chỉ xem trực tuyến (bảo vệ nội dung)
 
