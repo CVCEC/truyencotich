@@ -101,18 +101,7 @@ body.show-en span.en { display: inline; }
 @media (max-width: 560px) { .trau-say img { width: 74px; } .trau-say.big img { width: 100px; } }
 
 /* ── trang đầu ── */
-.hero { display: grid; grid-template-columns: auto 1fr; gap: 18px 26px; align-items: center; background: var(--card); border: 2px solid var(--line); border-radius: 26px; padding: 22px 26px; position: relative; overflow: hidden; }
-.hero::after { content: ""; position: absolute; right: -60px; bottom: -80px; width: 260px; height: 260px; border-radius: 50%; background: var(--straw-xl); z-index: 0; }
-.hero > *:not(.ttv-canh-trang-tri) { position: relative; z-index: 1; }
-.hero.ttv-canh { background: var(--ttv-troi); border-color: var(--ttv-vien); padding-bottom: 120px; }
-.hero.ttv-canh::after { display: none; }
-.hero .mascot { width: clamp(120px, 20vw, 190px); }
-.hero h1 { font-size: var(--step-4); letter-spacing: -.01em; }
-.hero h1 span { color: var(--wood-d); }
-.hero .lead { font-size: var(--step-1); margin-top: 6px; }
-.hero .row { margin-top: 16px; }
 .today-btn small { display: block; font-size: .8rem; font-weight: 800; opacity: .8; }
-@media (max-width: 640px) { .hero { grid-template-columns: 1fr; text-align: center; padding: 18px; } .hero.ttv-canh { padding-bottom: 90px; } .hero .mascot { margin: 0 auto; } .hero .row { justify-content: center; } }
 .progress { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
 .bar { flex: 1; height: 14px; border-radius: 999px; background: var(--paper-2); overflow: hidden; max-width: 380px; }
 .bar i { display: block; height: 100%; background: var(--leaf); border-radius: 999px; }
@@ -308,7 +297,7 @@ body.show-en span.en { display: inline; }
 
 /* ── chỉ xem: hạn chế lưu ảnh, kéo thả, in trang ── */
 img, svg { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
-.pic, .face, .pcard, .story-card, .trau-say img, .hero .mascot { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+.pic, .face, .pcard, .story-card, .trau-say img { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
 .terms { margin-top: 30px; }
 .terms-box { background: var(--card); border: 2px solid var(--line); border-left: 6px solid var(--straw); border-radius: var(--r-sm); padding: 18px 20px; max-width: 860px; margin: 0 auto; }
 .terms-box h2 { font-size: 1.1rem; margin: 0 0 6px; }
@@ -366,4 +355,57 @@ body { overflow-x: clip; }
 @media (max-width: 360px) { .en-toggle .en-chu { display: none; } }
 
 /* Nút Sổ tay hướng dẫn (30-11-2026): kiểu nút từ bộ mẫu */
-.hero .so-tay { text-decoration: none; align-self: center; }
+.ct-bn .so-tay { text-decoration: none; align-self: center; }
+
+/* ================= BANNER TRANH VẼ 2D (CVCEC 04-12-2026) =================
+   Cùng một khuôn ở mọi góc học: trời – mặt trời – mây – đồi (SVG .bn2d-nen) phía sau,
+   tranh chủ đề của góc (SVG .bn2d-cd-svg) bên phải, Trâu Con là ảnh PNG chính thức đặt lên tranh (giữ tỉ lệ).
+   Điện thoại: tranh ở trên, chữ xuống thẻ trắng phía dưới. Màu chỉ từ --ttv-* và màu góc; màu riêng của tranh là --bn-*. */
+.bn2d { --bn-cao: clamp(270px, 36vw, 360px); position: relative; overflow: hidden; isolation: isolate;
+  background: var(--ttv-troi); border: 2px solid var(--ttv-vien); border-radius: 28px;
+  min-height: calc(var(--bn-cao) + 4px); display: flex; align-items: center; color: var(--ttv-chu); }
+.bn2d-tranh { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.bn2d-nen { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.bn2d-cd { position: absolute; right: 1.5%; bottom: 0; height: var(--bn-cao); aspect-ratio: 560 / 400; }
+.bn2d-cd-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.bn2d-trau { position: absolute; height: auto; max-width: none; -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
+.bn2d-chu { position: relative; z-index: 1; box-sizing: border-box; min-width: 0;
+  width: calc(100% - var(--bn-cao) * 1.4 - 1.5%); padding: clamp(18px, 3vw, 34px) 8px clamp(18px, 3vw, 34px) clamp(18px, 3.4vw, 40px); }
+.bn2d-chu h1 { color: var(--ttv-chu); }
+.bn2d-chu h1, .bn2d-chu .bn-phu, .bn2d-chu .bn-nhan-nho { text-shadow: 0 0 6px var(--ttv-troi), 0 0 3px var(--ttv-troi), 0 0 2px var(--ttv-troi); }
+.bn2d-chu .bn-phu { font-weight: 800; }
+/* Hình nền: dùng lớp để lấy màu từ biến của bộ mẫu */
+.bn-troi { fill: var(--ttv-troi); } .bn-mt { fill: var(--ttv-mat-troi); } .bn-may { fill: var(--ttv-may); }
+.bn-doi1 { fill: var(--ttv-lua-sang); } .bn-doi2 { fill: var(--ttv-lua); } .bn-doi3 { fill: var(--ttv-lua-dam); }
+.bn-goc { fill: var(--ttv-goc); } .bn-goc-dam { fill: var(--ttv-goc-dam); } .bn-goc-nhat { fill: var(--ttv-goc-nhat); }
+.bn-trang { fill: var(--ttv-the); } .bn-rom { fill: var(--ttv-kem-rom); } .bn-sao { fill: var(--ttv-sao); }
+.bn-chinh { fill: var(--ttv-chinh); } .bn-chinh-dam { fill: var(--ttv-chinh-dam); } .bn-muc { fill: var(--ttv-chu); }
+.bn-net { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.bn2d .bn-may-troi { animation: bn-may-troi 38s ease-in-out infinite alternate; }
+@keyframes bn-may-troi { from { transform: translateX(0); } to { transform: translateX(46px); } }
+@media (prefers-reduced-motion: reduce) { .bn2d .bn-may-troi, .bn2d .bn-dong { animation: none !important; } }
+@media (max-width: 760px) {
+  .bn2d { display: block; min-height: 0; background: var(--ttv-the); }
+  .bn2d-tranh { position: relative; inset: auto; height: 214px; overflow: hidden; }
+  .bn2d-cd { --bn-cao: 214px; right: auto; left: 50%; transform: translateX(-50%); }
+  .bn2d-chu { width: auto; padding: 14px 16px 18px; background: var(--ttv-the); border-top: 2px solid var(--ttv-vien); }
+  .bn2d-chu h1, .bn2d-chu .bn-phu, .bn2d-chu .bn-nhan-nho { text-shadow: none; }
+}
+
+/* Truyện cổ tích: cuốn sách mở bay ra mây và vầng trăng, cây khế có quả, mái đình. Màu gỗ, lá, quả khế là màu riêng của tranh. */
+.ct-bn { --bn-go: #8A5A2E; --bn-la: #4F9A3A; --bn-tuong: #F6EBD3; --bn-cot: #A8552E; }
+.ct-go { fill: var(--bn-go); } .ct-canh { stroke: var(--bn-go); stroke-width: 7; } .ct-la { fill: var(--bn-la); }
+.ct-khe { fill: var(--ttv-sao); stroke: var(--bn-go); stroke-width: 1.5; }
+.ct-tuong { fill: var(--bn-tuong); } .ct-cot { fill: var(--bn-cot); } .ct-dao { stroke: var(--ttv-chinh-dam); stroke-width: 5; }
+.ct-xoay { stroke: var(--ttv-goc); stroke-width: 5; stroke-dasharray: 2 12; }
+.ct-dong { stroke: var(--ttv-goc); stroke-width: 3; opacity: .55; }
+.ct-lap { animation: ct-lap 2.8s ease-in-out infinite alternate; }
+@keyframes ct-lap { from { opacity: .4; } to { opacity: 1; } }
+.ct-bn .bn2d-trau { left: 20%; bottom: 6%; width: 27%; }
+.ct-bn h1 { font-size: var(--step-4); letter-spacing: -.01em; }
+.ct-bn h1 span { color: var(--wood-d); }
+.ct-bn .eyebrow { color: var(--ttv-chu); }
+.ct-bn .lead { font-size: var(--step-1); margin-top: 6px; color: var(--ttv-chu); }
+.ct-bn .row { margin-top: 16px; }
+.ct-bn .bar { background: var(--ttv-the); }
+@media (max-width: 760px) { .ct-bn .lead { font-size: 1.05rem; } .ct-bn .bar { background: var(--paper-2); } }
