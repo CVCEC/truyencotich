@@ -69,6 +69,10 @@
     mute: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     redo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5l11 6.5-11 6.5z" fill="currentColor"/></svg>',
+    pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>',
+    slow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5c1-4.5 4.5-7.5 8.5-7.5s6.5 2.7 7 6h1.8a1.7 1.7 0 0 1 0 3.4H4.2A1.2 1.2 0 0 1 3 16.5z" fill="currentColor"/><circle cx="20.2" cy="11.6" r="1.8" fill="currentColor"/><path d="M7 18.5v2M15 18.5v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+    film: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>',
     heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="currentColor"/></svg>'
   };
   const starRow = (n) => `<span class="stars" role="img" aria-label="${T(`${n} trên ${STAR.length} ngôi sao`, `${n} of ${STAR.length} stars`)}">${STAR.map((_, i) => ICON.star(i < n)).join('')}</span>`;
@@ -123,6 +127,7 @@
     try { if (window.TTV && TTV.giong && TTV.giong.dung) TTV.giong.dung(); } catch (e) { /* bỏ qua */ }
   }
   function speak(text, file) {
+    docDung();
     stopSpeak();
     const tep = file && !missing.has(file) ? file : '';
     if (tep) { // dò xem tệp có không, để ghi nhớ tệp thiếu
@@ -154,6 +159,141 @@
       if (cau && cau.length) kq.cau = cau.slice(0, 40);
       TTV.ghiKetQua(kq);
     } catch (e) { /* bỏ qua */ }
+  }
+
+  /* ── Nghe cả truyện (CVCEC 04-12-2026): tự đọc lần lượt tên truyện và từng trang, tô sáng đoạn đang đọc, tự lật và cuộn.
+        Tạm dừng / Tiếp tục; "Đọc chậm": tệp giọng phát playbackRate 0.8 giữ cao độ (preservesPitch),
+        trang chưa có tệp thì bộ mẫu đọc bằng giọng máy với tốc độ thấp: TTV.phat({ chu }, { toc }).
+        Chỉ bắt đầu khi người học bấm nút (một thẻ <audio> dùng lại cho cả truyện, để iPad cho phát tiếp).
+        Tốc độ đọc chỉ nhớ trong lúc mở trang (không thêm khoá localStorage). ── */
+  const TOC_CHAM = 0.8, TOC_MAY = 0.85, TOC_MAY_CHAM = 0.62;
+  const doc = { on: false, paused: false, t: null, p: 0, am: null, may: false, token: 0, cham: false };
+  const docFile = (t, p) => (p === 0 ? `audio/t${pad(t.id)}-p00.mp3` : audioFile(t, p));
+  const docChu = (t, p) => (p === 0 ? t.title : plain(t.pages[p - 1][2]));
+  const datToc = (a) => { if (!a) return; const r = doc.cham ? TOC_CHAM : 1; try { a.preservesPitch = true; a.mozPreservesPitch = true; a.webkitPreservesPitch = true; } catch (e) { /* bỏ qua */ } try { a.defaultPlaybackRate = r; a.playbackRate = r; } catch (e) { /* bỏ qua */ } };
+  function docDung() {
+    if (!doc.on) return;
+    doc.on = false; doc.paused = false; doc.token++;
+    try { if (doc.am) doc.am.pause(); } catch (e) { /* bỏ qua */ }
+    if (doc.may) { doc.may = false; try { if (window.TTV && TTV.giong && TTV.giong.dung) TTV.giong.dung(); } catch (e) { /* bỏ qua */ } }
+    document.querySelectorAll('.dang-doc').forEach((x) => x.classList.remove('dang-doc'));
+    veNutDoc();
+  }
+  function docBatDau(t) {
+    stopSpeak();
+    if (!doc.am) { doc.am = new Audio(); doc.am.preload = 'auto'; }
+    // mở khoá phát trên iPad ngay trong cú chạm (thẻ <audio> này dùng lại cho mọi trang)
+    try { doc.am.muted = true; const pr = doc.am.play(); if (pr && pr.catch) pr.catch(() => {}); doc.am.pause(); doc.am.muted = false; } catch (e) { /* bỏ qua */ }
+    doc.on = true; doc.paused = false; doc.t = t;
+    const p = cur.page >= 1 && cur.page <= t.pages.length ? cur.page : 0;
+    docTrang(t, p);
+  }
+  function docTrang(t, p) {
+    if (!doc.on || doc.t !== t || !cur || cur.t !== t) return docDung();
+    const tk = ++doc.token;
+    doc.p = p;
+    if (p > t.pages.length) { doc.on = false; veNutDoc(); turn(t, lastPage(t), true); return; }
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const daDung = cur.page === p;
+    if (!daDung) turn(t, p, true);
+    toDoan();
+    veNutDoc();
+    setTimeout(() => { if (tk === doc.token && doc.on && !doc.paused) docPhat(t, p, tk); }, daDung || reduce ? 120 : 760);
+  }
+  function docPhat(t, p, tk) {
+    const tiep = () => { if (tk !== doc.token || !doc.on || doc.paused) return; setTimeout(() => { if (tk === doc.token && doc.on && !doc.paused) docTrang(t, p + 1); }, 450); };
+    const may = () => {
+      if (tk !== doc.token) return;
+      const M = window.TTV;
+      if (!M || !(M.phat || (M.giong && M.giong.doc))) { toast(CHUA_DOC()); docDung(); return; }
+      doc.may = true;
+      const opt = { toc: doc.cham ? TOC_MAY_CHAM : TOC_MAY };
+      const pr = M.phat ? M.phat({ chu: docChu(t, p) }, opt) : M.giong.doc(docChu(t, p), opt);
+      Promise.resolve(pr).then((ok) => { if (tk !== doc.token) return; doc.may = false; if (ok === false) { toast(CHUA_DOC()); docDung(); } else tiep(); });
+    };
+    const f = docFile(t, p);
+    if (missing.has(f)) { may(); return; }
+    const a = doc.am;
+    a.onended = () => { if (tk === doc.token) tiep(); };
+    a.onerror = () => { if (tk !== doc.token) return; missing.add(f); may(); };
+    a.src = f; datToc(a);
+    const pr = a.play();
+    if (pr && pr.catch) pr.catch((e) => { if (tk !== doc.token || (e && e.name === 'AbortError')) return; missing.add(f); may(); });
+  }
+  function docTamDung() {
+    if (!doc.on) return;
+    if (!doc.paused) {
+      doc.paused = true;
+      if (doc.may) { doc.may = false; doc.token++; try { TTV.giong.dung(); } catch (e) { /* bỏ qua */ } } // giọng máy: tiếp tục thì đọc lại trang này
+      else { try { doc.am.pause(); } catch (e) { /* bỏ qua */ } }
+    } else {
+      doc.paused = false;
+      const a = doc.am, f = docFile(doc.t, doc.p);
+      if (a && a.src && a.src.endsWith(f) && a.ended) docTrang(doc.t, doc.p + 1); // dừng đúng lúc chuyển trang
+      else if (a && a.src && a.src.endsWith(f) && a.currentTime > 0 && !missing.has(f)) { datToc(a); const pr = a.play(); if (pr && pr.catch) pr.catch(() => docTrang(doc.t, doc.p)); }
+      else docTrang(doc.t, doc.p);
+    }
+    veNutDoc();
+  }
+  function toDoan() {
+    document.querySelectorAll('.dang-doc').forEach((x) => x.classList.remove('dang-doc'));
+    if (!doc.on) return;
+    const s = document.querySelector('#book .sheet:not(.leave):not(.enter)');
+    const el = s && (s.querySelector('.story-text') || s.querySelector('h2'));
+    if (!el) return;
+    el.classList.add('dang-doc');
+    const r = el.getBoundingClientRect();
+    if (r.top < 60 || r.bottom > innerHeight - 20) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  const nutDocHtml = () => {
+    const lbl = !doc.on ? T('Nghe cả truyện', 'Listen to the whole story') : doc.paused ? T('Tiếp tục', 'Resume') : T('Tạm dừng', 'Pause');
+    return `${doc.on && !doc.paused ? ICON.pause : ICON.play}<span>${lbl}</span>`;
+  };
+  function veNutDoc() {
+    const b = document.querySelector('[data-act="doc-ca"]');
+    if (b) { b.innerHTML = nutDocHtml(); b.setAttribute('aria-pressed', doc.on && !doc.paused ? 'true' : 'false'); b.classList.toggle('primary', !doc.on || doc.paused); }
+    const c = document.querySelector('[data-act="doc-cham"]');
+    if (c) c.setAttribute('aria-pressed', doc.cham ? 'true' : 'false');
+  }
+
+  /* ── Video kể chuyện (thí điểm 04-12-2026): video/danh-sach.js (window.VIDEO_TRUYEN, tạo bằng tools/dung-video.mjs).
+        Nút chỉ hiện khi truyện có video. Không tự phát, không nút tải về; phụ đề .vtt tiếng Việt và tiếng Anh. ── */
+  const videoOf = (t) => (window.VIDEO_TRUYEN || {})[t.id] || null;
+  const nutVideo = (t, cls = '') => (videoOf(t) ? `<button type="button" class="btn ${cls} nut-video" data-act="xem-video">${ICON.film}<span>${T('Xem video kể chuyện', 'Watch the story video')}</span></button>` : '');
+  let videoMo = null;
+  function moVideo(t, nut) {
+    const v = videoOf(t); if (!v) return;
+    docDung(); stopSpeak(); closePop();
+    dongVideo();
+    const en = EN();
+    const hop = document.createElement('div');
+    hop.className = 'video-pop'; hop.setAttribute('role', 'dialog'); hop.setAttribute('aria-modal', 'true'); hop.setAttribute('aria-labelledby', 'video-tieu-de');
+    hop.innerHTML = `<div class="video-hop">
+        <div class="video-dau"><h2 id="video-tieu-de"><span>${T('Video kể chuyện', 'Story video')} · </span><span lang="vi">${esc(t.title)}</span></h2>
+          <button type="button" class="video-x" data-act="dong-video" aria-label="${T('Đóng video', 'Close video')}">×</button></div>
+        <video controls playsinline preload="metadata" controlsList="nodownload noplaybackrate" disablePictureInPicture disableRemotePlayback poster="${esc(v.poster)}">
+          <source src="${esc(v.mp4)}" type="video/mp4">
+          <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="${esc(v.vi)}">
+          <track kind="subtitles" srclang="en" label="English" src="${esc(v.en)}"${en ? ' default' : ''}>
+        </video>
+        <p class="video-chu">${T('Phụ đề tiếng Việt có sẵn trong video. Bấm CC để xem phụ đề tiếng Anh.', 'Vietnamese subtitles are in the picture. English subtitles are on (CC button).')}</p>
+      </div>`;
+    document.body.appendChild(hop);
+    const vid = hop.querySelector('video');
+    vid.addEventListener('contextmenu', (e) => e.preventDefault());
+    // EN: bật sẵn phụ đề tiếng Anh; VI: phụ đề đã nằm trong hình nên tắt track
+    const datTrack = () => { try { [...vid.textTracks].forEach((tr) => { tr.mode = en && tr.language === 'en' ? 'showing' : 'disabled'; }); } catch (e) { /* bỏ qua */ } };
+    datTrack(); vid.addEventListener('loadedmetadata', datTrack, { once: true });
+    hop.addEventListener('click', (e) => { if (e.target === hop) dongVideo(); });
+    videoMo = { hop, nut };
+    hop.querySelector('.video-x').focus();
+  }
+  function dongVideo() {
+    if (!videoMo) return;
+    const { hop, nut } = videoMo; videoMo = null;
+    try { hop.querySelector('video').pause(); } catch (e) { /* bỏ qua */ }
+    hop.remove();
+    if (nut && document.body.contains(nut)) nut.focus();
   }
 
   let toastT;
@@ -298,8 +438,8 @@
   function pCharacters(t, el) {
     el.innerHTML = `${head('Gặp gỡ nhân vật', 'Meet the characters', 'Here is a short introduction (in Vietnamese) and the people and animals in the story.')}
       <div class="cover-big"><div class="pic">${ART.scene(t.cover, castOf(t))}</div>
-        <div>${trau('wave', esc(t.hook), t.en ? esc(t.en) : '', true, true)}</div></div>
-      <div class="chars" lang="vi">${t.chars.map(([name, tok, desc, trait]) => `<div class="char"><div class="face">${ART.portrait(tok, castOf(t))}</div><div><h3>${esc(name)}</h3><p>${esc(desc)}</p>${trait ? `<span class="trait">${esc(trait)}</span>` : ''}</div></div>`).join('')}</div>`;
+        <div>${trau('wave', esc(t.hook), t.en ? esc(t.en) : '', true, true)}${videoOf(t) ? `<div class="row" style="margin-top:12px">${nutVideo(t, 'primary')}</div>` : ''}</div></div>
+      <div class="chars">${t.chars.map(([name, tok, desc, trait], i) => `<div class="char"><div class="face">${ART.portrait(tok, castOf(t))}</div><div lang="vi"><h3>${esc(name)}</h3><p>${esc(desc)}</p>${trait ? `<span class="trait">${esc(trait)}</span>` : ''}</div><button type="button" class="nv-loa" data-act="say-char" data-i="${i}" aria-label="${T('Nghe giới thiệu: ', 'Listen: ')}${esc(name)}" title="${T('Nghe giới thiệu', 'Listen')}">${ICON.sound}</button></div>`).join('')}</div>`;
     fitPortraits(el);
   }
   function fitPortraits(el) {
@@ -318,7 +458,10 @@
           <div class="dots" id="dots"></div>
           <button class="btn primary" data-act="next" aria-label="${T('Trang sau', 'Next page')}">${ICON.right}</button>
         </div>
-        <div class="mid-tools"><button class="btn small" data-act="read-page">${ICON.sound} ${T('Nghe đọc trang này', 'Listen to this page')}</button></div>
+        <div class="mid-tools"><button class="btn small" data-act="read-page">${ICON.sound} ${T('Nghe đọc trang này', 'Listen to this page')}</button>
+          <button class="btn small${!doc.on || doc.paused ? ' primary' : ''}" data-act="doc-ca" aria-pressed="${doc.on && !doc.paused}">${nutDocHtml()}</button>
+          <button class="btn small doc-cham" data-act="doc-cham" aria-pressed="${doc.cham}">${ICON.slow}<span>${T('Đọc chậm', 'Read slowly')}</span></button>
+          ${nutVideo(t, 'small')}</div>
       </div>`;
     const book = document.getElementById('book');
     book.innerHTML = sheet(t, cur.page);
@@ -331,7 +474,7 @@
   function sheet(t, p, cls = '') {
     const n = t.pages.length;
     if (p === 0) return `<article class="sheet cover ${cls}"><div class="inner"><div class="pic">${ART.scene(t.cover, castOf(t))}</div>
-      <div><p class="eyebrow">${T('Ngày', 'Day')} ${t.id} · ${esc(genreName(t.genre))}</p><h2 lang="vi">${esc(t.title)}</h2>${trau('reading', 'Các bạn ngồi thật ngoan nhé, mình bắt đầu kể đây!', 'Get comfy — the story is starting!')}<div class="row" style="margin-top:14px"><button class="btn primary" data-act="next">${T('Mở sách', 'Open the book')} ${ICON.right}</button></div></div></div></article>`;
+      <div><p class="eyebrow">${T('Ngày', 'Day')} ${t.id} · ${esc(genreName(t.genre))}</p><h2 lang="vi"${doc.on && doc.t === t && doc.p === 0 ? ' class="dang-doc"' : ''}>${esc(t.title)}</h2>${trau('reading', 'Các bạn ngồi thật ngoan nhé, mình bắt đầu kể đây!', 'Get comfy — the story is starting!')}<div class="row" style="margin-top:14px"><button class="btn primary" data-act="next">${T('Mở sách', 'Open the book')} ${ICON.right}</button></div></div></div></article>`;
     if (p > n) return `<article class="sheet cover end ${cls}"><div class="inner"><img src="${IMG('cheer')}" alt="${T('Trâu Con vui mừng', 'Little Buffalo cheering')}">
       <div><h2>${T('Hết truyện rồi!', 'The end!')}</h2><p style="margin-top:8px;font-size:var(--step-1)">${T(`Các bạn đã đọc xong <b>${esc(t.title)}</b>. Các bạn nhớ được bao nhiêu từ tô vàng nào?`, `You have finished reading <b lang="vi">${esc(t.title)}</b>. How many of the yellow words do you remember?`)}</p>
       <div class="word-chips" style="margin-top:12px">${Object.keys(t.words).map((w) => chip(t, w)).join('')}</div>
@@ -339,7 +482,7 @@
     const [cap, sc, text, aside] = t.pages[p - 1];
     const ws = pageWords(t, text);
     return `<article class="sheet ${cls}"><div class="pic">${ART.scene(sc, castOf(t))}</div>
-      <div class="txt"><h3 class="cap" lang="vi">${esc(cap)}</h3><p class="story-text" lang="vi">${marked(t, text)}</p>
+      <div class="txt"><h3 class="cap" lang="vi">${esc(cap)}</h3><p class="story-text${doc.on && doc.t === t && doc.p === p ? ' dang-doc' : ''}" lang="vi">${marked(t, text)}</p>
         ${aside ? `<div class="aside"><img src="${IMG('peeking')}" alt=""><p class="bub" lang="vi">${esc(aside)}</p></div>` : ''}
         ${ws.length ? `<div class="word-chips"><span class="lbl">${T('Từ cần nhớ:', 'Words to remember:')}</span>${ws.map((w) => chip(t, w)).join('')}</div>` : ''}
         <div class="pno"><span>${T('Trang', 'Page')} ${p}/${n}</span></div></div>
@@ -367,9 +510,11 @@
     if (dotsHep.addEventListener) dotsHep.addEventListener('change', veLaiDots); else if (dotsHep.addListener) dotsHep.addListener(veLaiDots);
   }
   let turning = false;
-  function turn(t, to) {
+  function turn(t, to, tuDoc) {
+    if (!tuDoc) docDung(); // người học tự lật trang: dừng "Nghe cả truyện"
     to = Math.max(0, Math.min(lastPage(t), to));
-    if (turning || to === cur.page) return;
+    if (to === cur.page) return;
+    if (turning) { if (!tuDoc) return; turning = false; } // tự đọc: không chờ hiệu ứng lật của trang trước
     const book = document.getElementById('book'); if (!book) return;
     closePop(); stopSpeak(); sfx.flip();
     const from = cur.page, dir = to > from ? 1 : -1; cur.page = to;
@@ -382,7 +527,7 @@
       if (dir > 0) { book.innerHTML = sheet(t, to) + sheet(t, from, 'leave'); }
       else { book.innerHTML = sheet(t, from) + sheet(t, to, 'enter'); }
       const ov = book.querySelector('.leave, .enter');
-      const done = () => { turning = false; const b = document.getElementById('book'); if (b) b.innerHTML = sheet(t, cur.page); };
+      const done = () => { turning = false; const b = document.getElementById('book'); if (b) { b.innerHTML = sheet(t, cur.page); if (doc.on) toDoan(); } };
       ov.addEventListener('animationend', done, { once: true }); setTimeout(() => { if (turning) done(); }, 900);
     }
     drawDots(t);
@@ -619,6 +764,11 @@
       case 'next': if (t) turn(t, cur.page + 1); break;
       case 'prev': if (t) turn(t, cur.page - 1); break;
       case 'goto-page': if (t) turn(t, +b.dataset.p); break;
+      case 'doc-ca': if (t) { if (doc.on && doc.t === t) docTamDung(); else docBatDau(t); } break;
+      case 'doc-cham': doc.cham = !doc.cham; if (doc.am && doc.on && !doc.may) datToc(doc.am); veNutDoc(); toast(doc.cham ? T('Trâu Con sẽ đọc chậm hơn.', 'Little Buffalo will read more slowly.') : T('Trâu Con đọc tốc độ thường.', 'Normal reading speed.')); break;
+      case 'say-char': if (t) { const c = t.chars[+b.dataset.i]; if (c) speak(`${c[0]}. ${c[2]}`, `audio/t${pad(t.id)}-nv${+b.dataset.i + 1}.mp3`); } break;
+      case 'xem-video': if (t) moVideo(t, b); break;
+      case 'dong-video': dongVideo(); break;
       case 'read-page': if (t) { const p = cur.page; if (p >= 1 && p <= t.pages.length) speak(plain(t.pages[p - 1][2]), audioFile(t, p)); else if (p === 0) speak(t.title, `audio/t${pad(t.id)}-p00.mp3`); } break;
       case 'say-msg': if (t) speak(t.msg, `audio/t${pad(t.id)}-thong-diep.mp3`); break;
       case 'speak': speak(b.dataset.text); break;
@@ -651,14 +801,15 @@
     }
   });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closePop();
+    if (e.key === 'Escape') { closePop(); dongVideo(); }
+    if (videoMo) return;
     if (!cur || cur.step !== 'doc' || /TEXTAREA|INPUT/.test(document.activeElement.tagName)) return;
     if (e.key === 'ArrowRight') turn(cur.t, cur.page + 1);
     if (e.key === 'ArrowLeft') turn(cur.t, cur.page - 1);
   });
 
   /* ── chỉ xem: hạn chế lưu ảnh, kéo thả, lưu trang và in trang ── */
-  const guarded = 'img, svg, .pic, .face, .pcard, .story-card, .sheet, .fcard';
+  const guarded = 'img, svg, video, .pic, .face, .pcard, .story-card, .sheet, .fcard';
   document.addEventListener('contextmenu', (e) => { if (e.target.closest && e.target.closest(guarded)) e.preventDefault(); });
   document.addEventListener('dragstart', (e) => { if (e.target.closest && e.target.closest(guarded)) e.preventDefault(); });
   const noDrag = () => document.querySelectorAll('img:not([draggable])').forEach((i) => i.setAttribute('draggable', 'false'));
@@ -669,7 +820,7 @@
 
   /* ── điều hướng ── */
   function route(giuCuon) {
-    closePop(); stopSpeak();
+    closePop(); docDung(); dongVideo(); stopSpeak();
     const h = location.hash.replace('#', '');
     const m = h.match(/^t(\d{2})(?:-([a-z]+))?$/);
     /* bộ mẫu chung: màn đọc truyện và màn chơi dùng nền kem trơn; màn chào dùng cảnh trời – mây – ruộng */

@@ -29,7 +29,9 @@ Nút **EN** ở góc trên hiện lời giải thích tiếng Anh ngắn ở m�
 | `audio/` | File ghi âm giọng Elio (thêm sau) |
 | `robots.txt` | Chặn công cụ AI thu thập dữ liệu và chặn Google đưa ảnh lên kết quả tìm kiếm |
 | `AM-THANH.md` | Danh sách câu cần ghi âm và tên file tương ứng |
-| `tools/am-thanh.mjs` | Tạo lại `AM-THANH.md` sau khi sửa truyện: `node tools/am-thanh.mjs` |
+| `tools/am-thanh.mjs` | Tạo lại `AM-THANH.md` sau khi sửa truyện và thêm câu mới vào `giong-ai/can-doc.tsv`: `node tools/am-thanh.mjs` |
+| `video/` | Video kể chuyện 2D (`tNN.mp4`, ảnh bìa `.jpg`, phụ đề `.vi.vtt`/`.en.vtt`) và `danh-sach.js` |
+| `tools/dung-video.mjs`, `tools/video/` | Công cụ dựng video kể chuyện (trang dựng hình `khung.html`, phụ đề tiếng Anh `en/tNN.json`) |
 
 ## Đưa lên GitHub Pages
 
@@ -78,6 +80,26 @@ Cách nút đọc to đang chạy (trong `app.js`, hàm `speak`; từ 17-11-2026
 2. Ghi âm, lưu thành `.mp3` (mỗi tệp dưới 25 MB), đặt tên **đúng** như trong `AM-THANH.md`.
 3. Đặt tệp vào thư mục `audio/` rồi đưa lên GitHub. Không cần sửa code: trang nào có tệp sẽ tự phát tệp đó.
 4. Sửa lời truyện xong thì chạy lại `node tools/am-thanh.mjs` để cập nhật `AM-THANH.md`.
+
+## Loa thẻ nhân vật, Nghe cả truyện (CVCEC 04-12-2026)
+
+- Mỗi thẻ nhân vật (phần 1) có nút loa 48px: đọc "Tên. Lời giới thiệu." – phát `audio/tNN-nvK.mp3` nếu có, chưa có thì bộ mẫu đọc bằng giọng máy qua `TTV.phat({ tep, chu })`.
+- Phần Đọc truyện có nút **Nghe cả truyện**: Trâu Con đọc tên truyện rồi lần lượt từng trang, tự lật trang, tô sáng đoạn đang đọc và cuộn tới đó. Bấm lại để **Tạm dừng** / **Tiếp tục**; người học tự lật trang hoặc rời phần này thì dừng. Chỉ bắt đầu khi người học bấm.
+- Nút **Đọc chậm**: tệp giọng phát `playbackRate` 0,8 giữ cao độ (`preservesPitch`); trang chưa có tệp thì giọng máy đọc với `toc` 0,62 qua `TTV.phat({ chu }, { toc })`. Tốc độ chỉ nhớ trong lúc mở trang (không thêm khoá localStorage).
+- Câu mới cần thu âm (152 câu: 30 lời mở đầu `tNN-mo-dau`, 99 thẻ nhân vật `tNN-nvK`, 23 lời Trâu Con chen vào `tNN-pKK-tc`) đã có trong `AM-THANH.md` và cuối `giong-ai/can-doc.tsv`; robot giong-ai tạo dần.
+
+## Video kể chuyện 2D (thí điểm 04-12-2026)
+
+- Đã dựng: Ngày 18 *Sự tích cây vú sữa*, Ngày 19 *Sự tích hoa cúc trắng*, Ngày 23 *Sự tích cây lúa* (ba truyện có điểm nghe lại của giọng AI cao nhất trong `giong-ai/kiem-tra.tsv`).
+- Trang truyện có nút **Xem video kể chuyện** (phần Nhân vật và phần Đọc truyện) chỉ khi truyện có trong `video/danh-sach.js`. Video mở trong khung trên trang, không tự phát, không có nút tải về; phụ đề tiếng Việt nằm trong hình, phụ đề tiếng Anh là track `.en.vtt` (bật sẵn ở chế độ English).
+- Hình: cảnh 2D của chính truyện (`art.js`) trên nền trời – mây – đồi như banner; Trâu Con là ảnh PNG chính thức (chỉ dịch chuyển, phóng đều, xoay nhẹ). Tiếng: tệp giọng có sẵn trong `audio/` (tên truyện, các trang, thông điệp); nhạc nền tổng hợp bằng mã trong công cụ (ngũ cung, đàn tranh, sáo, mõ), ghi "Nhạc: CVCEC tự soạn" ở màn kết. Không dùng giọng máy.
+- Lời Trâu Con (mở đầu, chen vào) và thẻ nhân vật chưa có tệp giọng: video hiện lời chen vào bằng chữ, chưa có đoạn mở đầu và đoạn nhân vật. Có tệp rồi thì dựng lại, công cụ tự chèn.
+
+### Dựng thêm hoặc dựng lại
+
+1. Viết phụ đề tiếng Anh `tools/video/en/tNN.json` (chép một tệp có sẵn; `pages` dịch từng trang theo đúng thứ tự, `asides` theo số trang).
+2. Chạy (cần Node, Playwright có Chromium, ffmpeg): `node tools/dung-video.mjs 5 7 12` hoặc `node tools/dung-video.mjs --tat-ca`. Đặt `MAU_CHUNG=/đường/dẫn/mau-chung` để dùng phông của bộ mẫu trên máy. Dựng thử 12 giây: `node tools/dung-video.mjs 5 --den 12`.
+3. Công cụ ghi `video/tNN.*` và cập nhật `video/danh-sach.js` (kèm `?v=` mới); báo lỗi nếu tệp từ 25 MB trở lên. Mỗi video khoảng 2 phút, vài MB.
 
 ## Thêm truyện mới
 

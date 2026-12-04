@@ -1,0 +1,22 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện trong truyen-11-20.js, Ngày 18). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Legend of the Star Apple Tree",
+  "hook": "Today's story is a little sad but very warm. It is about a boy and a mother who always waits for him to come home. Listen slowly.",
+  "chars": [
+    "The boy. He loves to play and runs away from home when his mother scolds him.",
+    "The mother. She loves her son and waits for him every day.",
+    "The star apple tree. A tree whose fruit is as sweet as mother's milk."
+  ],
+  "pages": [
+    "Once upon a time there was a boy who loved to play. One day, when his mother scolded him, he stormed off in a huff.",
+    "He wandered everywhere and would not come home. At home, every day his mother went to the end of the lane to watch for her son.",
+    "The mother waited and waited for her son. Then one day, right where she always stood waiting, a strange green tree grew up.",
+    "The boy wandered on, hungry and cold, and the bigger children bullied him. He missed his mother so much that he found his way home.",
+    "When he got home, his mother was nowhere to be seen. He called for her until his voice was hoarse, then hugged the green tree in the garden and cried.",
+    "Strangely, the green tree trembled. Tiny flower buds burst open, white as clouds. The flowers fell, and fruit appeared and grew bigger.",
+    "A fruit dropped into his hand. He took a bite, and sweet, fragrant white milk flowed out, just like his mother's milk.",
+    "The leaves were green on one side and red on the other, like a mother's eyes red from crying while waiting for her child. The boy burst into tears, full of regret. The tree spread its branches and held him lovingly, like his mother's arms. People call it the star apple tree, cây vú sữa."
+  ],
+  "asides": { "8": "Remember to give your mum and dad a big hug today!" },
+  "msg": "Our parents always love us and wait for us. Listen to them and don't make them worry."
+}

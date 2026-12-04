@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Khung dựng video kể chuyện</title>
+<!-- Trang dựng hình cho tools/dung-video.mjs (không phải trang cho người học).
+     Khung 1280 × 720; công cụ gọi window.ve(giây) rồi chụp từng khung. Không có hiệu ứng CSS chạy theo đồng hồ:
+     mọi chuyển động tính từ thời gian truyền vào, nên dựng lại bao nhiêu lần cũng ra cùng một hình. -->
+<link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
+<style>
+  :root { --ttv-goc: #9B7FE0; --ttv-goc-dam: #5B3FB8; --ttv-goc-nhat: #ECE6FA; }
+  html, body { margin: 0; padding: 0; background: var(--ttv-troi); }
+  body::before, body::after { display: none !important; }
+  #san { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: var(--ttv-phong); color: var(--ttv-chu); background: var(--ttv-troi); }
+  #san * { box-sizing: border-box; }
+  #nen { position: absolute; inset: 0; }
+  .the { position: absolute; background: var(--ttv-the); border-radius: 30px; box-shadow: 0 6px 0 rgba(0, 48, 96, .10), 0 16px 34px rgba(0, 48, 96, .12); }
+  .canh { left: 420px; top: 46px; width: 820px; height: 512px; padding: 10px; display: none; }
+  .canh .khung { width: 100%; height: 100%; border-radius: 22px; overflow: hidden; position: relative; background: var(--ttv-goc-nhat); }
+  .canh .khung > svg { width: 100%; height: 100%; display: block; transform-origin: 50% 55%; }
+  .canh.chan-dung .khung { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 18px; }
+  .canh.chan-dung .mat { width: 300px; height: 300px; border-radius: 50%; background: var(--ttv-the); border: 6px solid var(--ttv-goc); overflow: hidden; }
+  .canh.chan-dung .mat svg { width: 100%; height: 100%; display: block; }
+  .canh.chan-dung .ten { font-family: var(--ttv-phong-tieu-de); font-weight: 800; font-size: 46px; color: var(--ttv-goc-dam); }
+  .canh.thong-diep .khung { background: var(--ttv-goc-nhat); padding: 46px 56px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .canh.thong-diep .nhan-nho { font-weight: 800; font-size: 26px; color: var(--ttv-goc-dam); letter-spacing: .02em; }
+  .canh.thong-diep .ca-dao { background: var(--ttv-the); border-radius: 22px; padding: 26px 30px; font-family: var(--ttv-phong-tap-doc); font-weight: 700; font-size: 38px; line-height: 1.45; }
+  .canh.thong-diep .giai { font-size: 26px; font-weight: 700; color: var(--ttv-chu-phu); line-height: 1.4; }
+  .nhan { position: absolute; left: 446px; top: 22px; z-index: 5; background: var(--ttv-goc-dam); color: #fff; font-weight: 800; font-size: 24px; padding: 8px 22px; border-radius: 999px; box-shadow: 0 3px 0 rgba(0, 48, 96, .18); display: none; white-space: nowrap; }
+  .tua { left: 22px; top: 46px; width: 376px; padding: 22px 24px; display: none; }
+  .tua .mat-nho { font-size: 20px; font-weight: 800; color: var(--ttv-goc-dam); text-transform: none; }
+  .tua h1 { margin: 6px 0 0; font-family: var(--ttv-phong-tieu-de); font-size: 40px; line-height: 1.12; font-weight: 800; color: var(--ttv-chu); }
+  .tua .trang { margin-top: 10px; font-size: 20px; font-weight: 700; color: var(--ttv-chu-phu); }
+  #trau { position: absolute; left: 34px; bottom: 6px; height: 330px; width: auto; transform-origin: 50% 100%; z-index: 4; }
+  .phu-de { left: 300px; right: 30px; bottom: 22px; min-height: 132px; padding: 16px 30px; display: none; align-items: center; justify-content: center; text-align: center; z-index: 6; }
+  .phu-de p { margin: 0; font-family: var(--ttv-phong-tap-doc); font-weight: 700; font-size: 34px; line-height: 1.35; color: var(--ttv-chu); }
+  .phu-de.to p { font-family: var(--ttv-phong-tieu-de); font-weight: 800; font-size: 52px; line-height: 1.15; color: var(--ttv-goc-dam); }
+  .phu-de .ai { position: absolute; left: 22px; top: -18px; background: var(--ttv-chinh); color: #fff; font-family: var(--ttv-phong); font-size: 20px; font-weight: 800; padding: 4px 16px; border-radius: 999px; display: none; }
+  .phu-de.loi-trau .ai { display: block; }
+  .phu-de.loi-trau::before { content: ""; position: absolute; left: -22px; bottom: 44px; border: 14px solid transparent; border-right: 18px solid var(--ttv-the); border-left: 0; }
+  .ket { left: 330px; top: 64px; width: 880px; height: 592px; padding: 40px 50px; display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 14px; }
+  .ket img { width: 470px; height: auto; }
+  .ket .ten { font-family: var(--ttv-phong-tieu-de); font-weight: 800; font-size: 40px; color: var(--ttv-goc-dam); }
+  .ket .dong { font-size: 26px; font-weight: 700; color: var(--ttv-chu); }
+  .ket .ban-quyen { margin-top: 12px; font-size: 21px; font-weight: 700; color: var(--ttv-chu-mo); }
+  .moc { position: absolute; right: 16px; top: 10px; font-size: 15px; font-weight: 800; color: rgba(0, 48, 96, .42); z-index: 7; }
+</style>
+</head>
+<body>
+<div id="san">
+  <svg id="nen" viewBox="0 0 1280 720" preserveAspectRatio="none">
+    <defs><linearGradient id="troi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ttv-troi)"/><stop offset="1" stop-color="#EAF7FD"/></linearGradient></defs>
+    <rect width="1280" height="720" fill="url(#troi)"/>
+    <circle id="mat-troi" cx="1150" cy="96" r="58" fill="var(--ttv-mat-troi)"/>
+    <circle cx="1150" cy="96" r="80" fill="var(--ttv-mat-troi)" opacity=".35"/>
+    <g id="may" fill="var(--ttv-may)">
+      <g><rect x="40" y="70" width="190" height="46" rx="23"/><circle cx="104" cy="70" r="34"/><circle cx="164" cy="78" r="24"/></g>
+      <g><rect x="560" y="30" width="150" height="36" rx="18"/><circle cx="610" cy="30" r="25"/><circle cx="654" cy="36" r="18"/></g>
+      <g><rect x="900" y="150" width="130" height="32" rx="16"/><circle cx="944" cy="150" r="21"/></g>
+      <g><rect x="1340" y="80" width="170" height="40" rx="20"/><circle cx="1396" cy="80" r="29"/></g>
+    </g>
+    <path d="M0 560 Q180 500 380 536 T780 528 T1120 534 T1280 520 V720 H0Z" fill="var(--ttv-lua-sang)"/>
+    <path d="M0 610 Q240 570 500 598 T1000 590 T1280 586 V720 H0Z" fill="var(--ttv-lua)"/>
+    <path d="M0 668 Q340 640 680 660 T1280 652 V720 H0Z" fill="var(--ttv-lua-dam)"/>
+  </svg>
+  <div class="the tua" id="tua"><div class="mat-nho" id="tua-nho"></div><h1 lang="vi" id="tua-ten"></h1><div class="trang" id="tua-trang"></div></div>
+  <div id="cac-canh"></div>
+  <div class="nhan" id="nhan" lang="vi"></div>
+  <div class="the ket" id="ket">
+    <img src="../../assets/logo.png" alt="Trường Tiếng Việt Của Em">
+    <div class="ten" id="ket-ten" lang="vi"></div>
+    <div class="dong">Giọng kể: Trâu Con · Trường Tiếng Việt Của Em</div>
+    <div class="dong">Nhạc: CVCEC tự soạn</div>
+    <div class="ban-quyen">Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026</div>
+  </div>
+  <img id="trau" src="../../assets/trau-reading.png" alt="">
+  <div class="the phu-de" id="phu-de"><span class="ai">Trâu Con</span><p lang="vi" id="phu-de-chu"></p></div>
+  <div class="moc">© CVCEC · Trường Tiếng Việt Của Em</div>
+</div>
+<script src="../../art.js"></script>
+<script>
+/* Dữ liệu do công cụ đưa vào: window.KB = { truyen: {...}, doan: [{ loai, bd, kt, ... }], tong } */
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const TRAU = {}; // ảnh Trâu Con chính thức, nạp sẵn
+  window.chuanBi = async function () {
+    const KB = window.KB, t = KB.truyen, cast = t.cast || {};
+    $('tua-nho').textContent = 'Trâu Con kể chuyện · Ngày ' + t.id;
+    $('tua-ten').textContent = t.title;
+    $('ket-ten').textContent = 'Trâu Con Kể Chuyện · ' + t.title;
+    const hop = $('cac-canh');
+    KB.doan.forEach((d, i) => {
+      const el = document.createElement('div');
+      el.className = 'the canh'; el.id = 'canh-' + i;
+      if (d.loai === 'nhan-vat') { el.classList.add('chan-dung'); el.innerHTML = `<div class="khung"><div class="mat">${ART.portrait(d.hinh, cast)}</div><div class="ten" lang="vi">${esc(d.ten)}</div></div>`; }
+      else if (d.loai === 'thong-diep') { el.classList.add('thong-diep'); el.innerHTML = `<div class="khung"><div class="nhan-nho">Ông bà ta có câu:</div><div class="ca-dao" lang="vi">${esc(d.caDao || '')}</div><div class="giai" lang="vi">${esc(d.giai || '')}</div></div>`; }
+      else if (d.canh) el.innerHTML = `<div class="khung">${ART.scene(d.canh, cast)}</div>`;
+      else return;
+      hop.appendChild(el);
+    });
+    document.querySelectorAll('.chan-dung svg.fit').forEach((svg) => { try { const b = svg.querySelector('g').getBBox(); const pd = 10, sz = Math.max(b.width, b.height) + pd * 2; svg.setAttribute('viewBox', `${b.x + b.width / 2 - sz / 2} ${b.y + b.height / 2 - sz / 2} ${sz} ${sz}`); } catch (e) { /* giữ khung */ } });
+    const tu = [...new Set(KB.doan.map((d) => d.trau).filter(Boolean))];
+    await Promise.all(tu.map((n) => new Promise((ok) => { const im = new Image(); im.onload = im.onerror = ok; im.src = '../../assets/trau-' + n + '.png'; TRAU[n] = im.src; })));
+    await Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((ok) => { im.onload = im.onerror = ok; })));
+    if (document.fonts) await document.fonts.ready;
+  };
+  const kep = (x, a, b) => Math.max(a, Math.min(b, x));
+  const muot = (x) => { x = kep(x, 0, 1); return x * x * (3 - 2 * x); };
+  let trauDang = '';
+  window.ve = function (gio) {
+    const KB = window.KB, D = KB.doan;
+    let i = D.findIndex((d) => gio >= d.bd && gio < d.kt); if (i < 0) i = gio < 0 ? 0 : D.length - 1;
+    const d = D[i];
+    // mây trôi chậm
+    $('may').setAttribute('transform', `translate(${-((gio * 9) % 1500)} 0)`);
+    // cảnh: đoạn hiện tại hiện dần trên đoạn trước (0,6 giây), phóng nhẹ chậm (≤ 6%)
+    document.querySelectorAll('.canh').forEach((c) => { c.style.display = 'none'; c.style.zIndex = 1; });
+    const coCanh = (k) => k >= 0 && $('canh-' + k);
+    let truoc = i - 1; while (truoc >= 0 && !coCanh(truoc)) truoc--;
+    const hien = d.loai === 'ket' ? -1 : coCanh(i) ? i : truoc; // màn kết: không giữ cảnh cũ
+    if (hien >= 0) {
+      const a = hien === i ? muot((gio - d.bd) / 0.6) : 1;
+      const c = $('canh-' + hien); c.style.display = 'block'; c.style.opacity = a; c.style.zIndex = 2;
+      c.style.transform = `translateY(${(1 - a) * 14}px)`;
+      const dd = D[hien], sv = c.querySelector('.khung > svg');
+      if (sv) sv.style.transform = `scale(${1 + 0.06 * kep((gio - dd.bd) / Math.max(1, dd.kt - dd.bd), 0, 1)})`;
+      if (a < 1 && truoc >= 0 && hien === i) { const c2 = $('canh-' + truoc); c2.style.display = 'block'; c2.style.opacity = 1; c2.style.transform = 'none'; }
+    }
+    // nhãn trang
+    const nhan = $('nhan');
+    if (d.nhan) { nhan.style.display = 'block'; nhan.textContent = d.nhan; nhan.style.opacity = muot((gio - d.bd) / 0.6); } else nhan.style.display = 'none';
+    // tựa truyện bên trái
+    const tua = $('tua');
+    if (d.loai !== 'ket' && d.loai !== 'mo') { tua.style.display = 'block'; $('tua-trang').textContent = d.trang || ''; } else tua.style.display = 'none';
+    // màn kết
+    const ket = $('ket');
+    if (d.loai === 'ket') { ket.style.display = 'flex'; ket.style.opacity = muot((gio - d.bd) / 0.8); } else ket.style.display = 'none';
+    // Trâu Con: chỉ dịch chuyển, phóng đều, xoay nhẹ (không lật, không kéo méo)
+    const tr = $('trau');
+    if (d.trau && d.trau !== trauDang) { trauDang = d.trau; tr.src = TRAU[d.trau] || ('../../assets/trau-' + d.trau + '.png'); }
+    const vao = muot((gio - d.bd) / 0.35), nhun = Math.sin(gio * 2.1) * 6, xoay = Math.sin(gio * 1.05) * 2.2;
+    const noi = d.trauNoi && gio >= d.bd && gio < d.kt ? Math.abs(Math.sin(gio * 7)) * 4 : 0;
+    const phong = (d.loai === 'ket' ? 0.92 : 1) * (0.94 + 0.06 * vao);
+    tr.style.transform = `translateY(${nhun - noi}px) rotate(${xoay}deg) scale(${phong})`;
+    // phụ đề tiếng Việt trên thẻ trắng
+    const pd = $('phu-de'), cue = (d.cau || []).find((c) => gio >= c.bd && gio < c.kt);
+    if (cue) {
+      pd.style.display = 'flex';
+      pd.classList.toggle('to', !!d.chuTo); pd.classList.toggle('loi-trau', !!d.trauNoi);
+      if ($('phu-de-chu').textContent !== cue.chu) $('phu-de-chu').textContent = cue.chu;
+    } else pd.style.display = 'none';
+  };
+})();
+</script>
+</body>
+</html>
