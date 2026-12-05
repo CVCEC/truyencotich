@@ -1,0 +1,21 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 28). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "Belling the Cat",
+  "hook": "The mouse family came up with a very good plan to escape from the cat. But there was one problem… Listen and see what the problem is!",
+  "chars": [
+    "The mice. They are afraid of the cat and meet to find a way to deal with it.",
+    "The cat. Very good at catching mice."
+  ],
+  "pages": [
+    "In a house there was a cat who was very good at catching mice. The mouse family was very scared and didn't dare come out of their hole.",
+    "The mice held a meeting to discuss how to deal with the cat.",
+    "A little mouse said: “Let's put a bell around the cat's neck. Wherever the cat goes, the bell will jingle, and we'll know to run and hide.” They all cheered: “Great idea!”",
+    "But who would go and put the bell on the cat? Every mouse was scared, and they kept pushing the job onto each other.",
+    "The old sewer rat said: “It was your idea, so you go!” The little mouse trembled: “I… I'm very small, I don't dare!”",
+    "In the end, no one dared to go. However good the plan was, it was left undone, and the cat still lay in wait to catch mice as before."
+  ],
+  "asides": {
+    "6": "Having a good idea is one thing, but someone also has to dare to do it, everyone!"
+  },
+  "msg": "Saying is easy; doing is hard. A good idea only succeeds when someone dares to take on the job and get to work."
+}

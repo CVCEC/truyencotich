@@ -1,0 +1,24 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 27). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Legend of Ba Bể Lake",
+  "hook": "In the mountains of northern Vietnam there is a very beautiful lake called Ba Bể Lake. People long ago said the lake came to be because of an old beggar woman. Listen to my story!",
+  "chars": [
+    "The old beggar woman. A god who has turned into an old woman to test people's hearts.",
+    "The widow and her son. Poor but kind, they help the old woman.",
+    "The villagers. They only care about feasting and chase the old woman away."
+  ],
+  "pages": [
+    "Long ago, in a mountain area in the north, the villagers held a big festival. Everyone was eating, drinking and having fun.",
+    "An old beggar woman in ragged clothes came to ask for food. No one gave her anything, and people even chased her away.",
+    "Only a poor widow and her son took the old woman home, gave her a meal and let her stay the night.",
+    "That night, the place where the old woman lay suddenly shone brightly. The widow and her son knew the old woman was no ordinary person.",
+    "In the morning, the old woman gave them a packet of ashes and two rice husks: “A great flood is coming. Sprinkle the ashes around your house, and the rice husks will become boats.”",
+    "That night, water burst up from the ground and flooded the whole village. The widow's house was not flooded. The two rice husks turned into two boats.",
+    "The widow and her son rowed out to rescue the people in danger, no matter who had chased the old woman away.",
+    "The sunken land became a wide lake, called Ba Bể Lake. The widow's house became a small island in the middle of the lake."
+  ],
+  "asides": {
+    "8": "Ba Bể Lake is one of the largest natural freshwater lakes in Vietnam, everyone!"
+  },
+  "msg": "Help people who are in difficulty, and don't turn anyone away because of how they look. Kindness will be rewarded."
+}

@@ -1,0 +1,23 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 13). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Blind Men and the Elephant",
+  "hook": "Five fortune-tellers had never seen an elephant. Each one touched one part and described the elephant completely differently. Listen and see who is right!",
+  "chars": [
+    "The fortune-tellers. Five blind fortune-tellers, each thinking he knows best.",
+    "The elephant. A huge animal with a long trunk, big ears and legs like pillars.",
+    "The elephant keeper. The man who looks after the elephant."
+  ],
+  "pages": [
+    "Five blind fortune-tellers were sitting and chatting together. They had never known what an elephant looked like.",
+    "Hearing that an elephant was passing by, they put their money together and asked the elephant keeper to let them see it. Since they could not see, each of them touched one part of the elephant.",
+    "The man who touched the trunk said: “The elephant is long and wriggly like a leech.” The man who touched the tusk said: “No! It's hard and stiff like a carrying pole.”",
+    "The man who touched the ear argued: “Not at all! It's broad and flat like a rice-winnowing fan.”",
+    "The man who touched the leg said: “It stands tall like a pillar of the village hall.” The man who touched the tail said: “It's short and stubby like a worn-out broom.”",
+    "Each man thought he was right, and no one would listen to anyone else. The five of them argued so loudly that the whole corner of the market could hear.",
+    "The elephant keeper laughed and said: “Each of you touched only one part. To know an elephant, you have to look at the whole animal!”"
+  ],
+  "asides": {
+    "7": "Each of them was a little bit right, but none of them was completely right, everyone!"
+  },
+  "msg": "To understand something properly, we must look at the whole thing, not just one part. Listen to what other people think."
+}

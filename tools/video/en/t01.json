@@ -1,0 +1,25 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 1). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Legend of the Buffalo",
+  "hook": "Hello everyone! Today I'm telling a story about my own buffalo family. Why do buffaloes love to eat grass and work so hard ploughing the fields? Let's listen together!",
+  "chars": [
+    "The Jade Emperor. The king of heaven, who cares for the people on earth.",
+    "The seed-sowing god. He was given seeds to take down to earth, but he worked in a hurry.",
+    "The farmer. He grows rice and treasures the buffalo.",
+    "The buffalo. Big, strong and gentle, he helps people plough the fields."
+  ],
+  "pages": [
+    "Once upon a time, the people on earth did not have much rice to eat. The Jade Emperor looked down from heaven and felt very sorry for them.",
+    "The Jade Emperor called a god to him and gave him a bag of rice seeds and grass seeds. He told him: “Sow one handful of grass every three steps!”",
+    "The god took the bag of seeds and flew down to earth. He walked very fast and did everything in a great hurry.",
+    "Because he was in a hurry, the god remembered the instructions wrongly. At every single step he sowed three handfuls of grass. Soon grass seeds had fallen everywhere.",
+    "The grass grew thick and wild and spread into the rice fields. The farmers pulled weeds all day long, but they could never pull them all.",
+    "When the Jade Emperor found out, he was very angry. He punished the god: “You must go down to earth and eat all the grass you sowed by mistake!”",
+    "And so the god turned into a big, strong buffalo. The buffalo went down to earth and grazed on grass day after day.",
+    "From then on, the buffalo ate grass and also helped the farmers plough their fields. Everyone loved the buffalo because he was gentle and hard-working."
+  ],
+  "asides": {
+    "7": "This is where my family began, everyone!"
+  },
+  "msg": "Whatever we do, we need to be careful and listen closely to instructions. When we make a mistake, let's work hard to fix it."
+}

@@ -1,0 +1,24 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 6). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "Here Is My Wisdom",
+  "hook": "Oh, there's a buffalo in this story! Why does the tiger have black stripes, and why don't we buffaloes have upper front teeth? Listen to my story, it's very funny!",
+  "chars": [
+    "The tiger. A big, strong animal who doesn't yet understand what wisdom is.",
+    "The farmer. A man who ploughs the fields. He is small but very clever.",
+    "The buffalo. The farmer's friend, who loves to laugh."
+  ],
+  "pages": [
+    "A farmer was ploughing his field with his buffalo. A tiger passed by and thought it strange: the buffalo was so big and strong, yet it let a small human tell it what to do.",
+    "The tiger asked: “Hey, buffalo, you are so big, why do you let a human order you around?” The buffalo answered: “Humans are small, but they have wisdom.”",
+    "The tiger was very curious. He went to the farmer: “What is wisdom? Show it to me!” The farmer thought for a moment and said: “I left my wisdom at home.”",
+    "He added: “I'll go and get it, but I'm afraid you'll eat my buffalo. Let me tie you to a tree first.” The tiger wanted to see wisdom so much that he agreed at once.",
+    "The farmer piled straw around the tree and set it on fire: “Here is my wisdom!”",
+    "The fire burned. The tiger struggled and struggled until the rope broke, then ran for his life into the forest. His shiny golden fur was scorched into black stripes.",
+    "Seeing this, the buffalo laughed and laughed and could not stop. He laughed so hard that he knocked his jaw against a rock and broke his upper teeth.",
+    "That is why, to this day, the tiger has black-striped fur and the buffalo has no teeth in his upper jaw."
+  ],
+  "asides": {
+    "8": "It's true, everyone! We buffaloes have no upper front teeth. We chew grass with our back teeth."
+  },
+  "msg": "Wisdom helps people do things bigger than their strength. And don't laugh at others when something bad happens to them."
+}
