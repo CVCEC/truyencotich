@@ -1,0 +1,21 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện trong truyen-21-30.js, Ngày 23). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Legend of the Rice Plant",
+  "hook": "Long ago, rice grains were big and round, and they rolled home by themselves! Why are rice grains so tiny now? Let me tell you.",
+  "chars": [
+    "The magic rice grain. A big round grain that can roll home by itself.",
+    "The lazy woman. She will not tidy her house, and she has a quick temper.",
+    "The farmers. Today they work very hard to plant and harvest rice."
+  ],
+  "pages": [
+    "Once upon a time, rice grains were as big and round as balls. When the rice was ripe, the grains rolled to every house by themselves.",
+    "People only had to sweep their houses clean and open their doors wide to welcome the rice inside.",
+    "There was a woman who was very lazy. The rice season had come, but her house was still messy and she had not swept at all.",
+    "A rice grain rolled up to her door. She swept the floor in a frantic rush and, annoyed, swung her broom hard at the rice grain.",
+    "The rice grain broke into thousands of tiny pieces. Sadly, it said: “From now on, if you want rice to eat, you must go out to the fields to harvest it.”",
+    "Since then, rice grains have been tiny and no longer roll home. Farmers must plant, harvest and dry the rice with very hard work.",
+    "That is why every grain of rice is precious. We must value it and eat all the rice in our bowl."
+  ],
+  "asides": { "7": "Eat up all the rice in your bowl! Every grain holds the hard work of the farmers." },
+  "msg": "Be hard-working and tidy, and value every grain of rice and the farmers who grow it."
+}

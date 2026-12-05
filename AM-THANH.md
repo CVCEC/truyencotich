@@ -2,6 +2,8 @@
 
 Đặt file .mp3 vào thư mục `audio/`, đúng tên ở cột đầu. Trang sẽ tự dùng file ghi âm; trang nào chưa có file thì dùng giọng đọc có sẵn của máy.
 
+Từ 04-12-2026 có thêm lời Trâu Con (mở đầu, chen vào trang) và thẻ nhân vật: dùng ở nút loa của thẻ nhân vật và trong video kể chuyện (`tools/dung-video.mjs` tự chèn khi tệp đã có).
+
 ## Ngày 1: Sự tích con trâu
 
 | File | Lời đọc |
@@ -16,6 +18,12 @@
 | t01-p07.mp3 | Thế là vị thần hóa thành một con trâu to khỏe. Trâu xuống trần gian, ngày ngày gặm cỏ. |
 | t01-p08.mp3 | Từ đó, trâu vừa ăn cỏ vừa giúp bác nông dân cày ruộng. Ai cũng quý trâu vì trâu hiền lành và chăm chỉ. |
 | t01-thong-diep.mp3 | Làm việc gì cũng cần cẩn thận và nghe kỹ lời dặn. Khi lỡ mắc lỗi, mình hãy chăm chỉ sửa lỗi. |
+| t01-mo-dau.mp3 | Chào các bạn! Hôm nay mình kể chuyện về chính họ hàng nhà trâu chúng mình. Vì sao trâu thích ăn cỏ và chăm chỉ cày ruộng? Các bạn cùng nghe nhé! |
+| t01-nv1.mp3 | Ngọc Hoàng. Vị vua trên trời, thương người dưới trần gian. |
+| t01-nv2.mp3 | Vị thần gieo hạt. Được giao mang hạt giống xuống trần gian nhưng làm việc vội vàng. |
+| t01-nv3.mp3 | Bác nông dân. Người trồng lúa, rất quý con trâu. |
+| t01-nv4.mp3 | Con trâu. To khỏe, hiền lành, giúp người cày ruộng. |
+| t01-p07-tc.mp3 | Họ hàng nhà mình bắt đầu từ đây đấy các bạn ạ! |
 
 ## Ngày 2: Cây tre trăm đốt
 
@@ -31,6 +39,11 @@
 | t02-p07.mp3 | Về đến nhà, anh đọc “khắc nhập”, cây tre lại liền như cũ. Phú ông tò mò chạm vào thì bị dính chặt vào cây tre, gỡ mãi không ra. |
 | t02-p08.mp3 | Phú ông sợ quá, xin lỗi và hứa gả con gái cho anh. Anh Khoai đọc “khắc xuất” để thả phú ông ra. Anh Khoai thật thà được sống hạnh phúc bên vợ hiền. |
 | t02-thong-diep.mp3 | Đã hứa thì phải giữ lời. Người thật thà, chăm chỉ sẽ được giúp đỡ, còn người tham lam, lật lọng sẽ phải xấu hổ. |
+| t02-mo-dau.mp3 | Các bạn có biết câu thần chú “khắc nhập, khắc xuất” không? Hôm nay mình kể chuyện anh Khoai hiền lành và cây tre trăm đốt kỳ lạ nhé! |
+| t02-nv1.mp3 | Anh Khoai. Chàng trai nghèo, làm thuê cho nhà phú ông. |
+| t02-nv2.mp3 | Phú ông. Người giàu có trong làng nhưng hay lừa người. |
+| t02-nv3.mp3 | Ông Bụt. Ông tiên tốt bụng, hay giúp người hiền. |
+| t02-nv4.mp3 | Con gái phú ông. Cô gái xinh đẹp, sau này lấy anh Khoai. |
 
 ## Ngày 3: Cây khế
 
@@ -46,6 +59,10 @@
 | t03-p07.mp3 | Chim lại đến ăn khế. Người anh may hẳn túi mười hai gang. Ra đến đảo, anh nhét vàng đầy túi, đầy cả túi áo. |
 | t03-p08.mp3 | Túi vàng nặng quá, chim mỏi cánh. Người anh cùng túi vàng rơi tõm xuống biển. Vàng chìm mất, anh bám được tấm ván trôi vào bờ và mới biết hối hận. |
 | t03-thong-diep.mp3 | Đừng tham lam. Biết đủ, biết chia sẻ thì sẽ sống vui vẻ và được mọi người quý mến. |
+| t03-mo-dau.mp3 | “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng.” Các bạn đã nghe câu này chưa? Đó là lời của chú chim thần trong truyện Cây khế đấy! |
+| t03-nv1.mp3 | Người anh. Lấy hết của cải cha mẹ để lại, chỉ cho em một cây khế. |
+| t03-nv2.mp3 | Người em. Nghèo nhưng chăm chỉ, chăm sóc cây khế rất chu đáo. |
+| t03-nv3.mp3 | Chim thần. Con chim lạ đến ăn khế và trả ơn bằng vàng. |
 
 ## Ngày 4: Bánh chưng, bánh giầy
 
@@ -61,6 +78,12 @@
 | t04-p07.mp3 | Đến ngày lễ, vua nếm bánh của Lang Liêu, thấy ngon lại có ý nghĩa sâu xa: bánh làm từ hạt gạo, thứ nuôi sống mọi người. |
 | t04-p08.mp3 | Vua truyền ngôi cho Lang Liêu. Từ đó, mỗi dịp Tết, người Việt gói bánh chưng, bánh giầy để nhớ ơn tổ tiên. |
 | t04-thong-diep.mp3 | Những thứ giản dị do bàn tay mình làm ra, như hạt gạo, lại là quý nhất. Hãy luôn nhớ ơn ông bà, tổ tiên. |
+| t04-mo-dau.mp3 | Tết đến các bạn có ăn bánh chưng không? Vì sao bánh chưng lại vuông? Hôm nay mình kể chuyện chàng Lang Liêu nhé! |
+| t04-nv1.mp3 | Vua Hùng. Nhà vua đã già, muốn chọn người nối ngôi. |
+| t04-nv2.mp3 | Lang Liêu. Người con thứ mười tám của vua, sống giản dị, chăm trồng lúa. |
+| t04-nv3.mp3 | Các lang. Những người anh của Lang Liêu, chỉ lo tìm của ngon vật lạ. |
+| t04-nv4.mp3 | Vị thần. Hiện ra trong giấc mơ, chỉ cho Lang Liêu điều quý nhất. |
+| t04-p08-tc.mp3 | Tết này các bạn thử phụ bố mẹ xếp lá dong gói bánh nhé! |
 
 ## Ngày 5: Thánh Gióng
 
@@ -76,6 +99,12 @@
 | t05-p07.mp3 | Thắng giặc, Gióng cởi áo giáp để lại, rồi cùng ngựa sắt bay lên đỉnh núi Sóc và bay thẳng về trời. |
 | t05-p08.mp3 | Nhân dân nhớ ơn, gọi Gióng là Thánh Gióng và lập đền thờ. Hằng năm, làng Gióng mở hội để tưởng nhớ người anh hùng. |
 | t05-thong-diep.mp3 | Khi quê hương cần, mọi người cùng góp sức thì sẽ làm nên việc lớn. Ai cũng có thể góp một phần, dù nhỏ. |
+| t05-mo-dau.mp3 | Có một cậu bé lên ba tuổi vẫn chưa biết nói, vậy mà sau này trở thành người anh hùng cưỡi ngựa sắt đánh giặc. Các bạn cùng mình nghe chuyện Thánh Gióng nhé! |
+| t05-nv1.mp3 | Gióng. Cậu bé làng Gióng, lớn lên thành tráng sĩ đánh giặc. |
+| t05-nv2.mp3 | Mẹ Gióng. Bà mẹ nghèo, thương con hết lòng. |
+| t05-nv3.mp3 | Sứ giả. Người được vua sai đi tìm người tài đánh giặc. |
+| t05-nv4.mp3 | Ngựa sắt. Con ngựa bằng sắt, biết phun lửa. |
+| t05-p08-tc.mp3 | Hội Gióng bây giờ vẫn được mở mỗi mùa xuân đấy các bạn ạ! |
 
 ## Ngày 6: Trí khôn của ta đây
 
@@ -91,6 +120,11 @@
 | t06-p07.mp3 | Trâu thấy thế cười ngặt nghẽo, cười mãi, cười đến nỗi đập hàm vào tảng đá, gãy mất hàm răng trên. |
 | t06-p08.mp3 | Vì thế mà đến bây giờ, hổ có bộ lông vằn đen, còn trâu thì không có răng ở hàm trên. |
 | t06-thong-diep.mp3 | Trí khôn giúp con người làm được việc lớn hơn sức mình. Và đừng cười chê khi người khác gặp chuyện không may. |
+| t06-mo-dau.mp3 | Ơ, truyện này có bạn trâu đấy! Vì sao hổ có vằn đen, còn trâu chúng mình không có răng hàm trên? Các bạn nghe mình kể nhé, buồn cười lắm! |
+| t06-nv1.mp3 | Con hổ. Con vật to khỏe nhưng chưa hiểu trí khôn là gì. |
+| t06-nv2.mp3 | Bác nông dân. Người cày ruộng, nhỏ bé nhưng rất thông minh. |
+| t06-nv3.mp3 | Con trâu. Bạn của bác nông dân, hay cười. |
+| t06-p08-tc.mp3 | Thật đấy các bạn ạ! Trâu chúng mình không có răng cửa hàm trên, mình nhai cỏ bằng răng hàm phía trong. |
 
 ## Ngày 7: Sự tích dưa hấu
 
@@ -106,6 +140,11 @@
 | t07-p07.mp3 | An Tiêm khắc tên mình lên vỏ dưa rồi thả xuống biển, mong sóng đưa dưa về đất liền. |
 | t07-p08.mp3 | Vua nhận được quả dưa, hiểu ra An Tiêm nói đúng, liền cho đón cả nhà về. Từ đó, dưa hấu được trồng khắp nơi. |
 | t07-thong-diep.mp3 | Dù gặp khó khăn, nếu kiên trì và chăm chỉ lao động, mình sẽ tạo ra được những điều tốt đẹp. |
+| t07-mo-dau.mp3 | Quả dưa hấu vỏ xanh, ruột đỏ, ăn ngọt mát. Các bạn có biết ai là người đầu tiên trồng dưa hấu không? Mình kể chuyện Mai An Tiêm nhé! |
+| t07-nv1.mp3 | Mai An Tiêm. Con nuôi của vua Hùng, thông minh và chăm chỉ. |
+| t07-nv2.mp3 | Vợ An Tiêm. Luôn ở bên chồng, cùng chồng vượt khó. |
+| t07-nv3.mp3 | Vua Hùng. Nhà vua nóng giận nhưng biết nhận ra điều đúng. |
+| t07-nv4.mp3 | Đàn chim. Mang hạt giống lạ đến hòn đảo. |
 
 ## Ngày 8: Sơn Tinh, Thủy Tinh
 
@@ -121,6 +160,12 @@
 | t08-p07.mp3 | Cuối cùng, Thủy Tinh mệt mỏi, đành rút nước về. Sơn Tinh vẫn vững vàng trên núi. |
 | t08-p08.mp3 | Nhưng Thủy Tinh vẫn chưa nguôi giận. Năm nào cũng vậy, Thủy Tinh lại dâng nước đánh Sơn Tinh. Vì thế, hằng năm có mùa mưa lũ. |
 | t08-thong-diep.mp3 | Người xưa dùng câu chuyện để giải thích mùa mưa lũ. Truyện khen ngợi sự kiên cường trước thiên tai, và nhắc chúng mình: thua thì đừng nổi giận làm hại người khác. |
+| t08-mo-dau.mp3 | Vì sao năm nào cũng có mùa mưa lũ? Người xưa kể rằng đó là do thần nước vẫn còn giận thần núi đấy! Các bạn nghe mình kể nhé. |
+| t08-nv1.mp3 | Vua Hùng. Nhà vua muốn kén cho con gái một người chồng tài giỏi. |
+| t08-nv2.mp3 | Mị Nương. Công chúa xinh đẹp, hiền dịu. |
+| t08-nv3.mp3 | Sơn Tinh. Thần núi, có tài dời non, nâng đồi. |
+| t08-nv4.mp3 | Thủy Tinh. Thần nước, có tài gọi mưa, hô gió. |
+| t08-p08-tc.mp3 | Người Việt ngày xưa đắp đê để giữ nước, giỏi như Sơn Tinh vậy! |
 
 ## Ngày 9: Tấm Cám
 
@@ -138,6 +183,12 @@
 | t09-p09.mp3 | Một bà cụ bán nước mang quả thị về nhà. Mỗi khi bà đi vắng, cô Tấm bước ra từ quả thị, quét dọn nhà cửa, nấu cơm giúp bà. |
 | t09-p10.mp3 | Nhà vua ghé quán nước, nhận ra miếng trầu têm cánh phượng do Tấm làm, liền đón Tấm về cung. Mẹ con Cám xấu hổ, bỏ đi nơi khác. |
 | t09-thong-diep.mp3 | Ở hiền thì gặp lành. Người hiền lành, chăm chỉ sẽ được giúp đỡ, và điều tốt luôn thắng điều xấu. |
+| t09-mo-dau.mp3 | Đây là một trong những truyện cổ tích nổi tiếng nhất Việt Nam. Cô Tấm hiền lành đã gặp rất nhiều chuyện, các bạn cùng mình theo dõi nhé! |
+| t09-nv1.mp3 | Tấm. Cô gái mồ côi, hiền lành, chăm chỉ. |
+| t09-nv2.mp3 | Cám. Em cùng cha khác mẹ của Tấm, lười biếng và hay ghen tị. |
+| t09-nv3.mp3 | Dì ghẻ. Mẹ của Cám, đối xử tệ với Tấm. |
+| t09-nv4.mp3 | Ông Bụt. Luôn hiện lên giúp Tấm mỗi khi Tấm khóc. |
+| t09-nv5.mp3 | Nhà vua. Nhận ra Tấm nhờ chiếc giày và miếng trầu. |
 
 ## Ngày 10: Sọ Dừa
 
@@ -154,6 +205,11 @@
 | t10-p08.mp3 | Hai cô chị ghen ghét, đẩy em xuống biển. Một con cá to nuốt cô út vào bụng. Nhờ con dao, cô thoát ra và dạt vào một hòn đảo. |
 | t10-p09.mp3 | Cô dùng đá lửa nhóm bếp, nuôi gà. Một hôm thuyền quan trạng đi qua, gà gáy vang. Vợ chồng đoàn tụ. Hai cô chị xấu hổ bỏ đi. |
 | t10-thong-diep.mp3 | Đừng đánh giá người khác qua vẻ bề ngoài. Tấm lòng tốt và tài năng thật mới là điều quý giá. |
+| t10-mo-dau.mp3 | Có một cậu bé sinh ra tròn như quả dừa, không có chân tay. Vậy mà cậu lại chăn bò giỏi nhất vùng! Các bạn nghe mình kể chuyện Sọ Dừa nhé. |
+| t10-nv1.mp3 | Sọ Dừa. Cậu bé tròn như quả dừa, thật ra là chàng trai tài giỏi. |
+| t10-nv2.mp3 | Bà mẹ. Người mẹ nghèo, thương con hết lòng. |
+| t10-nv3.mp3 | Cô út. Con gái út nhà phú ông, đối xử tử tế với Sọ Dừa. |
+| t10-nv4.mp3 | Hai cô chị. Coi thường Sọ Dừa, sau lại ghen tị với em. |
 
 ## Ngày 11: Con Rồng cháu Tiên
 
@@ -169,6 +225,12 @@
 | t11-p07.mp3 | Người con trưởng theo mẹ lên làm vua, lấy hiệu là Hùng Vương, đóng đô ở Phong Châu, đặt tên nước là Văn Lang. |
 | t11-p08.mp3 | Vì thế, người Việt luôn tự hào là con Rồng cháu Tiên, và gọi nhau thân thương là đồng bào, nghĩa là cùng một bọc sinh ra. |
 | t11-thong-diep.mp3 | Người Việt ở khắp nơi đều chung một cội nguồn, là anh em một nhà. Chúng mình hãy yêu thương và giúp đỡ nhau. |
+| t11-mo-dau.mp3 | Các bạn có biết vì sao người Việt mình tự hào là “con Rồng cháu Tiên” không? Dù các bạn đang sống ở đâu, câu chuyện này cũng là chuyện của các bạn đấy! |
+| t11-nv1.mp3 | Lạc Long Quân. Vị thần nòi rồng sống dưới biển, giúp dân diệt yêu quái, dạy dân trồng trọt. |
+| t11-nv2.mp3 | Âu Cơ. Nàng tiên xinh đẹp sống trên núi cao. |
+| t11-nv3.mp3 | Một trăm người con. Nở ra từ một bọc trăm trứng, khỏe mạnh như thần. |
+| t11-nv4.mp3 | Vua Hùng. Người con trưởng, vị vua đầu tiên của nước Văn Lang. |
+| t11-p08-tc.mp3 | Các bạn ở Canada hay ở bất cứ đâu cũng là con Rồng cháu Tiên đấy! |
 
 ## Ngày 12: Ba lưỡi rìu
 
@@ -183,6 +245,10 @@
 | t12-p06.mp3 | Lần thứ ba, Bụt mang lên một lưỡi rìu sắt. Chàng mừng rỡ reo lên: “Đúng rồi! Đây mới là rìu của con!” |
 | t12-p07.mp3 | Bụt khen: “Con thật là người thật thà!” Rồi Bụt tặng chàng cả ba lưỡi rìu làm phần thưởng. |
 | t12-thong-diep.mp3 | Thật thà là đức tính quý giá. Người thật thà luôn được mọi người tin yêu và quý trọng. |
+| t12-mo-dau.mp3 | Nếu có người đưa cho các bạn một chiếc rìu bằng vàng và hỏi “Có phải của con không?”, các bạn sẽ trả lời thế nào? Cùng nghe chuyện chàng tiều phu nhé! |
+| t12-nv1.mp3 | Chàng tiều phu. Chàng trai nghèo, sống bằng nghề đốn củi. |
+| t12-nv2.mp3 | Ông Bụt. Hiện lên giúp đỡ và thử lòng chàng tiều phu. |
+| t12-p07-tc.mp3 | Thật thà lúc nào cũng đáng quý các bạn nhỉ! |
 
 ## Ngày 13: Thầy bói xem voi
 
@@ -197,6 +263,11 @@
 | t13-p06.mp3 | Ông nào cũng cho là mình đúng, không ai chịu nghe ai. Năm ông cãi nhau ầm ĩ cả một góc chợ. |
 | t13-p07.mp3 | Người quản voi cười bảo: “Các ông ai cũng chỉ sờ một phần. Muốn biết con voi, phải xem toàn bộ cả con!” |
 | t13-thong-diep.mp3 | Muốn hiểu đúng một việc, phải xem xét toàn bộ, đừng chỉ nhìn một phần. Hãy lắng nghe ý kiến của người khác. |
+| t13-mo-dau.mp3 | Năm ông thầy bói chưa bao giờ nhìn thấy con voi. Mỗi ông sờ một chỗ rồi tả con voi khác hẳn nhau. Các bạn nghe xem ai đúng nhé! |
+| t13-nv1.mp3 | Các ông thầy bói. Năm ông thầy bói mù, ông nào cũng nghĩ mình hiểu biết nhất. |
+| t13-nv2.mp3 | Con voi. Con vật to lớn, có vòi dài, tai to, chân như cột. |
+| t13-nv3.mp3 | Người quản voi. Người chăm sóc con voi. |
+| t13-p07-tc.mp3 | Mỗi ông đúng một chút, nhưng chưa ai đúng hết các bạn ạ! |
 
 ## Ngày 14: Ếch ngồi đáy giếng
 
@@ -211,6 +282,11 @@
 | t14-p06.mp3 | Một chú trâu đi qua. Ếch không chịu tránh. May mà chú trâu dừng chân kịp, ếch suýt nữa bị giẫm bẹp. Ếch sợ hết hồn! |
 | t14-p07.mp3 | Từ hôm ấy, ếch hiểu rằng thế giới rộng lớn lắm. Mình còn nhỏ bé, còn phải học hỏi nhiều để thêm hiểu biết. |
 | t14-thong-diep.mp3 | Thế giới rất rộng lớn. Đừng vội cho mình là giỏi nhất, hãy luôn khiêm tốn và học hỏi thêm. |
+| t14-mo-dau.mp3 | Có một bạn ếch sống trong giếng lâu đến nỗi tưởng bầu trời chỉ bé bằng cái vung. Ở cuối truyện có một bạn trâu xuất hiện đấy, các bạn chú ý nhé! |
+| t14-nv1.mp3 | Con ếch. Sống lâu ngày trong giếng, tưởng mình là chúa tể. |
+| t14-nv2.mp3 | Cua, ốc, nhái. Những con vật nhỏ bé sống trong giếng. |
+| t14-nv3.mp3 | Chú trâu. Đi ngang qua cánh đồng. |
+| t14-p06-tc.mp3 | May quá, bạn trâu đã kịp dừng chân! |
 
 ## Ngày 15: Sự tích chú Cuội cung trăng
 
@@ -226,6 +302,11 @@
 | t15-p07.mp3 | Cây đa bay lên tận cung trăng, mang theo cả chú Cuội. Từ đó, chú Cuội ngồi dưới gốc đa trên Mặt Trăng. |
 | t15-p08.mp3 | Mỗi dịp Tết Trung thu, các bạn nhỏ rước đèn, ngắm trăng. Nhìn lên Mặt Trăng, ai cũng thấy bóng cây đa và chú Cuội. |
 | t15-thong-diep.mp3 | Hãy nhớ và làm theo lời dặn của người thân. Giúp đỡ người ốm đau là việc làm rất đáng quý. |
+| t15-mo-dau.mp3 | Đêm Trung thu, nhìn lên Mặt Trăng các bạn thấy bóng cây đa và chú Cuội không? Mình kể cho các bạn nghe vì sao chú Cuội lại ở trên đó nhé! |
+| t15-nv1.mp3 | Chú Cuội. Người tiều phu tốt bụng, dùng lá cây đa thần cứu người. |
+| t15-nv2.mp3 | Vợ chú Cuội. Hay quên, lỡ quên mất lời chồng dặn. |
+| t15-nv3.mp3 | Cây đa thần. Cây đa có lá chữa được bệnh. |
+| t15-p08-tc.mp3 | Trung thu này các bạn nhìn kỹ Mặt Trăng xem có thấy chú Cuội không nhé! |
 
 ## Ngày 16: Cóc kiện Trời
 
@@ -241,6 +322,11 @@
 | t16-p07.mp3 | Trời hứa làm mưa ngay, lại dặn: “Lần sau muốn mưa, cậu Cóc chỉ cần nghiến răng là ta cho mưa xuống.” |
 | t16-p08.mp3 | Cóc về đến nơi thì mưa đã xuống ào ào. Ruộng đồng lại xanh tươi. Ai cũng cảm ơn Cóc. Muôn loài đoàn kết thì việc khó mấy cũng làm được. |
 | t16-thong-diep.mp3 | Nhỏ bé nhưng dũng cảm, biết đoàn kết và có kế hoạch thì làm được việc lớn. Hãy dám lên tiếng vì điều tốt cho mọi người. |
+| t16-mo-dau.mp3 | Một bạn cóc bé xíu dám lên tận nhà Trời để kiện! Các bạn đoán xem cóc có thắng không nhé? |
+| t16-nv1.mp3 | Cóc. Nhỏ bé nhưng gan dạ và thông minh. |
+| t16-nv2.mp3 | Các bạn của Cóc. Cua, Gấu, Cọp, Ong và Cáo cùng đi với Cóc. |
+| t16-nv3.mp3 | Ngọc Hoàng. Vua trên trời, lo việc mưa nắng. |
+| t16-nv4.mp3 | Thần Sét. Vị thần giữ việc làm sấm sét. |
 
 ## Ngày 17: Sự tích Hồ Gươm
 
@@ -256,6 +342,12 @@
 | t17-p07.mp3 | Một năm sau, vua đi thuyền dạo chơi trên hồ Tả Vọng. Bỗng một con Rùa Vàng nổi lên: “Bệ hạ hãy hoàn gươm lại cho Long Quân!” |
 | t17-p08.mp3 | Vua trao gươm, Rùa Vàng ngậm gươm lặn xuống nước. Từ đó, hồ được gọi là Hồ Hoàn Kiếm, hay Hồ Gươm. |
 | t17-thong-diep.mp3 | Lòng yêu nước và sự đồng lòng của nhân dân giúp đất nước chiến thắng. Mượn của ai thì phải trả lại. |
+| t17-mo-dau.mp3 | Giữa Thủ đô Hà Nội có một cái hồ rất đẹp tên là Hồ Gươm. Vì sao hồ lại có tên như vậy? Các bạn cùng mình nghe chuyện thanh gươm thần nhé! |
+| t17-nv1.mp3 | Lê Lợi. Người lãnh đạo nghĩa quân Lam Sơn, sau làm vua. |
+| t17-nv2.mp3 | Lê Thận. Người đánh cá, kéo lưới được lưỡi gươm thần. |
+| t17-nv3.mp3 | Long Quân. Vị thần cho nghĩa quân mượn gươm thần. |
+| t17-nv4.mp3 | Rùa Vàng. Sứ giả của Long Quân, đến đòi lại gươm. |
+| t17-p08-tc.mp3 | Các bạn về Hà Nội nhớ ghé thăm Hồ Gươm và Tháp Rùa nhé! |
 
 ## Ngày 18: Sự tích cây vú sữa
 
@@ -271,6 +363,11 @@
 | t18-p07.mp3 | Một quả rơi vào tay cậu. Cậu cắn một miếng, dòng sữa trắng ngọt thơm trào ra, như sữa của mẹ. |
 | t18-p08.mp3 | Lá cây một mặt xanh, một mặt đỏ hoe như mắt mẹ khóc chờ con. Cậu bé òa khóc, hối hận. Cây xòa cành ôm cậu, âu yếm như tay mẹ. Người ta gọi đó là cây vú sữa. |
 | t18-thong-diep.mp3 | Cha mẹ luôn thương yêu và chờ đợi chúng mình. Hãy biết vâng lời và đừng để cha mẹ phải buồn, phải lo. |
+| t18-mo-dau.mp3 | Câu chuyện hôm nay hơi buồn một chút nhưng rất ấm áp, về một cậu bé và người mẹ luôn chờ con về. Các bạn nghe thật chậm nhé. |
+| t18-nv1.mp3 | Cậu bé. Ham chơi, bỏ nhà đi khi bị mẹ mắng. |
+| t18-nv2.mp3 | Người mẹ. Thương con, ngày ngày ngóng con về. |
+| t18-nv3.mp3 | Cây vú sữa. Cây có quả ngọt như sữa mẹ. |
+| t18-p08-tc.mp3 | Các bạn nhớ ôm bố mẹ thật chặt hôm nay nhé! |
 
 ## Ngày 19: Sự tích hoa cúc trắng
 
@@ -285,6 +382,11 @@
 | t19-p06.mp3 | Cô bé chạy về nhà. Mẹ đã khỏe dần lên. Ông cụ hiện ra, khen cô bé là người con hiếu thảo. |
 | t19-p07.mp3 | Bông hoa ấy về sau được gọi là hoa cúc trắng. Hoa có rất nhiều cánh nhỏ, như tấm lòng thương mẹ của cô bé. |
 | t19-thong-diep.mp3 | Hãy hiếu thảo, yêu thương cha mẹ. Khi gặp khó khăn, hãy bình tĩnh nghĩ cách giải quyết. |
+| t19-mo-dau.mp3 | Các bạn có biết vì sao hoa cúc trắng có rất nhiều cánh nhỏ không? Đó là nhờ một cô bé rất thương mẹ đấy! |
+| t19-nv1.mp3 | Cô bé. Rất thương mẹ, thông minh, can đảm. |
+| t19-nv2.mp3 | Người mẹ. Bị ốm nặng, được con gái hết lòng chăm sóc. |
+| t19-nv3.mp3 | Ông cụ. Ông Bụt hóa thành ông cụ, chỉ đường cho cô bé. |
+| t19-p07-tc.mp3 | Lần sau thấy hoa cúc trắng, các bạn thử đếm cánh xem nhé, khó lắm đấy! |
 
 ## Ngày 20: Thạch Sanh
 
@@ -301,6 +403,12 @@
 | t20-p08.mp3 | Trong ngục, chàng gảy đàn. Công chúa nghe tiếng đàn liền khỏi bệnh câm. Vua cho gọi chàng lên, mọi chuyện được sáng tỏ. Thạch Sanh còn tha tội cho Lý Thông. |
 | t20-p09.mp3 | Thạch Sanh cưới công chúa. Quân mười tám nước kéo sang đánh. Chàng gảy đàn, quân giặc xin hàng. Chàng nấu niêu cơm thần, ăn mãi không hết, đãi họ rồi cho về nước. Ai cũng phục tấm lòng bao dung của chàng. |
 | t20-thong-diep.mp3 | Người thật thà, dũng cảm, tốt bụng sẽ được đền đáp. Kẻ gian dối sớm muộn cũng bị lộ. Hãy sống bao dung và yêu hòa bình. |
+| t20-mo-dau.mp3 | Thạch Sanh là chàng dũng sĩ hiền lành, có cây đàn thần và niêu cơm ăn mãi không hết. Truyện này dài một chút, các bạn cùng mình đọc từ từ nhé! |
+| t20-nv1.mp3 | Thạch Sanh. Chàng trai mồ côi, sống dưới gốc đa, có tài võ nghệ. |
+| t20-nv2.mp3 | Lý Thông. Kẻ bán rượu, kết nghĩa với Thạch Sanh để lợi dụng. |
+| t20-nv3.mp3 | Công chúa. Con gái nhà vua, được Thạch Sanh cứu. |
+| t20-nv4.mp3 | Chằn tinh. Con trăn khổng lồ hung dữ trong vùng. |
+| t20-p09-tc.mp3 | Thạch Sanh vừa dũng cảm vừa tốt bụng các bạn nhỉ! |
 
 ## Ngày 21: Đẽo cày giữa đường
 
@@ -314,6 +422,10 @@
 | t21-p05.mp3 | Cày đẽo ra, chẳng ai mua. Cái thì quá to, cái thì quá nhỏ. Bao nhiêu gỗ đều bị đẽo hỏng cả. |
 | t21-p06.mp3 | Vốn liếng mất sạch, anh ngồi buồn rầu. Anh hiểu ra: nghe lời khuyên cũng cần suy nghĩ, phải có chủ kiến của mình. |
 | t21-thong-diep.mp3 | Hãy lắng nghe góp ý của mọi người, nhưng phải suy nghĩ kỹ và có chủ kiến của mình. Đừng ai nói gì cũng làm theo. |
+| t21-mo-dau.mp3 | Có một anh chàng ai bảo gì cũng nghe theo, kết quả thế nào nhỉ? Các bạn cùng mình nghe chuyện “Đẽo cày giữa đường” nhé! |
+| t21-nv1.mp3 | Anh thợ đẽo cày. Dốc hết vốn mua gỗ về đẽo cày để bán. |
+| t21-nv2.mp3 | Những người qua đường. Mỗi người góp một ý khác nhau. |
+| t21-p06-tc.mp3 | Nghe góp ý là tốt, nhưng mình cũng phải tự suy nghĩ nữa các bạn nhé! |
 
 ## Ngày 22: Mèo dạy hổ
 
@@ -328,6 +440,10 @@
 | t22-p06.mp3 | Mèo nói vọng xuống: “Ta chưa dạy ngươi trèo cây đâu!” Hổ xấu hổ, lủi thủi bỏ đi. |
 | t22-p07.mp3 | Vì thế mà đến bây giờ, hổ vẫn không trèo cây giỏi như mèo. |
 | t22-thong-diep.mp3 | Hãy biết ơn những người đã dạy dỗ, giúp đỡ mình. Kẻ vô ơn sẽ bị mọi người xa lánh. |
+| t22-mo-dau.mp3 | Mèo và hổ trông giống nhau lắm, đúng không các bạn? Nhưng vì sao mèo trèo cây giỏi còn hổ thì không? Nghe mình kể nhé! |
+| t22-nv1.mp3 | Mèo. Nhanh nhẹn, khéo léo, bắt chuột rất giỏi. |
+| t22-nv2.mp3 | Hổ. To khỏe nhưng vụng về, sau lại vô ơn. |
+| t22-p07-tc.mp3 | Bạn mèo thông minh thật, các bạn nhỉ! |
 
 ## Ngày 23: Sự tích cây lúa
 
@@ -342,6 +458,11 @@
 | t23-p06.mp3 | Từ đó, hạt lúa bé nhỏ, không tự lăn về nữa. Người nông dân phải cấy, phải gặt, phải phơi rất vất vả. |
 | t23-p07.mp3 | Vì vậy, mỗi hạt cơm đều rất quý. Chúng mình phải biết trân trọng, ăn hết phần cơm của mình. |
 | t23-thong-diep.mp3 | Hãy chăm chỉ, gọn gàng và biết quý trọng hạt gạo, quý công sức của người nông dân. |
+| t23-mo-dau.mp3 | Ngày xưa, hạt lúa to tròn và tự lăn về nhà đấy các bạn ạ! Vì sao bây giờ hạt lúa lại bé xíu? Mình kể cho các bạn nghe nhé. |
+| t23-nv1.mp3 | Hạt lúa thần. Hạt lúa to tròn, biết tự lăn về nhà. |
+| t23-nv2.mp3 | Người phụ nữ lười. Không chịu dọn nhà, lại nóng nảy. |
+| t23-nv3.mp3 | Bà con nông dân. Ngày nay phải cấy, gặt rất vất vả. |
+| t23-p07-tc.mp3 | Các bạn ăn hết cơm trong bát nhé, mỗi hạt gạo đều có công sức của bác nông dân đấy! |
 
 ## Ngày 24: Tích Chu
 
@@ -357,6 +478,11 @@
 | t24-p07.mp3 | Tích Chu vượt qua bao nhiêu núi cao, rừng sâu, cuối cùng cũng lấy được nước suối tiên. |
 | t24-p08.mp3 | Chim uống nước suối tiên rồi hóa lại thành bà. Tích Chu ôm chầm lấy bà, hứa từ nay sẽ luôn yêu thương, chăm sóc bà. |
 | t24-thong-diep.mp3 | Hãy yêu thương và quan tâm ông bà, cha mẹ. Đừng mải chơi mà quên những người luôn thương mình. |
+| t24-mo-dau.mp3 | Có một cậu bé mải chơi đến nỗi quên cả bà. Rồi một ngày, bà hóa thành chim bay đi mất! Các bạn cùng mình nghe chuyện Tích Chu nhé. |
+| t24-nv1.mp3 | Tích Chu. Cậu bé được bà thương nhất, nhưng mải chơi. |
+| t24-nv2.mp3 | Bà của Tích Chu. Thương cháu, có gì ngon cũng để dành cho cháu. |
+| t24-nv3.mp3 | Bà tiên. Chỉ cho Tích Chu cách đưa bà trở về. |
+| t24-p08-tc.mp3 | Các bạn nhớ hỏi han ông bà thật nhiều nhé! |
 
 ## Ngày 25: Nàng tiên Ốc
 
@@ -371,6 +497,11 @@
 | t25-p06.mp3 | Bà ôm lấy nàng tiên, nói: “Con hãy ở lại đây với bà.” Nàng tiên vui vẻ nhận lời. |
 | t25-p07.mp3 | Từ đó, bà lão và nàng tiên Ốc sống bên nhau, yêu thương nhau như hai mẹ con. |
 | t25-thong-diep.mp3 | Lòng tốt sẽ được đáp lại bằng lòng tốt. Tình thương giữa người với người mang lại hạnh phúc. |
+| t25-mo-dau.mp3 | Một bà lão nghèo bắt được con ốc xinh xắn. Từ hôm đó, nhà bà xảy ra những chuyện rất lạ! Các bạn nghe mình kể nhé. |
+| t25-nv1.mp3 | Bà lão. Nghèo, sống một mình, sống bằng nghề mò cua bắt ốc. |
+| t25-nv2.mp3 | Nàng tiên Ốc. Nàng tiên sống trong vỏ ốc, chăm chỉ giúp bà. |
+| t25-nv3.mp3 | Con ốc xinh. Vỏ biêng biếc, bà lão thương không nỡ bán. |
+| t25-p07-tc.mp3 | Lòng tốt của bà đã mang lại hạnh phúc, các bạn thấy không? |
 
 ## Ngày 26: Con Công và con Quạ
 
@@ -385,6 +516,9 @@
 | t26-p06.mp3 | Quạ đen sì từ đầu đến chân, buồn lắm. Từ đó, quạ chỉ có bộ lông đen. |
 | t26-p07.mp3 | Công thì đẹp, nhưng ai cũng nhắc chuyện Công vô tâm với bạn. Làm việc gì cũng nên chu đáo như Quạ các bạn nhé. |
 | t26-thong-diep.mp3 | Hãy làm việc cẩn thận, chu đáo, và đối xử tốt với bạn như bạn đã đối xử tốt với mình. |
+| t26-mo-dau.mp3 | Vì sao chim công có bộ lông sặc sỡ, còn quạ thì đen sì? Hai bạn ấy đã tô màu cho nhau đấy! Các bạn nghe mình kể nhé. |
+| t26-nv1.mp3 | Quạ. Tô màu rất tỉ mỉ, cẩn thận cho bạn. |
+| t26-nv2.mp3 | Công. Có bộ lông đẹp nhưng nóng vội, thích khoe. |
 
 ## Ngày 27: Sự tích hồ Ba Bể
 
@@ -400,6 +534,11 @@
 | t27-p07.mp3 | Mẹ con bà góa chèo thuyền đi cứu những người bị nạn, không phân biệt ai đã từng xua đuổi bà cụ. |
 | t27-p08.mp3 | Chỗ đất sụt xuống thành một hồ nước rộng, gọi là hồ Ba Bể. Nền nhà mẹ con bà góa thành một hòn đảo nhỏ giữa hồ. |
 | t27-thong-diep.mp3 | Hãy giúp đỡ người gặp khó khăn, đừng xua đuổi ai vì vẻ bề ngoài. Lòng tốt sẽ được đền đáp. |
+| t27-mo-dau.mp3 | Ở vùng núi phía Bắc Việt Nam có một cái hồ rất đẹp tên là hồ Ba Bể. Người xưa kể rằng hồ có được là nhờ một bà cụ ăn xin. Các bạn nghe mình kể nhé! |
+| t27-nv1.mp3 | Bà cụ ăn xin. Một vị thần hóa thành bà cụ để thử lòng người. |
+| t27-nv2.mp3 | Mẹ con bà góa. Nghèo nhưng tốt bụng, giúp đỡ bà cụ. |
+| t27-nv3.mp3 | Dân làng. Chỉ lo ăn chơi, xua đuổi bà cụ. |
+| t27-p08-tc.mp3 | Hồ Ba Bể là một trong những hồ nước ngọt tự nhiên lớn nhất Việt Nam đấy các bạn ạ! |
 
 ## Ngày 28: Đeo nhạc cho mèo
 
@@ -413,6 +552,10 @@
 | t28-p05.mp3 | Chuột cống già bảo: “Ý của chú thì chú đi đi!” Chuột nhắt run rẩy: “Cháu… cháu bé lắm, cháu không dám đâu!” |
 | t28-p06.mp3 | Cuối cùng, chẳng con nào dám đi. Kế hoạch hay mấy cũng bỏ đó, và mèo vẫn rình bắt chuột như xưa. |
 | t28-thong-diep.mp3 | Nói thì dễ, làm mới khó. Một ý kiến hay chỉ thành công khi có người dám nhận việc và bắt tay vào làm. |
+| t28-mo-dau.mp3 | Họ hàng nhà chuột nghĩ ra một kế hoạch rất hay để thoát khỏi mèo. Nhưng có một vấn đề… Các bạn nghe xem là vấn đề gì nhé! |
+| t28-nv1.mp3 | Bầy chuột. Sợ mèo, họp nhau tìm cách đối phó. |
+| t28-nv2.mp3 | Con mèo. Bắt chuột rất giỏi. |
+| t28-p06-tc.mp3 | Có ý hay rồi, còn phải có người dám làm nữa các bạn nhỉ! |
 
 ## Ngày 29: Chân, Tay, Tai, Mắt, Miệng
 
@@ -427,6 +570,12 @@
 | t29-p06.mp3 | Cả bọn đến xin lỗi lão Miệng, lại cùng nhau hợp sức làm việc. Lão Miệng được ăn, ai cũng khỏe lại. |
 | t29-p07.mp3 | Từ đó, cả năm bạn sống vui vẻ, mỗi người một việc, không ai tị nạnh ai nữa. |
 | t29-thong-diep.mp3 | Mỗi người một việc, ai cũng quan trọng. Hãy đoàn kết, giúp đỡ nhau, đừng so bì, tị nạnh. |
+| t29-mo-dau.mp3 | Trong cơ thể chúng mình, Chân, Tay, Tai, Mắt và Miệng có một lần giận nhau đấy! Các bạn thử đoán xem vì sao nhé. |
+| t29-nv1.mp3 | Cô Mắt. Nhìn mọi thứ xung quanh. |
+| t29-nv2.mp3 | Cậu Chân, cậu Tay. Đi lại, cầm nắm, làm lụng. |
+| t29-nv3.mp3 | Bác Tai. Lắng nghe mọi chuyện, hiểu ra trước tiên. |
+| t29-nv4.mp3 | Lão Miệng. Ăn để nuôi cả cơ thể. |
+| t29-p07-tc.mp3 | Bộ phận nào trên cơ thể cũng quan trọng các bạn ạ! |
 
 ## Ngày 30: Sự tích cây nêu ngày Tết
 
@@ -441,4 +590,9 @@
 | t30-p06.mp3 | Từ đó, mỗi dịp Tết, người ta dựng cây nêu trước nhà để xua điều xấu, đón điều lành. |
 | t30-p07.mp3 | Ngày nay, nhiều nơi vẫn giữ phong tục dựng cây nêu ngày Tết, cùng gói bánh chưng, chúc Tết ông bà. |
 | t30-thong-diep.mp3 | Biết dùng trí khôn và đoàn kết thì sẽ vượt qua cái xấu. Hãy cùng gia đình giữ gìn những phong tục đẹp của ngày Tết. |
+| t30-mo-dau.mp3 | Ngày Tết ở làng quê Việt Nam, người ta dựng một cây tre cao trước nhà gọi là cây nêu. Vì sao lại thế? Đây là câu chuyện cuối cùng trong 30 ngày của chúng mình! |
+| t30-nv1.mp3 | Ông Bụt. Giúp con người dùng trí khôn lấy lại đất. |
+| t30-nv2.mp3 | Ma quỷ. Chiếm đất, bắt người làm thuê, rất tham lam. |
+| t30-nv3.mp3 | Người nông dân. Chăm chỉ làm ruộng, nghe lời Bụt dạy. |
+| t30-p07-tc.mp3 | Ba mươi ngày rồi! Các bạn giỏi quá. Hẹn gặp lại các bạn ở những câu chuyện mới nhé! |
 

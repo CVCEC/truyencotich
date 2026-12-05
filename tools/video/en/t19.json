@@ -1,0 +1,23 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện trong truyen-11-20.js, Ngày 19). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Legend of the White Daisy",
+  "hook": "Do you know why the white daisy has so many tiny petals? It is all thanks to a girl who loved her mother very much!",
+  "chars": [
+    "The girl. She loves her mother very much; she is clever and brave.",
+    "The mother. She is very ill and her daughter takes care of her with all her heart.",
+    "The old man. Buddha appears as an old man and shows the girl the way."
+  ],
+  "pages": [
+    "Once upon a time a girl lived with her mother. One day, her mother fell very ill. The girl was very worried.",
+    "The girl hurried off to find a healer. On the way, she met an old man with snow-white hair and beard.",
+    "The old man said: “Go into the forest and find a white flower. Your mother will live one more year for every petal on the flower.”",
+    "The girl went into the forest and found the white flower. She counted: only five petals. “Will my mother live only five more years?”",
+    "The girl thought of an idea. Gently, she tore each petal into lots and lots of tiny petals, so many that nobody could count them.",
+    "The girl ran home. Her mother was slowly getting better. The old man appeared and praised her as a loving, devoted child.",
+    "That flower was later called the white daisy. It has so many tiny petals, like the girl's love for her mother."
+  ],
+  "asides": {
+    "7": "Next time you see a white daisy, try counting its petals. It is very hard!"
+  },
+  "msg": "Love and care for your parents. When things are hard, stay calm and think of a way."
+}
