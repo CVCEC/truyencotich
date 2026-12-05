@@ -1,49 +1,60 @@
-0.60  Con Công và con Quạ  |  toàn công và con quà
-0.94  Ngày xưa, Công và Quạ đều có bộ lông trắng xám, trông chẳng có gì đẹp.  |  Ngày xưa, công và quạ đều có bộ lông trắng sám, trông chẳng có gì đẹp.
-0.92  Hai bạn rủ nhau tô màu cho nhau. Quạ tô cho Công trước.  |  Hai bạn rủ nhau tô màu cho nhau, quả tô cho công trước.
-0.95  Quạ tô rất tỉ mỉ: xanh, vàng, đỏ, mỗi chiếc lông một vòng tròn óng ánh. Công trở nên đẹp lộng lẫy.  |  Quả tô rất tỉ mỉ, xanh, vàng, đỏ, mỗi chiếc lông một vòng tròn óng ánh, công trở nên đẹp lộng lẫy.
-0.95  Đến lượt Công tô cho Quạ. Nhưng Công nóng vội, chỉ muốn nhanh nhanh đi khoe bộ lông mới.  |  đến lượt công tô cho quả, nhưng công nóng vội chỉ muốn nhanh nhanh đi khoe bộ lông mới.
-0.94  Công đổ ào cả lọ mực đen lên người Quạ, rồi chạy đi khoe với mọi người.  |  Công đổ ao cả lọ mực đen lên người quạ, rồi chạy đi khoe với mọi người.
-0.82  Quạ đen sì từ đầu đến chân, buồn lắm. Từ đó, quạ chỉ có bộ lông đen.  |  Quả đen xì từ đầu đến chân, buồn lắm. Từ đó, quả chỉ có bộ lông đen.
-0.96  Công thì đẹp, nhưng ai cũng nhắc chuyện Công vô tâm với bạn. Làm việc gì cũng nên chu đáo như Quạ các bạn nhé.  |  Công thì đẹp, nhưng ai cũng nhắc chuyện công vô tâm với bạn. Làm việc gì cũng nên chu đáo như quả các bạn nhé.
-0.95  Hãy làm việc cẩn thận, chu đáo, và đối xử tốt với bạn như bạn đã đối xử tốt với mình.  |  Hãy làm việc cẩn thận, chú đáo và đối xử tốt với bạn như bạn đã đối xử tốt với mình.
-Lô 7 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-0.80  Sự tích hồ Ba Bể  |  Sự tích hồ 3B
-1.00  Ngày xưa, ở một vùng núi phía Bắc, dân làng mở hội lớn. Ai cũng ăn uống, vui chơi.  |  Ngày xưa, ở một vùng núi phía Bắc, dân làng mở hội lớn, ai cũng ăn uống vui chơi.
-0.96  Có một bà cụ ăn xin, quần áo rách rưới, đến xin ăn. Không ai cho bà, người ta còn xua đuổi bà đi.  |  Có một bà cụ ăn xin, quần áo rách dưới, đến xin ăn. Không ai cho bà, người ta còn xua đuổi bà đi.
-0.94  Chỉ có mẹ con bà góa nghèo đưa bà cụ về nhà, mời cơm, cho ngủ nhờ.  |  Chỉ có mẹ con bà quá nghèo, đưa bà cụ về nhà, mời cơm cho ngủ nhờ.
-0.95  Đêm ấy, chỗ bà cụ nằm bỗng sáng rực lên. Mẹ con bà góa biết bà cụ không phải người thường.  |  Đêm ấy, chỗ bà cụ nằm bỗng sáng rực lên. Mẹ con bà quá biết bà cụ không phải người thường.
-0.87  Sáng ra, bà cụ đưa cho mẹ con một gói tro và hai mảnh vỏ trấu: “Sắp có lụt lớn. Rắc tro quanh nhà, còn vỏ trấu sẽ thành thuyền.”  |  Sáng ra, bà cụ đưa cho mẹ con một gói cho và hai mảnh vỏ chấu. Sắp có lụt lớn, rắc cho quanh nhà, còn vỏ chấu sẽ thành thuyền.
-0.93  Đêm đó, nước phun lên từ lòng đất, ngập cả làng. Nhà mẹ con bà góa không bị ngập. Hai mảnh vỏ trấu biến thành hai chiếc thuyền.  |  Đêm đó nước phun lên từ lòng đất ngập cả làng, nhà mẹ con bà Hóa không bị ngập, hai mảnh vỏ chấu biến thành hai chiếc thuyền.
-0.91  Mẹ con bà góa chèo thuyền đi cứu những người bị nạn, không phân biệt ai đã từng xua đuổi bà cụ.  |  Mẹ con bà quá treo thuyền đi cứu những người bị nạn, không phân biệt ai đã từng xua đuổi bà cụ.
-0.93  Chỗ đất sụt xuống thành một hồ nước rộng, gọi là hồ Ba Bể. Nền nhà mẹ con bà góa thành một hòn đảo nhỏ giữa hồ.  |  Chỗ đất sụt xuống thành một hồ nước rộng, gọi là Hồ Ba Bể, nên nhà mẹ con bà quá thành một hòn đảo nhỏ giữa hồ.
-1.00  Hãy giúp đỡ người gặp khó khăn, đừng xua đuổi ai vì vẻ bề ngoài. Lòng tốt sẽ được đền đáp.  |  Hãy giúp đỡ người gặp khó khăn, đừng xua đuổi ai vì vẻ bề ngoài, lòng tốt sẽ được đền đáp.
-Lô 8 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Đeo nhạc cho mèo  |  Đeo nhạc cho mèo
-1.00  Trong một ngôi nhà có con mèo bắt chuột rất giỏi. Họ hàng nhà chuột sợ lắm, chẳng dám ra khỏi hang.  |  Trong một ngôi nhà, có con mèo bắt chuột rất giỏi Họ hàng nhà chuột sợ lắm, chẳng dám ra khỏi hang
-0.92  Bầy chuột họp nhau lại để bàn cách đối phó với mèo.  |  Bảy chuột họp nhau lại để bàn cách đối phó với mèo
-0.90  Một chú chuột nhắt nói: “Ta đeo nhạc vào cổ mèo. Mèo đi đâu, nhạc kêu leng keng, chúng ta biết mà chạy trốn.” Cả bọn reo hò: “Hay quá!”  |  Một chú chuột nhất nói Ta đeo nhạc vào cổ mèo Mèo đi đâu, nhạc kêu lenh keng Chúng ta biết mà chạy trốn Cả bọn gieo hò, hay quá!
-1.00  Nhưng ai sẽ đi đeo nhạc cho mèo? Con nào cũng sợ, cứ đùn đẩy cho nhau.  |  Nhưng ai sẽ đi đeo nhạc cho mèo, con nào cũng sợ cứ đùn đẩy cho nhau.
-0.87  Chuột cống già bảo: “Ý của chú thì chú đi đi!” Chuột nhắt run rẩy: “Cháu… cháu bé lắm, cháu không dám đâu!”  |  Chuột cống dạ bảo, Ý của chú thì chú đi đi, Chuột nhắt dun giày, Cháu, cháu bé lắm, cháu không dám đâu.
-0.95  Cuối cùng, chẳng con nào dám đi. Kế hoạch hay mấy cũng bỏ đó, và mèo vẫn rình bắt chuột như xưa.  |  Cuối cùng chẳng con nào dám đi, kế hoạch hay mấy cũng bỏ đó và mèo vẫn dình bắt chuột như xưa.
-1.00  Nói thì dễ, làm mới khó. Một ý kiến hay chỉ thành công khi có người dám nhận việc và bắt tay vào làm.  |  Nói thì dễ, làm mới khó, một ý kiến hay chỉ thành công khi có người dám nhận việc và bắt tay vào làm.
-1.00  Chân, Tay, Tai, Mắt, Miệng  |  chân, tay, tai, mắt, miệng
-1.00  Ngày xưa, Chân, Tay, Tai, Mắt và Miệng sống thân thiết với nhau trong một cơ thể. Ai cũng có việc của mình.  |  Ngày xưa, chân, tay, tai, mắt và miệng sống thân thiết với nhau trong một cơ thể. Ai cũng có việc của mình.
-1.00  Một hôm, cô Mắt nói: “Chúng ta làm lụng vất vả, còn lão Miệng chẳng làm gì, chỉ ăn không!”  |  Một hôm, Cô Mắt nói Chúng ta làm lụng vất vả Còn lão miệng chẳng làm gì, chỉ ăn không
-1.00  Cậu Chân, cậu Tay đồng ý ngay. Cả bọn kéo đến nhà lão Miệng: “Từ nay chúng tôi không làm để nuôi lão nữa!”  |  Cậu chân, cậu tay đồng ý ngay, cả bọn kéo đến nhà lão miệng, từ nay chúng tôi không làm để nuôi lão nữa.
-0.87  Mấy ngày sau, cả bọn thấy rã rời. Chân không muốn đi, Tay không muốn cầm, Mắt lờ đờ, Tai cứ ù ù.  |  Mấy ngày sau, cả bọn thấy dã rời Chân không muốn đi, tay không muốn cầm Mắt lờ đờ, tai cứ ủ ủ
-0.94  Bác Tai nói: “Lão Miệng có ăn thì chúng ta mới có sức. Chúng ta sai rồi!”  |  Bác Tài nói, lão miệng có ăn thì chúng ta mới có sức, chúng ta sai rồi.
-1.00  Cả bọn đến xin lỗi lão Miệng, lại cùng nhau hợp sức làm việc. Lão Miệng được ăn, ai cũng khỏe lại.  |  Cả bọn đến xin lỗi lão miệng lại cùng nhau hợp sức làm việc. Lão miệng được ăn, ai cũng khỏe lại.
-0.94  Từ đó, cả năm bạn sống vui vẻ, mỗi người một việc, không ai tị nạnh ai nữa.  |  Từ đó, cả 5 bạn sống vui vẻ, mỗi người một việc, không ai tị nạch ai nữa.
-1.00  Mỗi người một việc, ai cũng quan trọng. Hãy đoàn kết, giúp đỡ nhau, đừng so bì, tị nạnh.  |  Mỗi người một việc, ai cũng quan trọng. Hãy đoàn kết, giúp đỡ nhau, đừng so bì, tị nạnh.
-Lô 6 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.83  Sự tích cây nêu ngày Tết  |  Sự tích cây neo ngày Tết
-1.00  Ngày xưa, ma quỷ chiếm hết đất đai. Con người phải làm thuê cho quỷ, làm được bao nhiêu lúa quỷ lấy gần hết.  |  Ngày xưa, ma quỷ chiếm hết đất đai, con người phải làm thuê cho quỷ, làm được bao nhiêu lúa quỷ lấy gần hết.
-0.84  Quỷ đòi lấy phần ngọn, Bụt bảo người trồng khoai, củ ở dưới đất. Quỷ đòi lấy phần gốc, Bụt bảo trồng lúa, hạt ở trên ngọn. Quỷ chẳng được gì.  |  Quỳ đòi lấy phần ngọn, bụt bào người trồng khoai, củ ở dưới đất. Quỳ đòi lấy phần gốc, bụt bào trồng lúa, hạt ở trên ngọn. Quỳ chẳng được gì.
-0.90  Quỷ tức giận, đòi lại đất. Bụt bảo người xin quỷ một chỗ đất nhỏ, chỉ bằng bóng chiếc áo cà sa. Quỷ nghĩ áo bé tí nên đồng ý ngay.  |  Quỷ tức giận, đòi lại đất. Bụt bảo người xin quỷ một chỗ đất nhỏ, chỉ băng bóng chiếc áo cả xa. Quỷ nghĩ áo bé tí nên đồng ý ngay.
-0.87  Người dựng một cây tre thật cao, treo áo cà sa lên ngọn. Bụt làm phép, áo rộng ra, bóng áo che kín khắp nơi. Quỷ phải lùi ra tận biển.  |  Người dựng một cây che thật cao, treo áo cả xa lên ngọn. Bụt làm phép, áo rộng ra, bóng áo che kín khắp nơi. Quỳ phải lùi ra tận biển.
-0.90  Quỷ xin Bụt cho về thăm đất cũ mấy ngày Tết. Bụt cho phép, nhưng dặn người dựng cây nêu, treo chuông khánh để quỷ không dám lại gần.  |  Quỳ xin bụt cho về thăm đất cũ mấy ngày Tết. Bụt cho phép, nhưng dặn người dựng cây neo, treo chuông khánh để Quỳ không dám lại gần.
-Lô 3 câu bị cắt lệch (ví dụ: Ngày nay, nhiều nơi vẫn giữ phong tục dự) – chia đôi để đọc lại
-0.95  Từ đó, mỗi dịp Tết, người ta dựng cây nêu trước nhà để xua điều xấu, đón điều lành.  |  Từ đó, mỗi dịp Tết, người ta dựng cây neo trước nhà để xua điều xấu, đón điều lành.
-1.00  Ngày nay, nhiều nơi vẫn giữ phong tục dựng cây nêu ngày Tết, cùng gói bánh chưng, chúc Tết ông bà.  |  Ngày nay, nhiều nơi vẫn giữ phong tục dựng cây nêu ngày Tết, cùng gói bánh chưng. Chúc Tết ông bà!
-0.96  Biết dùng trí khôn và đoàn kết thì sẽ vượt qua cái xấu. Hãy cùng gia đình giữ gìn những phong tục đẹp của ngày Tết.  |  Biết dùng trí khôn và đoàn kết thì sẽ vượt qua cái xấu. Hãy cùng gia đình giữ dìn những phong tục đẹp của ngày Tết.
+Lô 6 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 6 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 3 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 3 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 2 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 2 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 3 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 3 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
+Lô 1 câu – Gemini không trả tiếng: 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your p
