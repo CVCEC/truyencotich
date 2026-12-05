@@ -1,0 +1,23 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 30). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Legend of the Tết Pole",
+  "hook": "At Tết in Vietnamese villages, people put up a tall bamboo pole in front of the house called cây nêu. Why is that? This is the last story of our 30 days!",
+  "chars": [
+    "Ông Bụt. He helps people use their wits to win back their land.",
+    "The demons. They take the land and make people work for them. They are very greedy.",
+    "The farmer. He works hard in the fields and follows Bụt's advice."
+  ],
+  "pages": [
+    "Long ago, demons took all the land. People had to work for the demons, and however much rice they grew, the demons took almost all of it.",
+    "When the demons demanded the tops, Bụt told the people to grow sweet potatoes, with the roots under the ground. When the demons demanded the bottoms, Bụt told them to grow rice, with the grains at the top. The demons got nothing.",
+    "The demons were furious and wanted their land back. Bụt told the people to ask the demons for a small piece of land, only as big as the shadow of a monk's robe. The demons thought the robe was tiny, so they agreed at once.",
+    "The people put up a very tall bamboo pole and hung the monk's robe at the top. Bụt used his magic, the robe spread wider, and its shadow covered everywhere. The demons had to retreat all the way to the sea.",
+    "The demons asked Bụt to let them visit their old land for a few days at Tết. Bụt agreed, but told the people to put up a cây nêu pole and hang bells and chimes on it so the demons would not dare come near.",
+    "Since then, every Tết, people put up a cây nêu pole in front of their houses to drive away bad things and welcome good things.",
+    "Today, many places still keep the custom of putting up a cây nêu pole at Tết, wrapping bánh chưng together and wishing grandparents a happy new year."
+  ],
+  "asides": {
+    "7": "Thirty days! You did so well, everyone. See you again in new stories!"
+  },
+  "msg": "Using our wits and standing together, we can overcome what is bad. Let's keep the beautiful Tết customs alive with our families."
+}

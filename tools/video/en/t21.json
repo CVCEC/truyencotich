@@ -1,0 +1,21 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 21). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "Carving a Plough by the Roadside",
+  "hook": "There was a young man who did whatever anyone told him. How did it turn out? Let's listen to the story “Carving a Plough by the Roadside” together!",
+  "chars": [
+    "The plough carver. He spends all his money on wood to carve ploughs to sell.",
+    "The passers-by. Each one gives a different piece of advice."
+  ],
+  "pages": [
+    "Long ago, a young man spent all his savings on wood to carve ploughs to sell. He sat and worked right by the side of the road.",
+    "An old man passed by and advised: “You must carve it tall and big so it's easy to plough with.” The young man thought he was right and carved it tall and big.",
+    "A farmer passed by and said: “How can anyone plough with that! You must carve it smaller and lower.” Again the young man did as he was told.",
+    "Someone else said: “In the mountains, people plough with elephants. Carve it really big and really tall and you'll sell lots.” He was delighted and carved ploughs twice as big.",
+    "No one bought the ploughs he made. Some were too big, others too small. All the wood was ruined.",
+    "His savings were all gone, and he sat there sadly. He understood: when you listen to advice, you need to think about it too and have your own opinion."
+  ],
+  "asides": {
+    "6": "It's good to listen to advice, but we also need to think for ourselves, everyone!"
+  },
+  "msg": "Listen to other people's advice, but think carefully and have your own opinion. Don't just do whatever anyone says."
+}

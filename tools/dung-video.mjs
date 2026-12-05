@@ -6,7 +6,8 @@
 //
 // Cần: Node 18+, Playwright (Chromium) và ffmpeg/ffprobe trong PATH.
 //   PLAYWRIGHT=/đường/dẫn/playwright   nếu Playwright không cài trong kho (mặc định thử import('playwright') rồi /opt/node22/…)
-//   MAU_CHUNG=/đường/dẫn/mau-chung     để lấy cvcec-chung.css và phông trên máy (không có thì tải từ mau.cvcec.org)
+//   MAU_CHUNG=/đường/dẫn/mau-chung     để lấy cvcec-chung.css và phông trên máy (bản mới có v1/phong/; không có thì tải từ mau.cvcec.org).
+//                                      Công cụ dừng nếu phông Nunito, Baloo 2, Andika không nạp được.
 //
 // Cách làm (CVCEC duyệt 04-12-2026, video.md):
 // - Hình: tools/video/khung.html vẽ cảnh 2D (tranh của truyện trong art.js, nền trời – mây – đồi như banner),
@@ -221,6 +222,15 @@ async function dung(browser, id) {
   const page = await moKhung(browser);
   await page.evaluate((k) => { window.KB = k; }, { truyen: { id: t.id, title: t.title, cast: t.cast || {} }, doan: kb.doan.map(({ en: _e, ...d }) => d), tong: kb.tong });
   await page.evaluate(() => window.chuanBi());
+  // phông của bộ mẫu (Nunito, Baloo 2, Andika) phải nạp thật; thiếu thì dừng, không dựng bằng phông dự phòng
+  const phong = await page.evaluate(async () => {
+    const can = [['800 40px "Baloo 2"'], ['700 34px "Andika"'], ['800 24px "Nunito"'], ['700 20px "Nunito"']];
+    await Promise.all(can.map(([f]) => document.fonts.load(f, 'Sự tích Trâu Con').catch(() => null)));
+    await document.fonts.ready;
+    const da = new Set([...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replace(/["']/g, '')));
+    return ['Baloo 2', 'Andika', 'Nunito'].filter((x) => !da.has(x));
+  });
+  if (phong.length) throw new Error(`Chưa nạp được phông bộ mẫu: ${phong.join(', ')}. Đặt MAU_CHUNG=/đường/dẫn/mau-chung (bản có v1/phong/) rồi chạy lại.`);
   const san = await page.$('#san');
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-i', wav,
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '27', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-g', String(FPS * 4),

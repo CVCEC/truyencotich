@@ -1,0 +1,25 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 17). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Legend of the Lake of the Returned Sword",
+  "hook": "In the middle of Hà Nội, the capital, there is a very beautiful lake called Hồ Gươm, the Sword Lake. Why does the lake have that name? Let's listen to the story of the magic sword together!",
+  "chars": [
+    "Lê Lợi. The leader of the Lam Sơn rebel army, who later became king.",
+    "Lê Thận. A fisherman who pulled up the blade of the magic sword in his net.",
+    "Long Quân. The god who lent the magic sword to the rebel army.",
+    "The Golden Turtle. Long Quân's messenger, who comes to ask for the sword back."
+  ],
+  "pages": [
+    "Long ago, the Minh invaders ruled our country and the people suffered greatly. In Lam Sơn, Lê Lợi raised the flag of rebellion, but at first the rebel army was still weak.",
+    "Seeing this, the Dragon King Long Quân in his underwater palace decided to lend the rebel army a magic sword to fight the invaders.",
+    "In a coastal area, the fisherman Lê Thận pulled up the same piece of iron in his net three times. Looking closely, he saw it was a sword blade with two words on it: “Thuận Thiên”.",
+    "Lê Thận joined the rebel army. One day Lê Lợi came to Lê Thận's house and saw the blade in the corner suddenly shine brightly.",
+    "Not long after, Lê Lợi was passing through a forest and saw a light at the top of a banyan tree. It was a sword handle set with jewels. When he fitted it to the blade, it fit perfectly.",
+    "With the magic sword, the rebel army won every battle. In the end, the Minh invaders were driven out of the country. Lê Lợi became king.",
+    "A year later, the king went boating on Tả Vọng lake. Suddenly a Golden Turtle rose up: “Your Majesty, please return the sword to Long Quân!”",
+    "The king handed over the sword, and the Golden Turtle took it in its mouth and dived under the water. From then on, the lake was called Hồ Hoàn Kiếm, the Lake of the Returned Sword, or Hồ Gươm."
+  ],
+  "asides": {
+    "8": "When you visit Hà Nội, remember to stop by Hồ Gươm and the Turtle Tower!"
+  },
+  "msg": "Love for the country and the people standing together helped the country win. When you borrow something, you must give it back."
+}

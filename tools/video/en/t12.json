@@ -1,0 +1,22 @@
+{
+  "ghiChu": "Phụ đề tiếng Anh cho video kể chuyện (bản dịch lời truyện, Ngày 12). CVCEC soát lại trước khi công bố rộng. Sửa lời truyện thì sửa câu dịch.",
+  "title": "The Three Axes",
+  "hook": "If someone handed you a golden axe and asked, “Is this yours?”, what would you say? Let's listen to the story of the woodcutter!",
+  "chars": [
+    "The woodcutter. A poor young man who lives by cutting firewood.",
+    "Ông Bụt. He appears to help the woodcutter and to test his heart."
+  ],
+  "pages": [
+    "Long ago there was an orphan woodcutter whose family was very poor. All he owned was an iron axe.",
+    "One day, he was cutting wood by the river. The axe head slipped from his hand and flew into the deep water. He watched it in panic.",
+    "He sat and cried: “My axe is gone. How will I earn a living?” Ông Bụt appeared and asked what had happened, then dived into the river to help him look.",
+    "Bụt brought up a shining golden axe: “Is this your axe?” The young man shook his head: “No, it isn't mine.”",
+    "Bụt dived again and brought up a silver axe. The young man shook his head again: “That isn't mine either.”",
+    "The third time, Bụt brought up an iron axe. The young man cried out with joy: “Yes! This is my axe!”",
+    "Bụt praised him: “You are truly an honest person!” Then Bụt gave him all three axes as a reward."
+  ],
+  "asides": {
+    "7": "Honesty is always precious, isn't it, everyone!"
+  },
+  "msg": "Honesty is a precious quality. Honest people are always trusted, loved and respected by everyone."
+}
