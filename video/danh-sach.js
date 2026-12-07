@@ -249,7 +249,7 @@ window.VIDEO_TRUYEN = {
   "mp4": "video/t17.mp4?v=9r99ca",
   "poster": "video/t17.jpg?v=9r99ca",
   "vi": "video/t17.vi.vtt?v=9r99ca",
-  "en": "video/t17.en.vtt?v=9r99ca",
+  "en": "video/t17.en.vtt?v=bc0712",
   "giay": 121,
   "mb": 5.2,
   "choGiong": [
