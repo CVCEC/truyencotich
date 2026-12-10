@@ -1,6 +1,6 @@
 # Giọng đọc AI – trạng thái (Truyện cổ tích)
 
-- Lần chạy gần nhất: 2026-12-09 08:33 UTC
+- Lần chạy gần nhất: 2026-12-10 08:35 UTC
 - Mô hình: (chưa gọi được) · giọng Kore · miền Bắc
 - Đã có tiếng: **290 / 442** câu (lần này thêm 0, dùng 15 lượt gọi)
 - Câu Whisper nghe hơi khác chữ (cần nghe kỹ, xem kiem-tra.tsv): 16
