@@ -258,7 +258,7 @@
       ['Rùa Vàng', 'goldturtle', 'Sứ giả của Long Quân, đến đòi lại gươm.', 'hiền hòa']
     ],
     pages: [
-      ['Đất nước khổ cực', 'nui leloi@120 linh@200 linh@262', 'Ngày xưa, giặc Minh [[đô hộ]] nước ta, dân chúng khổ cực. Ở Lam Sơn, Lê Lợi dựng cờ [[khởi nghĩa]], nhưng lúc đầu [[nghĩa quân]] còn yếu.'],
+      ['Đất nước khổ cực', 'nui leloi@120 linh@200 linh@262', 'Ngày xưa, giặc Minh [[đô hộ]] nước ta, dân chúng khổ cực. Ở Lam Sơn, Lê Lợi [[khởi nghĩa]], nhưng lúc đầu [[nghĩa quân]] còn yếu.'],
       ['Long Quân giúp sức', 'under dragon@170,130,1 sword@270,170,0.8:glow', 'Thấy vậy, Đức Long Quân dưới thủy cung quyết định cho nghĩa quân mượn thanh [[gươm]] thần để đánh giặc.'],
       ['Ba lần kéo lưới', 'water lethan@100:hold=net sword@220,170,0.8:glow:r=70', 'Ở vùng biển, người đánh cá Lê Thận ba lần kéo lưới đều được cùng một thanh sắt. Nhìn kỹ, đó là một lưỡi gươm có hai chữ “Thuận Thiên”.'],
       ['Lưỡi gươm sáng rực', 'room lethan@90 leloi@180:wow sword@262,186,0.7:glow', 'Lê Thận vào nghĩa quân. Một hôm Lê Lợi đến nhà Lê Thận, thấy lưỡi gươm trong góc nhà bỗng sáng rực lên.'],

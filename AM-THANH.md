@@ -333,7 +333,7 @@ Từ 04-12-2026 có thêm lời Trâu Con (mở đầu, chen vào trang) và th�
 | File | Lời đọc |
 |---|---|
 | t17-p00.mp3 | Sự tích Hồ Gươm |
-| t17-p01.mp3 | Ngày xưa, giặc Minh đô hộ nước ta, dân chúng khổ cực. Ở Lam Sơn, Lê Lợi dựng cờ khởi nghĩa, nhưng lúc đầu nghĩa quân còn yếu. |
+| t17-p01.mp3 | Ngày xưa, giặc Minh đô hộ nước ta, dân chúng khổ cực. Ở Lam Sơn, Lê Lợi khởi nghĩa, nhưng lúc đầu nghĩa quân còn yếu. |
 | t17-p02.mp3 | Thấy vậy, Đức Long Quân dưới thủy cung quyết định cho nghĩa quân mượn thanh gươm thần để đánh giặc. |
 | t17-p03.mp3 | Ở vùng biển, người đánh cá Lê Thận ba lần kéo lưới đều được cùng một thanh sắt. Nhìn kỹ, đó là một lưỡi gươm có hai chữ “Thuận Thiên”. |
 | t17-p04.mp3 | Lê Thận vào nghĩa quân. Một hôm Lê Lợi đến nhà Lê Thận, thấy lưỡi gươm trong góc nhà bỗng sáng rực lên. |
