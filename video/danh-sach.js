@@ -246,11 +246,11 @@ window.VIDEO_TRUYEN = {
   ]
  },
  "17": {
-  "mp4": "video/t17.mp4?v=9r99ca",
-  "poster": "video/t17.jpg?v=9r99ca",
-  "vi": "video/t17.vi.vtt?v=9r99ca",
-  "en": "video/t17.en.vtt?v=bc0712",
-  "giay": 121,
+  "mp4": "video/t17.mp4?v=kyxvvo",
+  "poster": "video/t17.jpg?v=kyxvvo",
+  "vi": "video/t17.vi.vtt?v=kyxvvo",
+  "en": "video/t17.en.vtt?v=kyxvvo",
+  "giay": 120,
   "mb": 5.2,
   "choGiong": [
    "t17-mo-dau.mp3",
