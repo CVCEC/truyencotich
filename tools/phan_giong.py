@@ -2,8 +2,7 @@
 
 Lời Trâu Con → Hải Đăng: lời mở đầu (tNN-mo-dau), lời chen vào trang (tNN-pKK-tc),
 thông điệp cuối truyện (tNN-thong-diep, Trâu Con nói với các bạn, xưng "mình").
-Còn lại → Ngọc Huyền: tên truyện (p00), lời truyện từng trang (pKK), thẻ nhân vật (nvK).
-Lời truyện và thẻ nhân vật ghi "nghi-ngo" vì giao diện gọi là "Trâu Con đọc"; muốn đổi thì sửa luật ở đây.
+Tên truyện (p00), lời truyện từng trang (pKK), thẻ nhân vật (nvK) cũng → Hải Đăng, vì giao diện ghi "Trâu Con đọc" (CVCEC 13-12-2026).
 """
 import pathlib
 import re
@@ -21,8 +20,8 @@ for l in (ROOT / 'giong-ai/can-doc.tsv').read_text(encoding='utf-8').splitlines(
     elif tep.endswith('-thong-diep.mp3'):
         ra.append(f'{tep}\thai-dang\tthông điệp Trâu Con nói với các bạn')
     elif re.search(r'-nv\d+\.mp3$', tep):
-        ra.append(f'{tep}\tngoc-huyen\tthẻ nhân vật (nghi-ngo: giao diện ghi Trâu Con đọc)')
+        ra.append(f'{tep}\thai-dang\tthẻ nhân vật, Trâu Con đọc (CVCEC 13-12-2026)')
     else:
-        ra.append(f'{tep}\tngoc-huyen\tlời truyện (nghi-ngo: giao diện ghi Trâu Con đọc)')
+        ra.append(f'{tep}\thai-dang\tlời truyện, Trâu Con đọc (CVCEC 13-12-2026)')
 (ROOT / 'giong-ai/giong.tsv').write_text('\n'.join(ra) + '\n', encoding='utf-8')
 print('giong.tsv:', sum('\thai-dang\t' in x for x in ra), 'Hải Đăng ·', sum('\tngoc-huyen\t' in x for x in ra), 'Ngọc Huyền')

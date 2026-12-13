@@ -58,7 +58,7 @@ Nút **EN** ở góc trên hiện lời giải thích tiếng Anh ngắn ở m�
 
 ## Giọng đọc (giọng tạm VieNeu-TTS, hoặc bản thu giọng người thật)
 
-Từ 13-12-2026 (CVCEC duyệt) tệp giọng là giọng tạm **VieNeu-TTS** (gói `vieneu` 3.8.7, Apache-2.0), thay giọng AI Elio/Kore (Google Gemini) cũ: lời Trâu Con (mở đầu `tNN-mo-dau`, chen vào trang `tNN-pKK-tc`, thông điệp) đọc bằng giọng nam **Hải Đăng**; tên truyện, lời truyện từng trang, thẻ nhân vật đọc bằng giọng nữ **Ngọc Huyền** (bảng `giong-ai/giong.tsv`, luật ở `tools/phan_giong.py`); tạm dùng tới khi có giọng người thu. Robot `giong-ai/` (GitHub Actions, `tools/giong_vieneu.py`, không cần khoá API) đọc mọi câu trong `giong-ai/can-doc.tsv` và lưu vào `audio/` (tiến độ: `giong-ai/trang-thai.md`). Muốn thay bằng bản thu người thật: đặt tệp đúng tên đè lên tệp AI và xoá dòng của tệp trong `giong-ai/vieneu.tsv` (hoặc ghi vào `giong-ai/bo.txt`); robot không ghi đè tệp mà sổ chưa ghi.
+Từ 13-12-2026 (CVCEC duyệt) tệp giọng là giọng tạm **VieNeu-TTS** (gói `vieneu` 3.8.7, Apache-2.0), thay giọng AI Elio/Kore (Google Gemini) cũ: mọi câu (mở đầu `tNN-mo-dau`, tên truyện, lời truyện từng trang, thẻ nhân vật, chen vào trang `tNN-pKK-tc`, thông điệp) đọc bằng giọng Trâu Con, giọng nam **Hải Đăng** (CVCEC 13-12-2026) (bảng `giong-ai/giong.tsv`, luật ở `tools/phan_giong.py`); tạm dùng tới khi có giọng người thu. Robot `giong-ai/` (GitHub Actions, `tools/giong_vieneu.py`, không cần khoá API) đọc mọi câu trong `giong-ai/can-doc.tsv` và lưu vào `audio/` (tiến độ: `giong-ai/trang-thai.md`). Muốn thay bằng bản thu người thật: đặt tệp đúng tên đè lên tệp AI và xoá dòng của tệp trong `giong-ai/vieneu.tsv` (hoặc ghi vào `giong-ai/bo.txt`); robot không ghi đè tệp mà sổ chưa ghi.
 
 ### Ngoại lệ tạm thời: vẫn giữ giọng máy (speechSynthesis)
 
@@ -86,7 +86,7 @@ Cách nút đọc to đang chạy (trong `app.js`, hàm `speak`; từ 17-11-2026
 - Mỗi thẻ nhân vật (phần 1) có nút loa 48px: đọc "Tên. Lời giới thiệu." – phát `audio/tNN-nvK.mp3` nếu có, chưa có thì bộ mẫu đọc bằng giọng máy qua `TTV.phat({ tep, chu })`.
 - Phần Đọc truyện có nút **Nghe cả truyện**: Trâu Con đọc tên truyện rồi lần lượt từng trang, tự lật trang, tô sáng đoạn đang đọc và cuộn tới đó. Bấm lại để **Tạm dừng** / **Tiếp tục**; người học tự lật trang hoặc rời phần này thì dừng. Chỉ bắt đầu khi người học bấm.
 - Nút **Đọc chậm**: tệp giọng phát `playbackRate` 0,8 giữ cao độ (`preservesPitch`); trang chưa có tệp thì giọng máy đọc với `toc` 0,62 qua `TTV.phat({ chu }, { toc })`. Tốc độ chỉ nhớ trong lúc mở trang (không thêm khoá localStorage).
-- Câu mới cần thu âm (152 câu: 30 lời mở đầu `tNN-mo-dau`, 99 thẻ nhân vật `tNN-nvK`, 23 lời Trâu Con chen vào `tNN-pKK-tc`) đã có trong `AM-THANH.md` và cuối `giong-ai/can-doc.tsv`; từ 13-12-2026 robot VieNeu tạo (Hải Đăng cho mở đầu và lời chen vào, Ngọc Huyền cho thẻ nhân vật).
+- Câu mới cần thu âm (152 câu: 30 lời mở đầu `tNN-mo-dau`, 99 thẻ nhân vật `tNN-nvK`, 23 lời Trâu Con chen vào `tNN-pKK-tc`) đã có trong `AM-THANH.md` và cuối `giong-ai/can-doc.tsv`; từ 13-12-2026 robot VieNeu tạo (giọng Trâu Con Hải Đăng).
 
 ## Video kể chuyện 2D (thí điểm 04-12-2026; đủ 30 truyện từ 05-12-2026)
 
