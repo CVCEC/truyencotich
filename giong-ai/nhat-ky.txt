@@ -202,3 +202,247 @@ Nạp VieNeu 3.8.7: 9.0 giây; backend=onnx
 197/442 Ngọc Huyền 7.82s -18dB | Thạch Sanh tìm đường ra, còn cứu được thái tử con vua Thủy Tề. Chàng được tặng cây đàn thầ
 198/442 Ngọc Huyền 8.09s -18dB | Trong ngục, chàng gảy đàn. Công chúa nghe tiếng đàn liền khỏi bệnh câm. Vua cho gọi chàng 
 199/442 Ngọc Huyền 10.42s -18dB | Thạch Sanh cưới công chúa. Quân mười tám nước kéo sang đánh. Chàng gảy đàn, quân giặc xin 
+200/442 Hải Đăng 6.21s -19dB | Người thật thà, dũng cảm, tốt bụng sẽ được đền đáp. Kẻ gian dối sớm muộn cũng bị lộ. Hãy s
+201/442 Ngọc Huyền 1.05s -19dB | Đẽo cày giữa đường
+202/442 Ngọc Huyền 5.36s -18dB | Ngày xưa có một anh chàng dốc hết vốn liếng mua gỗ về đẽo cày để bán. Chỗ anh ngồi làm nga
+203/442 Ngọc Huyền 5.73s -18dB | Một ông cụ đi qua, góp ý: “Phải đẽo cho cao, cho to thì mới dễ cày.” Anh cho là phải, liền
+204/442 Ngọc Huyền 6.03s -18dB | Một bác nông dân đi qua lại bảo: “Đẽo thế này thì cày sao được! Phải đẽo nhỏ hơn, thấp hơn
+205/442 Ngọc Huyền 6.99s -18dB | Một người khác bảo: “Ở miền núi người ta cày bằng voi. Anh đẽo thật to, thật cao mới bán đ
+206/442 Ngọc Huyền 4.93s -18dB | Cày đẽo ra, chẳng ai mua. Cái thì quá to, cái thì quá nhỏ. Bao nhiêu gỗ đều bị đẽo hỏng cả
+207/442 Ngọc Huyền 5.64s -18dB | Vốn liếng mất sạch, anh ngồi buồn rầu. Anh hiểu ra: nghe lời khuyên cũng cần suy nghĩ, phả
+208/442 Hải Đăng 5.72s -18dB | Hãy lắng nghe góp ý của mọi người, nhưng phải suy nghĩ kỹ và có chủ kiến của mình. Đừng ai
+209/442 Ngọc Huyền 0.88s -18dB | Mèo dạy hổ
+210/442 Ngọc Huyền 5.38s -18dB | Ngày xưa, hổ to khỏe nhưng vụng về, săn mồi rất kém. Hổ thấy mèo nhanh nhẹn, bắt chuột giỏ
+211/442 Ngọc Huyền 3.51s -18dB | Hổ đến xin mèo dạy cho mình cách săn mồi. Mèo vui vẻ nhận lời.
+212/442 Ngọc Huyền 5.08s -18dB | Mèo dạy hổ cách rình mồi, cách vồ mồi, cách nhảy thật xa. Hổ học rất nhanh, ngày càng giỏi
+213/442 Ngọc Huyền 6.34s -18dB | Học xong, hổ nghĩ: “Giờ ta giỏi bằng mèo rồi. Ăn thịt mèo đi là ta giỏi nhất!” Thế là hổ v
+214/442 Ngọc Huyền 5.57s -18dB | Nhanh như cắt, mèo trèo tót lên ngọn cây cao. Hổ đứng dưới gốc gầm gừ, cố mấy cũng không t
+215/442 Ngọc Huyền 4.23s -18dB | Mèo nói vọng xuống: “Ta chưa dạy ngươi trèo cây đâu!” Hổ xấu hổ, lủi thủi bỏ đi.
+216/442 Ngọc Huyền 3.08s -18dB | Vì thế mà đến bây giờ, hổ vẫn không trèo cây giỏi như mèo.
+217/442 Hải Đăng 4.30s -18dB | Hãy biết ơn những người đã dạy dỗ, giúp đỡ mình. Kẻ vô ơn sẽ bị mọi người xa lánh.
+218/442 Ngọc Huyền 1.06s -18dB | Sự tích cây lúa
+219/442 Ngọc Huyền 5.02s -18dB | Ngày xửa ngày xưa, hạt lúa to tròn như quả bóng. Đến mùa lúa chín, hạt lúa tự lăn về từng 
+220/442 Ngọc Huyền 3.84s -18dB | Mọi người chỉ cần quét nhà sạch sẽ, mở rộng cửa là đón được lúa vào nhà.
+221/442 Ngọc Huyền 4.85s -18dB | Có một người phụ nữ rất lười biếng. Mùa lúa đến rồi mà nhà vẫn bừa bộn, chưa quét dọn gì.
+222/442 Ngọc Huyền 4.57s -18dB | Hạt lúa lăn đến cửa. Chị ta cuống quýt quét nhà, bực mình vung chổi đập mạnh vào hạt lúa.
+223/442 Ngọc Huyền 6.14s -18dB | Hạt lúa vỡ tan thành muôn mảnh nhỏ. Hạt lúa buồn bã nói: “Từ nay muốn có lúa ăn, các người
+224/442 Ngọc Huyền 5.52s -18dB | Từ đó, hạt lúa bé nhỏ, không tự lăn về nữa. Người nông dân phải cấy, phải gặt, phải phơi r
+225/442 Ngọc Huyền 4.76s -18dB | Vì vậy, mỗi hạt cơm đều rất quý. Chúng mình phải biết trân trọng, ăn hết phần cơm của mình
+226/442 Hải Đăng 4.28s -18dB | Hãy chăm chỉ, gọn gàng và biết quý trọng hạt gạo, quý công sức của người nông dân.
+227/442 Ngọc Huyền 0.58s -19dB | Tích Chu
+228/442 Ngọc Huyền 6.16s -18dB | Ngày xưa có cậu bé Tích Chu mồ côi cha mẹ, sống với bà. Bà rất thương Tích Chu, có gì ngon
+229/442 Ngọc Huyền 3.69s -18dB | Lớn lên, Tích Chu mải chơi với bạn bè, chẳng quan tâm đến bà nữa.
+230/442 Ngọc Huyền 4.84s -18dB | Một hôm, bà bị ốm, khát nước quá. Bà gọi mãi, gọi mãi mà Tích Chu vẫn mải chơi ngoài đồng.
+231/442 Ngọc Huyền 3.76s -18dB | Bà khát quá, hóa thành một con chim, bay ra khỏi nhà, bay đi rất xa.
+232/442 Ngọc Huyền 6.50s -18dB | Tích Chu về nhà, không thấy bà đâu, chỉ thấy một con chim bay đi. Cậu òa khóc: “Bà ơi, chá
+233/442 Ngọc Huyền 5.63s -18dB | Một bà tiên hiện ra, bảo: “Muốn bà trở lại, cháu phải đi lấy nước suối tiên ở nơi rất xa c
+234/442 Ngọc Huyền 4.25s -18dB | Tích Chu vượt qua bao nhiêu núi cao, rừng sâu, cuối cùng cũng lấy được nước suối tiên.
+235/442 Ngọc Huyền 5.76s -18dB | Chim uống nước suối tiên rồi hóa lại thành bà. Tích Chu ôm chầm lấy bà, hứa từ nay sẽ luôn
+236/442 Hải Đăng 4.36s -18dB | Hãy yêu thương và quan tâm ông bà, cha mẹ. Đừng mải chơi mà quên những người luôn thương m
+237/442 Ngọc Huyền 0.78s -19dB | Nàng tiên Ốc
+238/442 Ngọc Huyền 4.68s -18dB | Ngày xưa có một bà lão nghèo, sống một mình. Hằng ngày, bà mò cua bắt ốc để kiếm sống.
+239/442 Ngọc Huyền 5.78s -18dB | Một hôm, bà bắt được một con ốc xinh xắn, vỏ biêng biếc. Bà thương, không nỡ bán, mang về 
+240/442 Ngọc Huyền 6.24s -18dB | Từ hôm ấy, đi làm về, bà thấy nhà cửa sạch sẽ, cơm nước tinh tươm, vườn rau sạch cỏ. Bà lấ
+241/442 Ngọc Huyền 6.12s -18dB | Một hôm, bà giả vờ ra đồng rồi quay về rình xem. Bà thấy một nàng tiên bước ra từ vỏ ốc, q
+242/442 Ngọc Huyền 4.04s -18dB | Bà lão bí mật nhẹ nhàng cất vỏ ốc đi. Nàng tiên không chui vào vỏ được nữa.
+243/442 Ngọc Huyền 4.78s -18dB | Bà ôm lấy nàng tiên, nói: “Con hãy ở lại đây với bà.” Nàng tiên vui vẻ nhận lời.
+244/442 Ngọc Huyền 4.19s -18dB | Từ đó, bà lão và nàng tiên Ốc sống bên nhau, yêu thương nhau như hai mẹ con.
+245/442 Hải Đăng 4.12s -19dB | Lòng tốt sẽ được đáp lại bằng lòng tốt. Tình thương giữa người với người mang lại hạnh phú
+246/442 Ngọc Huyền 1.18s -18dB | Con Công và con Quạ
+247/442 Ngọc Huyền 3.85s -18dB | Ngày xưa, Công và Quạ đều có bộ lông trắng xám, trông chẳng có gì đẹp.
+248/442 Ngọc Huyền 2.95s -18dB | Hai bạn rủ nhau tô màu cho nhau. Quạ tô cho Công trước.
+249/442 Ngọc Huyền 5.77s -18dB | Quạ tô rất tỉ mỉ: xanh, vàng, đỏ, mỗi chiếc lông một vòng tròn óng ánh. Công trở nên đẹp l
+250/442 Ngọc Huyền 4.31s -18dB | Đến lượt Công tô cho Quạ. Nhưng Công nóng vội, chỉ muốn nhanh nhanh đi khoe bộ lông mới.
+251/442 Ngọc Huyền 3.80s -18dB | Công đổ ào cả lọ mực đen lên người Quạ, rồi chạy đi khoe với mọi người.
+252/442 Ngọc Huyền 4.03s -18dB | Quạ đen sì từ đầu đến chân, buồn lắm. Từ đó, quạ chỉ có bộ lông đen.
+253/442 Ngọc Huyền 5.62s -18dB | Công thì đẹp, nhưng ai cũng nhắc chuyện Công vô tâm với bạn. Làm việc gì cũng nên chu đáo 
+254/442 Hải Đăng 4.62s -18dB | Hãy làm việc cẩn thận, chu đáo, và đối xử tốt với bạn như bạn đã đối xử tốt với mình.
+255/442 Ngọc Huyền 1.16s -19dB | Sự tích hồ Ba Bể
+256/442 Ngọc Huyền 4.77s -18dB | Ngày xưa, ở một vùng núi phía Bắc, dân làng mở hội lớn. Ai cũng ăn uống, vui chơi.
+257/442 Ngọc Huyền 5.76s -18dB | Có một bà cụ ăn xin, quần áo rách rưới, đến xin ăn. Không ai cho bà, người ta còn xua đuổi
+258/442 Ngọc Huyền 4.00s -18dB | Chỉ có mẹ con bà góa nghèo đưa bà cụ về nhà, mời cơm, cho ngủ nhờ.
+259/442 Ngọc Huyền 5.08s -18dB | Đêm ấy, chỗ bà cụ nằm bỗng sáng rực lên. Mẹ con bà góa biết bà cụ không phải người thường.
+260/442 Ngọc Huyền 7.12s -18dB | Sáng ra, bà cụ đưa cho mẹ con một gói tro và hai mảnh vỏ trấu: “Sắp có lụt lớn. Rắc tro qu
+261/442 Ngọc Huyền 6.53s -18dB | Đêm đó, nước phun lên từ lòng đất, ngập cả làng. Nhà mẹ con bà góa không bị ngập. Hai mảnh
+262/442 Ngọc Huyền 4.75s -18dB | Mẹ con bà góa chèo thuyền đi cứu những người bị nạn, không phân biệt ai đã từng xua đuổi b
+263/442 Ngọc Huyền 5.89s -18dB | Chỗ đất sụt xuống thành một hồ nước rộng, gọi là hồ Ba Bể. Nền nhà mẹ con bà góa thành một
+264/442 Hải Đăng 4.88s -18dB | Hãy giúp đỡ người gặp khó khăn, đừng xua đuổi ai vì vẻ bề ngoài. Lòng tốt sẽ được đền đáp.
+265/442 Ngọc Huyền 1.07s -18dB | Đeo nhạc cho mèo
+266/442 Ngọc Huyền 5.01s -18dB | Trong một ngôi nhà có con mèo bắt chuột rất giỏi. Họ hàng nhà chuột sợ lắm, chẳng dám ra k
+267/442 Ngọc Huyền 2.48s -18dB | Bầy chuột họp nhau lại để bàn cách đối phó với mèo.
+268/442 Ngọc Huyền 7.46s -18dB | Một chú chuột nhắt nói: “Ta đeo nhạc vào cổ mèo. Mèo đi đâu, nhạc kêu leng keng, chúng ta 
+269/442 Ngọc Huyền 3.75s -18dB | Nhưng ai sẽ đi đeo nhạc cho mèo? Con nào cũng sợ, cứ đùn đẩy cho nhau.
+270/442 Ngọc Huyền 5.73s -18dB | Chuột cống già bảo: “Ý của chú thì chú đi đi!” Chuột nhắt run rẩy: “Cháu… cháu bé lắm, chá
+271/442 Ngọc Huyền 5.08s -18dB | Cuối cùng, chẳng con nào dám đi. Kế hoạch hay mấy cũng bỏ đó, và mèo vẫn rình bắt chuột nh
+272/442 Hải Đăng 5.34s -19dB | Nói thì dễ, làm mới khó. Một ý kiến hay chỉ thành công khi có người dám nhận việc và bắt t
+273/442 Ngọc Huyền 1.74s -18dB | Chân, Tay, Tai, Mắt, Miệng
+274/442 Ngọc Huyền 6.09s -18dB | Ngày xưa, Chân, Tay, Tai, Mắt và Miệng sống thân thiết với nhau trong một cơ thể. Ai cũng 
+275/442 Ngọc Huyền 4.98s -18dB | Một hôm, cô Mắt nói: “Chúng ta làm lụng vất vả, còn lão Miệng chẳng làm gì, chỉ ăn không!”
+276/442 Ngọc Huyền 5.46s -18dB | Cậu Chân, cậu Tay đồng ý ngay. Cả bọn kéo đến nhà lão Miệng: “Từ nay chúng tôi không làm đ
+277/442 Ngọc Huyền 5.46s -18dB | Mấy ngày sau, cả bọn thấy rã rời. Chân không muốn đi, Tay không muốn cầm, Mắt lờ đờ, Tai c
+278/442 Ngọc Huyền 4.24s -18dB | Bác Tai nói: “Lão Miệng có ăn thì chúng ta mới có sức. Chúng ta sai rồi!”
+279/442 Ngọc Huyền 5.25s -19dB | Cả bọn đến xin lỗi lão Miệng, lại cùng nhau hợp sức làm việc. Lão Miệng được ăn, ai cũng k
+280/442 Ngọc Huyền 4.11s -18dB | Từ đó, cả năm bạn sống vui vẻ, mỗi người một việc, không ai tị nạnh ai nữa.
+281/442 Hải Đăng 4.60s -18dB | Mỗi người một việc, ai cũng quan trọng. Hãy đoàn kết, giúp đỡ nhau, đừng so bì, tị nạnh.
+282/442 Ngọc Huyền 1.37s -19dB | Sự tích cây nêu ngày Tết
+283/442 Ngọc Huyền 5.73s -18dB | Ngày xưa, ma quỷ chiếm hết đất đai. Con người phải làm thuê cho quỷ, làm được bao nhiêu lú
+284/442 Ngọc Huyền 7.25s -18dB | Quỷ đòi lấy phần ngọn, Bụt bảo người trồng khoai, củ ở dưới đất. Quỷ đòi lấy phần gốc, Bụt
+285/442 Ngọc Huyền 7.10s -18dB | Quỷ tức giận, đòi lại đất. Bụt bảo người xin quỷ một chỗ đất nhỏ, chỉ bằng bóng chiếc áo c
+286/442 Ngọc Huyền 7.54s -18dB | Người dựng một cây tre thật cao, treo áo cà sa lên ngọn. Bụt làm phép, áo rộng ra, bóng áo
+287/442 Ngọc Huyền 6.51s -18dB | Quỷ xin Bụt cho về thăm đất cũ mấy ngày Tết. Bụt cho phép, nhưng dặn người dựng cây nêu, t
+288/442 Ngọc Huyền 4.51s -18dB | Từ đó, mỗi dịp Tết, người ta dựng cây nêu trước nhà để xua điều xấu, đón điều lành.
+289/442 Ngọc Huyền 4.96s -18dB | Ngày nay, nhiều nơi vẫn giữ phong tục dựng cây nêu ngày Tết, cùng gói bánh chưng, chúc Tết
+290/442 Hải Đăng 5.73s -18dB | Biết dùng trí khôn và đoàn kết thì sẽ vượt qua cái xấu. Hãy cùng gia đình giữ gìn những ph
+291/442 Hải Đăng 7.01s -19dB | Chào các bạn! Hôm nay mình kể chuyện về chính họ hàng nhà trâu chúng mình. Vì sao trâu thí
+292/442 Ngọc Huyền 2.88s -18dB | Ngọc Hoàng. Vị vua trên trời, thương người dưới trần gian.
+293/442 Ngọc Huyền 3.96s -18dB | Vị thần gieo hạt. Được giao mang hạt giống xuống trần gian nhưng làm việc vội vàng.
+294/442 Ngọc Huyền 2.80s -18dB | Bác nông dân. Người trồng lúa, rất quý con trâu.
+295/442 Ngọc Huyền 2.79s -18dB | Con trâu. To khỏe, hiền lành, giúp người cày ruộng.
+296/442 Hải Đăng 2.12s -18dB | Họ hàng nhà mình bắt đầu từ đây đấy các bạn ạ!
+297/442 Hải Đăng 6.18s -19dB | Các bạn có biết câu thần chú “khắc nhập, khắc xuất” không? Hôm nay mình kể chuyện anh Khoa
+298/442 Ngọc Huyền 2.87s -18dB | Anh Khoai. Chàng trai nghèo, làm thuê cho nhà phú ông.
+299/442 Ngọc Huyền 2.60s -18dB | Phú ông. Người giàu có trong làng nhưng hay lừa người.
+300/442 Ngọc Huyền 2.60s -18dB | Ông Bụt. Ông tiên tốt bụng, hay giúp người hiền.
+301/442 Ngọc Huyền 3.07s -18dB | Con gái phú ông. Cô gái xinh đẹp, sau này lấy anh Khoai.
+302/442 Hải Đăng 7.68s -19dB | “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng.” Các bạn đã nghe câu này chưa
+303/442 Ngọc Huyền 3.48s -18dB | Người anh. Lấy hết của cải cha mẹ để lại, chỉ cho em một cây khế.
+304/442 Ngọc Huyền 3.23s -18dB | Người em. Nghèo nhưng chăm chỉ, chăm sóc cây khế rất chu đáo.
+305/442 Ngọc Huyền 2.93s -18dB | Chim thần. Con chim lạ đến ăn khế và trả ơn bằng vàng.
+306/442 Hải Đăng 4.95s -19dB | Tết đến các bạn có ăn bánh chưng không? Vì sao bánh chưng lại vuông? Hôm nay mình kể chuyệ
+307/442 Ngọc Huyền 2.72s -18dB | Vua Hùng. Nhà vua đã già, muốn chọn người nối ngôi.
+308/442 Ngọc Huyền 3.92s -18dB | Lang Liêu. Người con thứ mười tám của vua, sống giản dị, chăm trồng lúa.
+309/442 Ngọc Huyền 3.29s -18dB | Các lang. Những người anh của Lang Liêu, chỉ lo tìm của ngon vật lạ.
+310/442 Ngọc Huyền 3.24s -18dB | Vị thần. Hiện ra trong giấc mơ, chỉ cho Lang Liêu điều quý nhất.
+311/442 Hải Đăng 2.59s -18dB | Tết này các bạn thử phụ bố mẹ xếp lá dong gói bánh nhé!
+312/442 Hải Đăng 7.38s -19dB | Có một cậu bé lên ba tuổi vẫn chưa biết nói, vậy mà sau này trở thành người anh hùng cưỡi 
+313/442 Ngọc Huyền 3.14s -18dB | Gióng. Cậu bé làng Gióng, lớn lên thành tráng sĩ đánh giặc.
+314/442 Ngọc Huyền 2.45s -18dB | Mẹ Gióng. Bà mẹ nghèo, thương con hết lòng.
+315/442 Ngọc Huyền 2.76s -18dB | Sứ giả. Người được vua sai đi tìm người tài đánh giặc.
+316/442 Ngọc Huyền 2.33s -18dB | Ngựa sắt. Con ngựa bằng sắt, biết phun lửa.
+317/442 Hải Đăng 2.53s -18dB | Hội Gióng bây giờ vẫn được mở mỗi mùa xuân đấy các bạn ạ!
+318/442 Hải Đăng 6.87s -19dB | Ơ, truyện này có bạn trâu đấy! Vì sao hổ có vằn đen, còn trâu chúng mình không có răng hàm
+319/442 Ngọc Huyền 3.00s -18dB | Con hổ. Con vật to khỏe nhưng chưa hiểu trí khôn là gì.
+320/442 Ngọc Huyền 2.93s -18dB | Bác nông dân. Người cày ruộng, nhỏ bé nhưng rất thông minh.
+321/442 Ngọc Huyền 2.52s -18dB | Con trâu. Bạn của bác nông dân, hay cười.
+322/442 Hải Đăng 4.78s -19dB | Thật đấy các bạn ạ! Trâu chúng mình không có răng cửa hàm trên, mình nhai cỏ bằng răng hàm
+323/442 Hải Đăng 6.43s -19dB | Quả dưa hấu vỏ xanh, ruột đỏ, ăn ngọt mát. Các bạn có biết ai là người đầu tiên trồng dưa 
+324/442 Ngọc Huyền 3.18s -18dB | Mai An Tiêm. Con nuôi của vua Hùng, thông minh và chăm chỉ.
+325/442 Ngọc Huyền 2.91s -18dB | Vợ An Tiêm. Luôn ở bên chồng, cùng chồng vượt khó.
+326/442 Ngọc Huyền 2.72s -18dB | Vua Hùng. Nhà vua nóng giận nhưng biết nhận ra điều đúng.
+327/442 Ngọc Huyền 2.27s -18dB | Đàn chim. Mang hạt giống lạ đến hòn đảo.
+328/442 Hải Đăng 5.86s -18dB | Vì sao năm nào cũng có mùa mưa lũ? Người xưa kể rằng đó là do thần nước vẫn còn giận thần 
+329/442 Ngọc Huyền 3.07s -18dB | Vua Hùng. Nhà vua muốn kén cho con gái một người chồng tài giỏi.
+330/442 Ngọc Huyền 2.10s -18dB | Mị Nương. Công chúa xinh đẹp, hiền dịu.
+331/442 Ngọc Huyền 2.92s -18dB | Sơn Tinh. Thần núi, có tài dời non, nâng đồi.
+332/442 Ngọc Huyền 2.54s -18dB | Thủy Tinh. Thần nước, có tài gọi mưa, hô gió.
+333/442 Hải Đăng 3.18s -18dB | Người Việt ngày xưa đắp đê để giữ nước, giỏi như Sơn Tinh vậy!
+334/442 Hải Đăng 6.14s -19dB | Đây là một trong những truyện cổ tích nổi tiếng nhất Việt Nam. Cô Tấm hiền lành đã gặp rất
+335/442 Ngọc Huyền 2.54s -18dB | Tấm. Cô gái mồ côi, hiền lành, chăm chỉ.
+336/442 Ngọc Huyền 3.38s -18dB | Cám. Em cùng cha khác mẹ của Tấm, lười biếng và hay ghen tị.
+337/442 Ngọc Huyền 2.49s -18dB | Dì ghẻ. Mẹ của Cám, đối xử tệ với Tấm.
+338/442 Ngọc Huyền 2.53s -18dB | Ông Bụt. Luôn hiện lên giúp Tấm mỗi khi Tấm khóc.
+339/442 Ngọc Huyền 2.56s -18dB | Nhà vua. Nhận ra Tấm nhờ chiếc giày và miếng trầu.
+340/442 Hải Đăng 7.14s -18dB | Có một cậu bé sinh ra tròn như quả dừa, không có chân tay. Vậy mà cậu lại chăn bò giỏi nhấ
+341/442 Ngọc Huyền 3.67s -18dB | Sọ Dừa. Cậu bé tròn như quả dừa, thật ra là chàng trai tài giỏi.
+342/442 Ngọc Huyền 2.38s -18dB | Bà mẹ. Người mẹ nghèo, thương con hết lòng.
+343/442 Ngọc Huyền 3.48s -18dB | Cô út. Con gái út nhà phú ông, đối xử tử tế với Sọ Dừa.
+344/442 Ngọc Huyền 3.16s -18dB | Hai cô chị. Coi thường Sọ Dừa, sau lại ghen tị với em.
+345/442 Hải Đăng 7.34s -19dB | Các bạn có biết vì sao người Việt mình tự hào là “con Rồng cháu Tiên” không? Dù các bạn đa
+346/442 Ngọc Huyền 5.12s -18dB | Lạc Long Quân. Vị thần nòi rồng sống dưới biển, giúp dân diệt yêu quái, dạy dân trồng trọt
+347/442 Ngọc Huyền 2.48s -18dB | Âu Cơ. Nàng tiên xinh đẹp sống trên núi cao.
+348/442 Ngọc Huyền 3.59s -18dB | Một trăm người con. Nở ra từ một bọc trăm trứng, khỏe mạnh như thần.
+349/442 Ngọc Huyền 3.14s -18dB | Vua Hùng. Người con trưởng, vị vua đầu tiên của nước Văn Lang.
+350/442 Hải Đăng 3.48s -18dB | Các bạn ở Canada hay ở bất cứ đâu cũng là con Rồng cháu Tiên đấy!
+351/442 Hải Đăng 7.57s -19dB | Nếu có người đưa cho các bạn một chiếc rìu bằng vàng và hỏi “Có phải của con không?”, các 
+352/442 Ngọc Huyền 3.06s -18dB | Chàng tiều phu. Chàng trai nghèo, sống bằng nghề đốn củi.
+353/442 Ngọc Huyền 2.80s -18dB | Ông Bụt. Hiện lên giúp đỡ và thử lòng chàng tiều phu.
+354/442 Hải Đăng 1.99s -18dB | Thật thà lúc nào cũng đáng quý các bạn nhỉ!
+355/442 Hải Đăng 6.78s -18dB | Năm ông thầy bói chưa bao giờ nhìn thấy con voi. Mỗi ông sờ một chỗ rồi tả con voi khác hẳ
+356/442 Ngọc Huyền 4.11s -17dB | Các ông thầy bói. Năm ông thầy bói mù, ông nào cũng nghĩ mình hiểu biết nhất.
+357/442 Ngọc Huyền 3.58s -18dB | Con voi. Con vật to lớn, có vòi dài, tai to, chân như cột.
+358/442 Ngọc Huyền 2.25s -18dB | Người quản voi. Người chăm sóc con voi.
+359/442 Hải Đăng 2.34s -18dB | Mỗi ông đúng một chút, nhưng chưa ai đúng hết các bạn ạ!
+360/442 Hải Đăng 7.24s -19dB | Có một bạn ếch sống trong giếng lâu đến nỗi tưởng bầu trời chỉ bé bằng cái vung. Ở cuối tr
+361/442 Ngọc Huyền 2.80s -18dB | Con ếch. Sống lâu ngày trong giếng, tưởng mình là chúa tể.
+362/442 Ngọc Huyền 3.20s -18dB | Cua, ốc, nhái. Những con vật nhỏ bé sống trong giếng.
+363/442 Ngọc Huyền 1.83s -18dB | Chú trâu. Đi ngang qua cánh đồng.
+364/442 Hải Đăng 2.12s -20dB | May quá, bạn trâu đã kịp dừng chân!
+365/442 Hải Đăng 6.51s -19dB | Đêm Trung thu, nhìn lên Mặt Trăng các bạn thấy bóng cây đa và chú Cuội không? Mình kể cho 
+366/442 Ngọc Huyền 3.33s -18dB | Chú Cuội. Người tiều phu tốt bụng, dùng lá cây đa thần cứu người.
+367/442 Ngọc Huyền 2.96s -18dB | Vợ chú Cuội. Hay quên, lỡ quên mất lời chồng dặn.
+368/442 Ngọc Huyền 2.44s -18dB | Cây đa thần. Cây đa có lá chữa được bệnh.
+369/442 Hải Đăng 3.34s -18dB | Trung thu này các bạn nhìn kỹ Mặt Trăng xem có thấy chú Cuội không nhé!
+370/442 Hải Đăng 4.28s -19dB | Một bạn cóc bé xíu dám lên tận nhà Trời để kiện! Các bạn đoán xem cóc có thắng không nhé?
+371/442 Ngọc Huyền 2.12s -18dB | Cóc. Nhỏ bé nhưng gan dạ và thông minh.
+372/442 Ngọc Huyền 3.32s -18dB | Các bạn của Cóc. Cua, Gấu, Cọp, Ong và Cáo cùng đi với Cóc.
+373/442 Ngọc Huyền 2.52s -18dB | Ngọc Hoàng. Vua trên trời, lo việc mưa nắng.
+374/442 Ngọc Huyền 2.30s -18dB | Thần Sét. Vị thần giữ việc làm sấm sét.
+375/442 Hải Đăng 6.93s -18dB | Giữa Thủ đô Hà Nội có một cái hồ rất đẹp tên là Hồ Gươm. Vì sao hồ lại có tên như vậy? Các
+376/442 Ngọc Huyền 2.82s -18dB | Lê Lợi. Người lãnh đạo nghĩa quân Lam Sơn, sau làm vua.
+377/442 Ngọc Huyền 2.78s -18dB | Lê Thận. Người đánh cá, kéo lưới được lưỡi gươm thần.
+378/442 Ngọc Huyền 2.52s -18dB | Long Quân. Vị thần cho nghĩa quân mượn gươm thần.
+379/442 Ngọc Huyền 2.82s -18dB | Rùa Vàng. Sứ giả của Long Quân, đến đòi lại gươm.
+380/442 Hải Đăng 2.58s -19dB | Các bạn về Hà Nội nhớ ghé thăm Hồ Gươm và Tháp Rùa nhé!
+381/442 Hải Đăng 5.95s -19dB | Câu chuyện hôm nay hơi buồn một chút nhưng rất ấm áp, về một cậu bé và người mẹ luôn chờ c
+382/442 Ngọc Huyền 2.63s -18dB | Cậu bé. Ham chơi, bỏ nhà đi khi bị mẹ mắng.
+383/442 Ngọc Huyền 2.38s -18dB | Người mẹ. Thương con, ngày ngày ngóng con về.
+384/442 Ngọc Huyền 2.44s -18dB | Cây vú sữa. Cây có quả ngọt như sữa mẹ.
+385/442 Hải Đăng 2.03s -20dB | Các bạn nhớ ôm bố mẹ thật chặt hôm nay nhé!
+386/442 Hải Đăng 4.88s -17dB | Các bạn có biết vì sao hoa cúc trắng có rất nhiều cánh nhỏ không? Đó là nhờ một cô bé rất 
+387/442 Ngọc Huyền 2.33s -18dB | Cô bé. Rất thương mẹ, thông minh, can đảm.
+388/442 Ngọc Huyền 2.91s -18dB | Người mẹ. Bị ốm nặng, được con gái hết lòng chăm sóc.
+389/442 Ngọc Huyền 3.19s -18dB | Ông cụ. Ông Bụt hóa thành ông cụ, chỉ đường cho cô bé.
+390/442 Hải Đăng 3.43s -18dB | Lần sau thấy hoa cúc trắng, các bạn thử đếm cánh xem nhé, khó lắm đấy!
+391/442 Hải Đăng 6.91s -19dB | Thạch Sanh là chàng dũng sĩ hiền lành, có cây đàn thần và niêu cơm ăn mãi không hết. Truyệ
+392/442 Ngọc Huyền 3.74s -18dB | Thạch Sanh. Chàng trai mồ côi, sống dưới gốc đa, có tài võ nghệ.
+393/442 Ngọc Huyền 3.26s -18dB | Lý Thông. Kẻ bán rượu, kết nghĩa với Thạch Sanh để lợi dụng.
+394/442 Ngọc Huyền 2.81s -18dB | Công chúa. Con gái nhà vua, được Thạch Sanh cứu.
+395/442 Ngọc Huyền 2.47s -18dB | Chằn tinh. Con trăn khổng lồ hung dữ trong vùng.
+396/442 Hải Đăng 2.28s -18dB | Thạch Sanh vừa dũng cảm vừa tốt bụng các bạn nhỉ!
+397/442 Hải Đăng 5.81s -18dB | Có một anh chàng ai bảo gì cũng nghe theo, kết quả thế nào nhỉ? Các bạn cùng mình nghe chu
+398/442 Ngọc Huyền 3.25s -18dB | Anh thợ đẽo cày. Dốc hết vốn mua gỗ về đẽo cày để bán.
+399/442 Ngọc Huyền 2.65s -18dB | Những người qua đường. Mỗi người góp một ý khác nhau.
+400/442 Hải Đăng 3.25s -18dB | Nghe góp ý là tốt, nhưng mình cũng phải tự suy nghĩ nữa các bạn nhé!
+401/442 Hải Đăng 5.81s -19dB | Mèo và hổ trông giống nhau lắm, đúng không các bạn? Nhưng vì sao mèo trèo cây giỏi còn hổ 
+402/442 Ngọc Huyền 2.73s -18dB | Mèo. Nhanh nhẹn, khéo léo, bắt chuột rất giỏi.
+403/442 Ngọc Huyền 2.57s -18dB | Hổ. To khỏe nhưng vụng về, sau lại vô ơn.
+404/442 Hải Đăng 1.97s -20dB | Bạn mèo thông minh thật, các bạn nhỉ!
+405/442 Hải Đăng 7.03s -19dB | Ngày xưa, hạt lúa to tròn và tự lăn về nhà đấy các bạn ạ! Vì sao bây giờ hạt lúa lại bé xí
+406/442 Ngọc Huyền 3.00s -18dB | Hạt lúa thần. Hạt lúa to tròn, biết tự lăn về nhà.
+407/442 Ngọc Huyền 2.95s -18dB | Người phụ nữ lười. Không chịu dọn nhà, lại nóng nảy.
+408/442 Ngọc Huyền 3.14s -18dB | Bà con nông dân. Ngày nay phải cấy, gặt rất vất vả.
+409/442 Hải Đăng 4.18s -18dB | Các bạn ăn hết cơm trong bát nhé, mỗi hạt gạo đều có công sức của bác nông dân đấy!
+410/442 Hải Đăng 6.22s -19dB | Có một cậu bé mải chơi đến nỗi quên cả bà. Rồi một ngày, bà hóa thành chim bay đi mất! Các
+411/442 Ngọc Huyền 2.79s -18dB | Tích Chu. Cậu bé được bà thương nhất, nhưng mải chơi.
+412/442 Ngọc Huyền 3.58s -18dB | Bà của Tích Chu. Thương cháu, có gì ngon cũng để dành cho cháu.
+413/442 Ngọc Huyền 2.63s -18dB | Bà tiên. Chỉ cho Tích Chu cách đưa bà trở về.
+414/442 Hải Đăng 2.06s -19dB | Các bạn nhớ hỏi han ông bà thật nhiều nhé!
+415/442 Hải Đăng 5.73s -19dB | Một bà lão nghèo bắt được con ốc xinh xắn. Từ hôm đó, nhà bà xảy ra những chuyện rất lạ! C
+416/442 Ngọc Huyền 3.50s -18dB | Bà lão. Nghèo, sống một mình, sống bằng nghề mò cua bắt ốc.
+417/442 Ngọc Huyền 3.37s -18dB | Nàng tiên Ốc. Nàng tiên sống trong vỏ ốc, chăm chỉ giúp bà.
+418/442 Ngọc Huyền 2.98s -18dB | Con ốc xinh. Vỏ biêng biếc, bà lão thương không nỡ bán.
+419/442 Hải Đăng 2.76s -18dB | Lòng tốt của bà đã mang lại hạnh phúc, các bạn thấy không?
+420/442 Hải Đăng 6.52s -18dB | Vì sao chim công có bộ lông sặc sỡ, còn quạ thì đen sì? Hai bạn ấy đã tô màu cho nhau đấy!
+421/442 Ngọc Huyền 2.41s -18dB | Quạ. Tô màu rất tỉ mỉ, cẩn thận cho bạn.
+422/442 Ngọc Huyền 2.67s -18dB | Công. Có bộ lông đẹp nhưng nóng vội, thích khoe.
+423/442 Hải Đăng 7.55s -18dB | Ở vùng núi phía Bắc Việt Nam có một cái hồ rất đẹp tên là hồ Ba Bể. Người xưa kể rằng hồ c
+424/442 Ngọc Huyền 3.25s -18dB | Bà cụ ăn xin. Một vị thần hóa thành bà cụ để thử lòng người.
+425/442 Ngọc Huyền 2.93s -18dB | Mẹ con bà góa. Nghèo nhưng tốt bụng, giúp đỡ bà cụ.
+426/442 Ngọc Huyền 2.55s -18dB | Dân làng. Chỉ lo ăn chơi, xua đuổi bà cụ.
+427/442 Hải Đăng 3.57s -19dB | Hồ Ba Bể là một trong những hồ nước ngọt tự nhiên lớn nhất Việt Nam đấy các bạn ạ!
+428/442 Hải Đăng 6.20s -19dB | Họ hàng nhà chuột nghĩ ra một kế hoạch rất hay để thoát khỏi mèo. Nhưng có một vấn đề… Các
+429/442 Ngọc Huyền 2.73s -18dB | Bầy chuột. Sợ mèo, họp nhau tìm cách đối phó.
+430/442 Ngọc Huyền 1.72s -18dB | Con mèo. Bắt chuột rất giỏi.
+431/442 Hải Đăng 2.77s -19dB | Có ý hay rồi, còn phải có người dám làm nữa các bạn nhỉ!
+432/442 Hải Đăng 5.42s -18dB | Trong cơ thể chúng mình, Chân, Tay, Tai, Mắt và Miệng có một lần giận nhau đấy! Các bạn th
+433/442 Ngọc Huyền 1.75s -18dB | Cô Mắt. Nhìn mọi thứ xung quanh.
+434/442 Ngọc Huyền 2.74s -18dB | Cậu Chân, cậu Tay. Đi lại, cầm nắm, làm lụng.
+435/442 Ngọc Huyền 2.76s -18dB | Bác Tai. Lắng nghe mọi chuyện, hiểu ra trước tiên.
+436/442 Ngọc Huyền 2.00s -18dB | Lão Miệng. Ăn để nuôi cả cơ thể.
+437/442 Hải Đăng 2.45s -18dB | Bộ phận nào trên cơ thể cũng quan trọng các bạn ạ!
+438/442 Hải Đăng 8.36s -18dB | Ngày Tết ở làng quê Việt Nam, người ta dựng một cây tre cao trước nhà gọi là cây nêu. Vì s
+439/442 Ngọc Huyền 2.58s -18dB | Ông Bụt. Giúp con người dùng trí khôn lấy lại đất.
+440/442 Ngọc Huyền 2.99s -18dB | Ma quỷ. Chiếm đất, bắt người làm thuê, rất tham lam.
+441/442 Ngọc Huyền 2.80s -18dB | Người nông dân. Chăm chỉ làm ruộng, nghe lời Bụt dạy.
+442/442 Hải Đăng 4.07s -19dB | Ba mươi ngày rồi! Các bạn giỏi quá. Hẹn gặp lại các bạn ở những câu chuyện mới nhé!
+Lần này: Hải Đăng 83, Ngọc Huyền 359.
