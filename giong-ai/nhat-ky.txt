@@ -1,2 +1,365 @@
-Truyện cổ tích: 442 câu · cần tạo 0 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
-Không còn câu nào cần tạo.
+Truyện cổ tích: 442 câu · cần tạo 359 · bỏ qua (bo.txt) 0 · bỏ cách đọc [] 0 · tệp có sẵn chưa ghi sổ giữ nguyên 0
+Nạp VieNeu 3.8.7: 1.2 giây; backend=onnx
+  pnnbao-ump/VieNeu-TTS-v3-Turbo: bản đang có trên Hugging Face b5daee790bf7f94da74232259b4d8388dd2b80a7 · ghim b5daee790bf7f94da74232259b4d8388dd2b80a7
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano: bản đang có trên Hugging Face 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68 · ghim 6aa02b01e445cc585582cf0ba480bc3ea6c8dd68
+  OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX: bản đang có trên Hugging Face ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae · ghim ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae
+1/359 Hải Đăng 1.12s -19dB | Sự tích con trâu
+2/359 Hải Đăng 5.49s -19dB | Ngày xửa ngày xưa, người dưới trần gian chưa có nhiều lúa gạo để ăn. Ngọc Hoàng ở trên trờ
+3/359 Hải Đăng 5.96s -19dB | Ngọc Hoàng gọi một vị thần đến, trao cho một túi hạt giống lúa và hạt cỏ. Ngài dặn: “Cứ ba
+4/359 Hải Đăng 4.88s -19dB | Vị thần nhận túi hạt rồi bay xuống trần gian. Thần đi rất nhanh và làm mọi việc rất vội và
+5/359 Hải Đăng 5.39s -19dB | Vì vội, thần nhớ nhầm lời dặn. Thần cứ một bước lại gieo ba nắm cỏ. Chẳng mấy chốc, hạt cỏ
+6/359 Hải Đăng 4.86s -19dB | Cỏ mọc um tùm, lấn cả vào ruộng lúa. Người nông dân nhổ cỏ suốt ngày mà nhổ mãi không hết.
+7/359 Hải Đăng 5.59s -18dB | Ngọc Hoàng biết chuyện, rất giận. Ngài trừng phạt vị thần: “Ngươi phải xuống trần gian ăn 
+8/359 Hải Đăng 4.15s -19dB | Thế là vị thần hóa thành một con trâu to khỏe. Trâu xuống trần gian, ngày ngày gặm cỏ.
+9/359 Hải Đăng 5.06s -19dB | Từ đó, trâu vừa ăn cỏ vừa giúp bác nông dân cày ruộng. Ai cũng quý trâu vì trâu hiền lành 
+10/359 Hải Đăng 1.00s -18dB | Cây tre trăm đốt
+11/359 Hải Đăng 6.72s -18dB | Ngày xưa, có anh Khoai nghèo đi làm thuê cho nhà phú ông. Phú ông hứa: “Con chịu khó làm c
+12/359 Hải Đăng 4.56s -18dB | Anh Khoai làm việc từ sáng sớm đến tối mịt. Nhờ anh, nhà phú ông càng ngày càng giàu.
+13/359 Hải Đăng 5.77s -19dB | Hết ba năm, phú ông lật lọng. Lão bảo: “Con vào rừng tìm cho ta một cây tre trăm đốt thì t
+14/359 Hải Đăng 6.24s -18dB | Anh Khoai vào rừng tìm mãi mà không có cây tre nào đủ trăm đốt. Anh ngồi khóc. Bỗng ông Bụ
+15/359 Hải Đăng 6.69s -19dB | Bụt bảo anh chặt đủ một trăm đốt tre rồi đọc: “Khắc nhập, khắc nhập!” Lạ thay, các đốt tre
+16/359 Hải Đăng 6.47s -19dB | Cây tre dài quá, không vác về được. Bụt dạy anh đọc: “Khắc xuất, khắc xuất!” Các đốt tre r
+17/359 Hải Đăng 6.76s -19dB | Về đến nhà, anh đọc “khắc nhập”, cây tre lại liền như cũ. Phú ông tò mò chạm vào thì bị dí
+18/359 Hải Đăng 7.36s -19dB | Phú ông sợ quá, xin lỗi và hứa gả con gái cho anh. Anh Khoai đọc “khắc xuất” để thả phú ôn
+19/359 Hải Đăng 0.69s -19dB | Cây khế
+20/359 Hải Đăng 6.14s -19dB | Ngày xưa có hai anh em. Cha mẹ mất đi, người anh tham lam lấy hết nhà cửa, ruộng vườn. Ngư
+21/359 Hải Đăng 5.16s -19dB | Người em ngày ngày chăm sóc cây khế. Đến mùa, cây khế sai trĩu quả, quả nào cũng to và ngọ
+22/359 Hải Đăng 6.12s -19dB | Một hôm có con chim lạ bay đến ăn khế. Người em buồn rầu nói: “Chim ơi, chim ăn hết khế th
+23/359 Hải Đăng 3.83s -19dB | Chim đáp: “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng.”
+24/359 Hải Đăng 5.64s -18dB | Chim chở người em bay qua biển rộng, đến một hòn đảo đầy vàng bạc. Người em chỉ nhặt vừa đ
+25/359 Hải Đăng 5.42s -18dB | Người em trở nên khá giả và hay giúp đỡ hàng xóm. Người anh biết chuyện liền đòi đổi hết n
+26/359 Hải Đăng 5.63s -19dB | Chim lại đến ăn khế. Người anh may hẳn túi mười hai gang. Ra đến đảo, anh nhét vàng đầy tú
+27/359 Hải Đăng 7.10s -19dB | Túi vàng nặng quá, chim mỏi cánh. Người anh cùng túi vàng rơi tõm xuống biển. Vàng chìm mấ
+28/359 Hải Đăng 1.54s -19dB | Bánh chưng, bánh giầy
+29/359 Hải Đăng 7.35s -19dB | Vua Hùng đã già, muốn chọn người nối ngôi. Vua nói với các con: “Ai tìm được lễ vật ý nghĩ
+30/359 Hải Đăng 4.63s -18dB | Các lang đua nhau đi tìm của ngon vật lạ, nào cá quý dưới biển, nào vàng bạc trên núi.
+31/359 Hải Đăng 6.05s -19dB | Lang Liêu là con thứ mười tám. Chàng sống giản dị, chỉ biết trồng lúa nên lo lắm: “Mình ch
+32/359 Hải Đăng 5.95s -19dB | Một đêm, Lang Liêu mơ thấy một vị thần nói: “Trong trời đất, không gì quý bằng hạt gạo. Co
+33/359 Hải Đăng 6.48s -19dB | Lang Liêu chọn gạo nếp thật ngon, gói với đậu xanh, thịt lợn trong lá dong. Bánh vuông tượ
+34/359 Hải Đăng 5.65s -18dB | Chàng đồ xôi, giã nhuyễn, nặn thành bánh tròn, trắng mịn. Bánh tròn tượng trưng cho Trời. 
+35/359 Hải Đăng 6.24s -18dB | Đến ngày lễ, vua nếm bánh của Lang Liêu, thấy ngon lại có ý nghĩa sâu xa: bánh làm từ hạt 
+36/359 Hải Đăng 5.43s -18dB | Vua truyền ngôi cho Lang Liêu. Từ đó, mỗi dịp Tết, người Việt gói bánh chưng, bánh giầy để
+37/359 Hải Đăng 0.71s -20dB | Thánh Gióng
+38/359 Hải Đăng 6.72s -19dB | Ngày xưa, ở làng Gióng có một bà mẹ sinh được cậu con trai. Lạ thay, cậu lên ba tuổi vẫn k
+39/359 Hải Đăng 4.77s -19dB | Bấy giờ có giặc Ân đến xâm lược. Nhà vua sai sứ giả đi khắp nơi tìm người tài giỏi giúp nư
+40/359 Hải Đăng 8.19s -19dB | Nghe tiếng sứ giả, cậu bé bỗng cất tiếng nói: “Mẹ ơi, mời sứ giả vào đây! Xin vua cho con 
+41/359 Hải Đăng 5.90s -18dB | Từ đó Gióng lớn nhanh như thổi. Cơm ăn mấy cũng không no. Bà con hàng xóm vui lòng góp gạo
+42/359 Hải Đăng 5.60s -18dB | Ngựa sắt được mang đến. Gióng vươn vai thành tráng sĩ cao lớn, mặc áo giáp, cầm roi, nhảy 
+43/359 Hải Đăng 6.63s -19dB | Ngựa phun lửa, Gióng đánh giặc tơi bời. Roi sắt gãy, Gióng nhổ những bụi tre bên đường quậ
+44/359 Hải Đăng 5.02s -20dB | Thắng giặc, Gióng cởi áo giáp để lại, rồi cùng ngựa sắt bay lên đỉnh núi Sóc và bay thẳng 
+45/359 Hải Đăng 5.64s -18dB | Nhân dân nhớ ơn, gọi Gióng là Thánh Gióng và lập đền thờ. Hằng năm, làng Gióng mở hội để t
+46/359 Hải Đăng 1.06s -19dB | Trí khôn của ta đây
+47/359 Hải Đăng 6.63s -19dB | Một bác nông dân đang cày ruộng với con trâu. Một con hổ đi qua, thấy lạ: trâu to khỏe thế
+48/359 Hải Đăng 6.19s -19dB | Hổ hỏi: “Này trâu, anh to lớn thế, sao lại chịu để người sai khiến?” Trâu đáp: “Người tuy 
+49/359 Hải Đăng 6.42s -18dB | Hổ tò mò lắm, đến gặp bác nông dân: “Trí khôn là gì? Cho ta xem với!” Bác nông dân nghĩ mộ
+50/359 Hải Đăng 6.79s -18dB | Bác nói thêm: “Tôi về lấy, nhưng sợ anh ăn mất trâu. Để tôi trói anh vào cây đã.” Hổ muốn 
+51/359 Hải Đăng 3.83s -18dB | Bác nông dân ôm rơm chất quanh gốc cây rồi châm lửa: “Trí khôn của ta đây!”
+52/359 Hải Đăng 6.30s -19dB | Lửa cháy, hổ vùng vẫy mãi mới đứt dây, chạy thục mạng vào rừng. Bộ lông vàng óng bị lửa ch
+53/359 Hải Đăng 5.10s -18dB | Trâu thấy thế cười ngặt nghẽo, cười mãi, cười đến nỗi đập hàm vào tảng đá, gãy mất hàm răn
+54/359 Hải Đăng 4.42s -19dB | Vì thế mà đến bây giờ, hổ có bộ lông vằn đen, còn trâu thì không có răng ở hàm trên.
+55/359 Hải Đăng 1.09s -19dB | Sự tích dưa hấu
+56/359 Hải Đăng 5.19s -20dB | Ngày xưa, Mai An Tiêm là con nuôi của vua Hùng. Chàng thông minh, chăm chỉ nên được vua rấ
+57/359 Hải Đăng 6.90s -18dB | Một lần, An Tiêm nói: “Của cải con có là do con tự làm ra.” Vua cho là chàng kiêu ngạo, li
+58/359 Hải Đăng 5.83s -19dB | Trên đảo chỉ có cát, đá và cây dại. An Tiêm không nản lòng. Chàng dựng nhà, bắt cá, tìm ra
+59/359 Hải Đăng 4.45s -19dB | Một hôm, đàn chim bay đến, ăn một loại quả lạ rồi nhả những hạt đen nhánh xuống bãi cát.
+60/359 Hải Đăng 5.08s -19dB | An Tiêm nghĩ: “Chim ăn được thì người cũng ăn được.” Chàng nhặt hạt đem gieo trồng, ngày n
+61/359 Hải Đăng 6.08s -19dB | Dây leo xanh tốt, ra những quả to tròn, vỏ xanh, ruột đỏ, hạt đen. Ăn vào ngọt mát. Chàng 
+62/359 Hải Đăng 4.38s -18dB | An Tiêm khắc tên mình lên vỏ dưa rồi thả xuống biển, mong sóng đưa dưa về đất liền.
+63/359 Hải Đăng 5.76s -18dB | Vua nhận được quả dưa, hiểu ra An Tiêm nói đúng, liền cho đón cả nhà về. Từ đó, dưa hấu đư
+64/359 Hải Đăng 1.52s -19dB | Sơn Tinh, Thủy Tinh
+65/359 Hải Đăng 4.79s -19dB | Vua Hùng có người con gái xinh đẹp tên là Mị Nương. Vua muốn kén cho nàng một người chồng 
+66/359 Hải Đăng 6.53s -19dB | Có hai chàng trai đến cầu hôn. Một là Sơn Tinh, thần núi. Một là Thủy Tinh, thần nước. Cả 
+67/359 Hải Đăng 6.23s -19dB | Vua nói: “Sáng mai, ai mang sính lễ đến trước sẽ được cưới Mị Nương. Sính lễ gồm voi chín 
+68/359 Hải Đăng 3.84s -18dB | Sáng sớm, Sơn Tinh mang đủ sính lễ đến trước. Chàng rước Mị Nương về núi.
+69/359 Hải Đăng 6.35s -19dB | Thủy Tinh đến sau, nổi giận đùng đùng. Chàng hô mưa, gọi gió, dâng nước lên đánh Sơn Tinh.
+70/359 Hải Đăng 4.99s -18dB | Nước dâng cao bao nhiêu, Sơn Tinh lại nâng đồi núi lên cao bấy nhiêu. Hai bên đánh nhau su
+71/359 Hải Đăng 4.30s -18dB | Cuối cùng, Thủy Tinh mệt mỏi, đành rút nước về. Sơn Tinh vẫn vững vàng trên núi.
+72/359 Hải Đăng 6.24s -18dB | Nhưng Thủy Tinh vẫn chưa nguôi giận. Năm nào cũng vậy, Thủy Tinh lại dâng nước đánh Sơn Ti
+73/359 Hải Đăng 0.68s -20dB | Tấm Cám
+74/359 Hải Đăng 7.08s -19dB | Ngày xưa có cô Tấm mồ côi mẹ, sống với dì ghẻ và em Cám. Tấm làm lụng vất vả suốt ngày, cò
+75/359 Hải Đăng 7.76s -19dB | Dì sai hai chị em đi bắt tép. Tấm chăm chỉ bắt đầy giỏ. Cám mải chơi, lừa chị đi gội đầu r
+76/359 Hải Đăng 6.58s -19dB | Tấm ngồi khóc. Ông Bụt hiện lên, bảo trong giỏ còn một con cá bống, mang về nuôi. Tấm nuôi
+77/359 Hải Đăng 5.60s -18dB | Dì ghẻ biết chuyện, bắt mất cá bống. Tấm buồn lắm. Bụt dặn Tấm nhặt xương cá cho vào lọ, c
+78/359 Hải Đăng 7.08s -19dB | Nhà vua mở hội. Dì trộn thóc với gạo, bắt Tấm nhặt xong mới được đi. Bụt sai đàn chim sẻ x
+79/359 Hải Đăng 6.24s -19dB | Đào lọ dưới giường lên, Tấm thấy quần áo đẹp, giày thêu và cả một con ngựa. Tấm đi hội, ch
+80/359 Hải Đăng 6.06s -18dB | Nhà vua nhặt được chiếc giày, cho các cô gái thử. Chỉ chân Tấm vừa. Vua đón Tấm vào cung, 
+81/359 Hải Đăng 5.60s -19dB | Mẹ con Cám ghen tị, tìm cách hại Tấm. Nhưng Tấm hóa thành chim vàng anh, rồi lại hóa thành
+82/359 Hải Đăng 6.42s -18dB | Một bà cụ bán nước mang quả thị về nhà. Mỗi khi bà đi vắng, cô Tấm bước ra từ quả thị, qué
+83/359 Hải Đăng 6.56s -18dB | Nhà vua ghé quán nước, nhận ra miếng trầu têm cánh phượng do Tấm làm, liền đón Tấm về cung
+84/359 Hải Đăng 0.69s -19dB | Sọ Dừa
+85/359 Hải Đăng 6.21s -19dB | Ngày xưa có bà mẹ nghèo sinh ra một đứa con không có chân tay, tròn như quả dừa. Bà thương
+86/359 Hải Đăng 5.42s -18dB | Sọ Dừa xin mẹ cho đi chăn bò cho nhà phú ông. Cậu chăn bò rất giỏi, con nào con nấy béo tr
+87/359 Hải Đăng 6.48s -18dB | Ba cô con gái phú ông thay nhau mang cơm cho Sọ Dừa. Hai cô chị hắt hủi cậu. Chỉ cô út hiề
+88/359 Hải Đăng 5.76s -18dB | Một hôm, cô út thấy một chàng trai khôi ngô ngồi thổi sáo dưới gốc cây. Cô lại gần thì chỉ
+89/359 Hải Đăng 7.52s -19dB | Sọ Dừa xin mẹ đi hỏi cưới con gái phú ông. Phú ông thách cưới thật nhiều vàng bạc. Lạ thay
+90/359 Hải Đăng 4.83s -19dB | Ngày cưới, Sọ Dừa hiện nguyên hình là một chàng trai khôi ngô. Hai cô chị vừa ngạc nhiên v
+91/359 Hải Đăng 7.50s -18dB | Sọ Dừa học giỏi, đỗ trạng nguyên, được vua cử đi sứ. Trước khi đi, chàng đưa vợ một con da
+92/359 Hải Đăng 6.72s -19dB | Hai cô chị ghen ghét, đẩy em xuống biển. Một con cá to nuốt cô út vào bụng. Nhờ con dao, c
+93/359 Hải Đăng 6.88s -18dB | Cô dùng đá lửa nhóm bếp, nuôi gà. Một hôm thuyền quan trạng đi qua, gà gáy vang. Vợ chồng 
+94/359 Hải Đăng 1.01s -19dB | Con Rồng cháu Tiên
+95/359 Hải Đăng 8.59s -18dB | Ngày xưa, ở miền đất Lạc Việt có một vị thần thuộc nòi rồng, tên là Lạc Long Quân. Thần có
+96/359 Hải Đăng 5.58s -19dB | Ở vùng núi cao có nàng tiên Âu Cơ xinh đẹp. Nghe nói miền Lạc Việt có nhiều hoa thơm cỏ lạ
+97/359 Hải Đăng 3.96s -18dB | Lạc Long Quân và Âu Cơ gặp nhau, đem lòng yêu thương nhau rồi nên vợ nên chồng.
+98/359 Hải Đăng 5.76s -19dB | Ít lâu sau, Âu Cơ sinh ra một cái bọc trăm trứng. Trứng nở ra một trăm người con trai, đứa
+99/359 Hải Đăng 8.11s -19dB | Lạc Long Quân quen sống dưới nước, không ở lâu trên cạn được. Thần nói: “Ta là nòi rồng ở 
+100/359 Hải Đăng 6.00s -18dB | Năm mươi người con theo cha xuống biển, năm mươi người con theo mẹ lên núi. Họ hẹn nhau: k
+101/359 Hải Đăng 5.69s -18dB | Người con trưởng theo mẹ lên làm vua, lấy hiệu là Hùng Vương, đóng đô ở Phong Châu, đặt tê
+102/359 Hải Đăng 5.94s -18dB | Vì thế, người Việt luôn tự hào là con Rồng cháu Tiên, và gọi nhau thân thương là đồng bào,
+103/359 Hải Đăng 0.87s -19dB | Ba lưỡi rìu
+104/359 Hải Đăng 5.32s -19dB | Ngày xưa có một chàng tiều phu mồ côi, nhà rất nghèo. Gia tài của chàng chỉ có một chiếc r
+105/359 Hải Đăng 5.33s -19dB | Một hôm, chàng đốn củi bên sông. Lưỡi rìu tuột tay văng xuống dòng nước sâu. Chàng hoảng h
+106/359 Hải Đăng 5.34s -19dB | Chàng ngồi khóc: “Mất rìu rồi, mình lấy gì kiếm sống?” Ông Bụt hiện lên hỏi chuyện, rồi lặ
+107/359 Hải Đăng 5.78s -19dB | Bụt mang lên một lưỡi rìu bằng vàng sáng lóa: “Có phải rìu của con không?” Chàng lắc đầu: 
+108/359 Hải Đăng 4.85s -19dB | Bụt lại lặn xuống, mang lên một lưỡi rìu bằng bạc. Chàng vẫn lắc đầu: “Cũng không phải của
+109/359 Hải Đăng 5.46s -18dB | Lần thứ ba, Bụt mang lên một lưỡi rìu sắt. Chàng mừng rỡ reo lên: “Đúng rồi! Đây mới là rì
+110/359 Hải Đăng 4.35s -18dB | Bụt khen: “Con thật là người thật thà!” Rồi Bụt tặng chàng cả ba lưỡi rìu làm phần thưởng.
+111/359 Hải Đăng 1.16s -20dB | Thầy bói xem voi
+112/359 Hải Đăng 4.75s -19dB | Có năm ông thầy bói mù ngồi nói chuyện với nhau. Các ông chưa bao giờ biết hình thù con vo
+113/359 Hải Đăng 6.14s -19dB | Nghe nói có voi đi qua, các ông góp tiền nhờ người quản voi cho xem. Vì không nhìn thấy, m
+114/359 Hải Đăng 5.45s -19dB | Ông sờ vòi nói: “Con voi sun sun như con đỉa.” Ông sờ ngà nói: “Không phải! Nó chần chẫn n
+115/359 Hải Đăng 2.92s -20dB | Ông sờ tai cãi: “Đâu có! Nó bè bè như cái quạt thóc.”
+116/359 Hải Đăng 6.00s -18dB | Ông sờ chân bảo: “Nó sừng sững như cái cột đình.” Ông sờ đuôi lại nói: “Nó tun tủn như cái
+117/359 Hải Đăng 4.37s -19dB | Ông nào cũng cho là mình đúng, không ai chịu nghe ai. Năm ông cãi nhau ầm ĩ cả một góc chợ
+118/359 Hải Đăng 5.49s -18dB | Người quản voi cười bảo: “Các ông ai cũng chỉ sờ một phần. Muốn biết con voi, phải xem toà
+119/359 Hải Đăng 0.99s -19dB | Ếch ngồi đáy giếng
+120/359 Hải Đăng 5.40s -18dB | Có một con ếch sống lâu ngày trong một cái giếng. Xung quanh ếch chỉ có vài con nhái, con 
+121/359 Hải Đăng 5.54s -18dB | Hằng ngày ếch cất tiếng kêu “ồm ộp” làm vang động cả giếng. Các con vật kia sợ lắm. Ếch tư
+122/359 Hải Đăng 5.16s -17dB | Ếch nhìn lên miệng giếng, thấy bầu trời tròn tròn, bé tí. Ếch nghĩ: “Bầu trời chỉ to bằng 
+123/359 Hải Đăng 4.44s -19dB | Một năm, trời mưa to. Nước trong giếng dềnh lên, tràn ra ngoài, đưa ếch lên khỏi miệng giế
+124/359 Hải Đăng 5.57s -18dB | Ra ngoài, ếch vẫn quen thói cũ. Ếch đi lại nghênh ngang, mắt nhìn lên trời, chẳng thèm để 
+125/359 Hải Đăng 6.51s -19dB | Một chú trâu đi qua. Ếch không chịu tránh. May mà chú trâu dừng chân kịp, ếch suýt nữa bị 
+126/359 Hải Đăng 5.34s -18dB | Từ hôm ấy, ếch hiểu rằng thế giới rộng lớn lắm. Mình còn nhỏ bé, còn phải học hỏi nhiều để
+127/359 Hải Đăng 1.57s -19dB | Sự tích chú Cuội cung trăng
+128/359 Hải Đăng 5.59s -18dB | Ngày xưa, chú Cuội làm nghề đốn củi. Một hôm vào rừng, Cuội thấy một chú hổ con bị thương 
+129/359 Hải Đăng 6.77s -19dB | Hổ mẹ chạy đến, hái lá cây đa nhai rồi đắp cho con. Lạ thay, hổ con khỏe lại ngay. Cuội nấ
+130/359 Hải Đăng 5.22s -19dB | Chờ hổ đi xa, Cuội đào cây đa mang về trồng ở góc vườn. Chú dùng lá cây chữa bệnh cứu được
+131/359 Hải Đăng 4.87s -18dB | Cuội dặn vợ: “Nàng nhớ chỉ tưới cây bằng nước sạch. Nếu tưới nước bẩn, cây sẽ bay lên trời
+132/359 Hải Đăng 5.71s -19dB | Một hôm, vợ Cuội quên mất lời dặn, đổ nước bẩn vào gốc cây. Cây đa bỗng rung rinh, bật gốc
+133/359 Hải Đăng 4.96s -19dB | Cuội về vừa kịp, nhảy lên túm lấy rễ cây, cố kéo xuống. Nhưng cây cứ bay lên, bay lên mãi.
+134/359 Hải Đăng 5.33s -18dB | Cây đa bay lên tận cung trăng, mang theo cả chú Cuội. Từ đó, chú Cuội ngồi dưới gốc đa trê
+135/359 Hải Đăng 6.13s -19dB | Mỗi dịp Tết Trung thu, các bạn nhỏ rước đèn, ngắm trăng. Nhìn lên Mặt Trăng, ai cũng thấy 
+136/359 Hải Đăng 0.82s -19dB | Cóc kiện Trời
+137/359 Hải Đăng 4.86s -19dB | Có một năm, trời hạn hán rất lâu. Ruộng đồng nứt nẻ, cây cỏ héo khô, muôn loài khát nước.
+138/359 Hải Đăng 4.44s -19dB | Cóc quyết định lên thiên đình kiện Trời. Dọc đường, Cua, Gấu, Cọp, Ong và Cáo xin đi cùng.
+139/359 Hải Đăng 7.20s -18dB | Đến cửa nhà Trời, Cóc bảo Cua nấp trong chum nước, Ong nấp sau cánh cửa, Cáo, Gấu, Cọp nấp
+140/359 Hải Đăng 4.36s -19dB | Trời sai Gà ra mổ Cóc, Cáo nhảy ra đuổi Gà. Trời sai Chó ra, Gấu chặn Chó lại.
+141/359 Hải Đăng 7.20s -18dB | Trời sai Thần Sét ra. Ong bay ra đốt, Thần Sét nhảy vào chum nước thì bị Cua kẹp, vừa chạy
+142/359 Hải Đăng 5.68s -18dB | Trời phải mời Cóc vào hỏi chuyện. Cóc thưa: “Đã lâu trời không mưa, muôn loài khổ lắm. Xin
+143/359 Hải Đăng 4.68s -19dB | Trời hứa làm mưa ngay, lại dặn: “Lần sau muốn mưa, cậu Cóc chỉ cần nghiến răng là ta cho m
+144/359 Hải Đăng 6.87s -19dB | Cóc về đến nơi thì mưa đã xuống ào ào. Ruộng đồng lại xanh tươi. Ai cũng cảm ơn Cóc. Muôn 
+145/359 Hải Đăng 1.07s -19dB | Sự tích Hồ Gươm
+146/359 Hải Đăng 6.94s -19dB | Ngày xưa, giặc Minh đô hộ nước ta, dân chúng khổ cực. Ở Lam Sơn, Lê Lợi khởi nghĩa, nhưng 
+147/359 Hải Đăng 4.52s -19dB | Thấy vậy, Đức Long Quân dưới thủy cung quyết định cho nghĩa quân mượn thanh gươm thần để đ
+148/359 Hải Đăng 6.18s -20dB | Ở vùng biển, người đánh cá Lê Thận ba lần kéo lưới đều được cùng một thanh sắt. Nhìn kỹ, đ
+149/359 Hải Đăng 5.44s -18dB | Lê Thận vào nghĩa quân. Một hôm Lê Lợi đến nhà Lê Thận, thấy lưỡi gươm trong góc nhà bỗng 
+150/359 Hải Đăng 6.86s -18dB | Ít lâu sau, Lê Lợi đi qua khu rừng, thấy ánh sáng trên ngọn cây đa. Đó là một chuôi gươm n
+151/359 Hải Đăng 5.44s -18dB | Có gươm thần, nghĩa quân đánh đâu thắng đó. Cuối cùng, giặc Minh bị đuổi sạch khỏi bờ cõi.
+152/359 Hải Đăng 6.45s -19dB | Một năm sau, vua đi thuyền dạo chơi trên hồ Tả Vọng. Bỗng một con Rùa Vàng nổi lên: “Bệ hạ
+153/359 Hải Đăng 5.06s -19dB | Vua trao gươm, Rùa Vàng ngậm gươm lặn xuống nước. Từ đó, hồ được gọi là Hồ Hoàn Kiếm, hay 
+154/359 Hải Đăng 1.12s -19dB | Sự tích cây vú sữa
+155/359 Hải Đăng 4.39s -19dB | Ngày xưa có một cậu bé rất ham chơi. Một lần bị mẹ mắng, cậu vùng vằng bỏ đi.
+156/359 Hải Đăng 4.83s -19dB | Cậu la cà khắp nơi, mãi không chịu về. Ở nhà, ngày nào mẹ cũng ra đầu ngõ ngóng con.
+157/359 Hải Đăng 5.17s -19dB | Mẹ chờ con mãi, chờ mãi. Rồi một ngày, ngay ở chỗ mẹ hay đứng chờ, mọc lên một cây xanh lạ
+158/359 Hải Đăng 5.81s -18dB | Cậu bé đi mãi, vừa đói vừa rét, lại bị các bạn lớn hơn bắt nạt. Cậu nhớ mẹ quá, liền tìm đ
+159/359 Hải Đăng 5.58s -18dB | Về đến nhà, cậu không thấy mẹ đâu. Cậu gọi mẹ đến khản tiếng, rồi ôm lấy cây xanh trong vư
+160/359 Hải Đăng 6.00s -19dB | Kỳ lạ thay, cây xanh run rẩy. Những đài hoa bé tí trổ ra, nở trắng như mây. Hoa rụng, quả 
+161/359 Hải Đăng 5.41s -19dB | Một quả rơi vào tay cậu. Cậu cắn một miếng, dòng sữa trắng ngọt thơm trào ra, như sữa của 
+162/359 Hải Đăng 8.89s -19dB | Lá cây một mặt xanh, một mặt đỏ hoe như mắt mẹ khóc chờ con. Cậu bé òa khóc, hối hận. Cây 
+163/359 Hải Đăng 1.28s -20dB | Sự tích hoa cúc trắng
+164/359 Hải Đăng 4.54s -18dB | Ngày xưa có một cô bé sống cùng mẹ. Một hôm, mẹ bị ốm nặng. Cô bé lo lắng lắm.
+165/359 Hải Đăng 4.55s -18dB | Cô bé vội đi tìm thầy thuốc. Trên đường, cô gặp một ông cụ râu tóc bạc phơ.
+166/359 Hải Đăng 6.20s -19dB | Ông cụ bảo: “Con hãy vào rừng tìm một bông hoa trắng. Bông hoa có bao nhiêu cánh hoa, mẹ c
+167/359 Hải Đăng 5.51s -19dB | Cô bé vào rừng, tìm được bông hoa trắng. Cô đếm: chỉ có năm cánh. “Mẹ chỉ sống thêm được n
+168/359 Hải Đăng 5.42s -18dB | Cô bé nghĩ ra một cách. Cô nhẹ nhàng xé mỗi cánh hoa thành thật nhiều cánh nhỏ, nhiều đến 
+169/359 Hải Đăng 5.20s -19dB | Cô bé chạy về nhà. Mẹ đã khỏe dần lên. Ông cụ hiện ra, khen cô bé là người con hiếu thảo.
+170/359 Hải Đăng 5.38s -19dB | Bông hoa ấy về sau được gọi là hoa cúc trắng. Hoa có rất nhiều cánh nhỏ, như tấm lòng thươ
+171/359 Hải Đăng 0.66s -21dB | Thạch Sanh
+172/359 Hải Đăng 5.98s -19dB | Thạch Sanh mồ côi cha mẹ, sống một mình trong túp lều dưới gốc đa, ngày ngày đốn củi. Chàn
+173/359 Hải Đăng 4.71s -19dB | Lý Thông là kẻ bán rượu gian xảo. Thấy Thạch Sanh khỏe mạnh, hắn kết nghĩa anh em để lợi d
+174/359 Hải Đăng 5.56s -19dB | Trong vùng có con chằn tinh hung dữ. Đến lượt Lý Thông phải nộp mình cho nó, hắn lừa Thạch
+175/359 Hải Đăng 8.32s -18dB | Nửa đêm, chằn tinh hiện ra. Thạch Sanh dũng cảm đánh nhau với nó và chiến thắng. Nhưng Lý 
+176/359 Hải Đăng 5.91s -19dB | Một hôm, công chúa bị đại bàng khổng lồ quắp đi. Thạch Sanh giương cung bắn trúng cánh đại
+177/359 Hải Đăng 5.80s -18dB | Thạch Sanh xuống hang cứu công chúa. Nhưng Lý Thông lấp cửa hang, nhốt chàng lại, rồi đưa 
+178/359 Hải Đăng 7.26s -18dB | Thạch Sanh tìm đường ra, còn cứu được thái tử con vua Thủy Tề. Chàng được tặng cây đàn thầ
+179/359 Hải Đăng 8.40s -19dB | Trong ngục, chàng gảy đàn. Công chúa nghe tiếng đàn liền khỏi bệnh câm. Vua cho gọi chàng 
+180/359 Hải Đăng 10.62s -19dB | Thạch Sanh cưới công chúa. Quân mười tám nước kéo sang đánh. Chàng gảy đàn, quân giặc xin 
+181/359 Hải Đăng 1.05s -18dB | Đẽo cày giữa đường
+182/359 Hải Đăng 5.09s -18dB | Ngày xưa có một anh chàng dốc hết vốn liếng mua gỗ về đẽo cày để bán. Chỗ anh ngồi làm nga
+183/359 Hải Đăng 5.91s -19dB | Một ông cụ đi qua, góp ý: “Phải đẽo cho cao, cho to thì mới dễ cày.” Anh cho là phải, liền
+184/359 Hải Đăng 5.82s -20dB | Một bác nông dân đi qua lại bảo: “Đẽo thế này thì cày sao được! Phải đẽo nhỏ hơn, thấp hơn
+185/359 Hải Đăng 6.90s -18dB | Một người khác bảo: “Ở miền núi người ta cày bằng voi. Anh đẽo thật to, thật cao mới bán đ
+186/359 Hải Đăng 4.78s -19dB | Cày đẽo ra, chẳng ai mua. Cái thì quá to, cái thì quá nhỏ. Bao nhiêu gỗ đều bị đẽo hỏng cả
+187/359 Hải Đăng 5.86s -19dB | Vốn liếng mất sạch, anh ngồi buồn rầu. Anh hiểu ra: nghe lời khuyên cũng cần suy nghĩ, phả
+188/359 Hải Đăng 0.88s -19dB | Mèo dạy hổ
+189/359 Hải Đăng 5.01s -19dB | Ngày xưa, hổ to khỏe nhưng vụng về, săn mồi rất kém. Hổ thấy mèo nhanh nhẹn, bắt chuột giỏ
+190/359 Hải Đăng 3.25s -18dB | Hổ đến xin mèo dạy cho mình cách săn mồi. Mèo vui vẻ nhận lời.
+191/359 Hải Đăng 4.98s -19dB | Mèo dạy hổ cách rình mồi, cách vồ mồi, cách nhảy thật xa. Hổ học rất nhanh, ngày càng giỏi
+192/359 Hải Đăng 5.83s -18dB | Học xong, hổ nghĩ: “Giờ ta giỏi bằng mèo rồi. Ăn thịt mèo đi là ta giỏi nhất!” Thế là hổ v
+193/359 Hải Đăng 5.23s -18dB | Nhanh như cắt, mèo trèo tót lên ngọn cây cao. Hổ đứng dưới gốc gầm gừ, cố mấy cũng không t
+194/359 Hải Đăng 4.24s -18dB | Mèo nói vọng xuống: “Ta chưa dạy ngươi trèo cây đâu!” Hổ xấu hổ, lủi thủi bỏ đi.
+195/359 Hải Đăng 2.94s -18dB | Vì thế mà đến bây giờ, hổ vẫn không trèo cây giỏi như mèo.
+196/359 Hải Đăng 1.12s -18dB | Sự tích cây lúa
+197/359 Hải Đăng 4.94s -18dB | Ngày xửa ngày xưa, hạt lúa to tròn như quả bóng. Đến mùa lúa chín, hạt lúa tự lăn về từng 
+198/359 Hải Đăng 3.72s -18dB | Mọi người chỉ cần quét nhà sạch sẽ, mở rộng cửa là đón được lúa vào nhà.
+199/359 Hải Đăng 4.69s -18dB | Có một người phụ nữ rất lười biếng. Mùa lúa đến rồi mà nhà vẫn bừa bộn, chưa quét dọn gì.
+200/359 Hải Đăng 4.69s -19dB | Hạt lúa lăn đến cửa. Chị ta cuống quýt quét nhà, bực mình vung chổi đập mạnh vào hạt lúa.
+201/359 Hải Đăng 6.19s -19dB | Hạt lúa vỡ tan thành muôn mảnh nhỏ. Hạt lúa buồn bã nói: “Từ nay muốn có lúa ăn, các người
+202/359 Hải Đăng 5.52s -18dB | Từ đó, hạt lúa bé nhỏ, không tự lăn về nữa. Người nông dân phải cấy, phải gặt, phải phơi r
+203/359 Hải Đăng 4.33s -19dB | Vì vậy, mỗi hạt cơm đều rất quý. Chúng mình phải biết trân trọng, ăn hết phần cơm của mình
+204/359 Hải Đăng 0.72s -19dB | Tích Chu
+205/359 Hải Đăng 6.61s -18dB | Ngày xưa có cậu bé Tích Chu mồ côi cha mẹ, sống với bà. Bà rất thương Tích Chu, có gì ngon
+206/359 Hải Đăng 3.25s -18dB | Lớn lên, Tích Chu mải chơi với bạn bè, chẳng quan tâm đến bà nữa.
+207/359 Hải Đăng 4.41s -19dB | Một hôm, bà bị ốm, khát nước quá. Bà gọi mãi, gọi mãi mà Tích Chu vẫn mải chơi ngoài đồng.
+208/359 Hải Đăng 3.63s -18dB | Bà khát quá, hóa thành một con chim, bay ra khỏi nhà, bay đi rất xa.
+209/359 Hải Đăng 6.78s -18dB | Tích Chu về nhà, không thấy bà đâu, chỉ thấy một con chim bay đi. Cậu òa khóc: “Bà ơi, chá
+210/359 Hải Đăng 5.29s -19dB | Một bà tiên hiện ra, bảo: “Muốn bà trở lại, cháu phải đi lấy nước suối tiên ở nơi rất xa c
+211/359 Hải Đăng 4.26s -19dB | Tích Chu vượt qua bao nhiêu núi cao, rừng sâu, cuối cùng cũng lấy được nước suối tiên.
+212/359 Hải Đăng 5.83s -18dB | Chim uống nước suối tiên rồi hóa lại thành bà. Tích Chu ôm chầm lấy bà, hứa từ nay sẽ luôn
+213/359 Hải Đăng 0.82s -19dB | Nàng tiên Ốc
+214/359 Hải Đăng 4.35s -19dB | Ngày xưa có một bà lão nghèo, sống một mình. Hằng ngày, bà mò cua bắt ốc để kiếm sống.
+215/359 Hải Đăng 5.64s -19dB | Một hôm, bà bắt được một con ốc xinh xắn, vỏ biêng biếc. Bà thương, không nỡ bán, mang về 
+216/359 Hải Đăng 6.00s -18dB | Từ hôm ấy, đi làm về, bà thấy nhà cửa sạch sẽ, cơm nước tinh tươm, vườn rau sạch cỏ. Bà lấ
+217/359 Hải Đăng 5.96s -19dB | Một hôm, bà giả vờ ra đồng rồi quay về rình xem. Bà thấy một nàng tiên bước ra từ vỏ ốc, q
+218/359 Hải Đăng 4.06s -19dB | Bà lão bí mật nhẹ nhàng cất vỏ ốc đi. Nàng tiên không chui vào vỏ được nữa.
+219/359 Hải Đăng 4.46s -19dB | Bà ôm lấy nàng tiên, nói: “Con hãy ở lại đây với bà.” Nàng tiên vui vẻ nhận lời.
+220/359 Hải Đăng 3.95s -19dB | Từ đó, bà lão và nàng tiên Ốc sống bên nhau, yêu thương nhau như hai mẹ con.
+221/359 Hải Đăng 1.27s -19dB | Con Công và con Quạ
+222/359 Hải Đăng 4.11s -19dB | Ngày xưa, Công và Quạ đều có bộ lông trắng xám, trông chẳng có gì đẹp.
+223/359 Hải Đăng 3.02s -18dB | Hai bạn rủ nhau tô màu cho nhau. Quạ tô cho Công trước.
+224/359 Hải Đăng 5.11s -19dB | Quạ tô rất tỉ mỉ: xanh, vàng, đỏ, mỗi chiếc lông một vòng tròn óng ánh. Công trở nên đẹp l
+225/359 Hải Đăng 4.30s -19dB | Đến lượt Công tô cho Quạ. Nhưng Công nóng vội, chỉ muốn nhanh nhanh đi khoe bộ lông mới.
+226/359 Hải Đăng 3.65s -18dB | Công đổ ào cả lọ mực đen lên người Quạ, rồi chạy đi khoe với mọi người.
+227/359 Hải Đăng 3.67s -18dB | Quạ đen sì từ đầu đến chân, buồn lắm. Từ đó, quạ chỉ có bộ lông đen.
+228/359 Hải Đăng 5.41s -19dB | Công thì đẹp, nhưng ai cũng nhắc chuyện Công vô tâm với bạn. Làm việc gì cũng nên chu đáo 
+229/359 Hải Đăng 1.14s -19dB | Sự tích hồ Ba Bể
+230/359 Hải Đăng 4.45s -18dB | Ngày xưa, ở một vùng núi phía Bắc, dân làng mở hội lớn. Ai cũng ăn uống, vui chơi.
+231/359 Hải Đăng 5.41s -18dB | Có một bà cụ ăn xin, quần áo rách rưới, đến xin ăn. Không ai cho bà, người ta còn xua đuổi
+232/359 Hải Đăng 3.79s -18dB | Chỉ có mẹ con bà góa nghèo đưa bà cụ về nhà, mời cơm, cho ngủ nhờ.
+233/359 Hải Đăng 5.26s -18dB | Đêm ấy, chỗ bà cụ nằm bỗng sáng rực lên. Mẹ con bà góa biết bà cụ không phải người thường.
+234/359 Hải Đăng 7.23s -18dB | Sáng ra, bà cụ đưa cho mẹ con một gói tro và hai mảnh vỏ trấu: “Sắp có lụt lớn. Rắc tro qu
+235/359 Hải Đăng 6.78s -19dB | Đêm đó, nước phun lên từ lòng đất, ngập cả làng. Nhà mẹ con bà góa không bị ngập. Hai mảnh
+236/359 Hải Đăng 4.34s -19dB | Mẹ con bà góa chèo thuyền đi cứu những người bị nạn, không phân biệt ai đã từng xua đuổi b
+237/359 Hải Đăng 5.97s -18dB | Chỗ đất sụt xuống thành một hồ nước rộng, gọi là hồ Ba Bể. Nền nhà mẹ con bà góa thành một
+238/359 Hải Đăng 0.99s -18dB | Đeo nhạc cho mèo
+239/359 Hải Đăng 4.96s -19dB | Trong một ngôi nhà có con mèo bắt chuột rất giỏi. Họ hàng nhà chuột sợ lắm, chẳng dám ra k
+240/359 Hải Đăng 2.43s -19dB | Bầy chuột họp nhau lại để bàn cách đối phó với mèo.
+241/359 Hải Đăng 7.54s -18dB | Một chú chuột nhắt nói: “Ta đeo nhạc vào cổ mèo. Mèo đi đâu, nhạc kêu leng keng, chúng ta 
+242/359 Hải Đăng 3.80s -19dB | Nhưng ai sẽ đi đeo nhạc cho mèo? Con nào cũng sợ, cứ đùn đẩy cho nhau.
+243/359 Hải Đăng 5.33s -19dB | Chuột cống già bảo: “Ý của chú thì chú đi đi!” Chuột nhắt run rẩy: “Cháu… cháu bé lắm, chá
+244/359 Hải Đăng 5.20s -19dB | Cuối cùng, chẳng con nào dám đi. Kế hoạch hay mấy cũng bỏ đó, và mèo vẫn rình bắt chuột nh
+245/359 Hải Đăng 1.51s -18dB | Chân, Tay, Tai, Mắt, Miệng
+246/359 Hải Đăng 5.64s -19dB | Ngày xưa, Chân, Tay, Tai, Mắt và Miệng sống thân thiết với nhau trong một cơ thể. Ai cũng 
+247/359 Hải Đăng 4.35s -19dB | Một hôm, cô Mắt nói: “Chúng ta làm lụng vất vả, còn lão Miệng chẳng làm gì, chỉ ăn không!”
+248/359 Hải Đăng 5.18s -18dB | Cậu Chân, cậu Tay đồng ý ngay. Cả bọn kéo đến nhà lão Miệng: “Từ nay chúng tôi không làm đ
+249/359 Hải Đăng 5.07s -18dB | Mấy ngày sau, cả bọn thấy rã rời. Chân không muốn đi, Tay không muốn cầm, Mắt lờ đờ, Tai c
+250/359 Hải Đăng 3.90s -18dB | Bác Tai nói: “Lão Miệng có ăn thì chúng ta mới có sức. Chúng ta sai rồi!”
+251/359 Hải Đăng 5.22s -19dB | Cả bọn đến xin lỗi lão Miệng, lại cùng nhau hợp sức làm việc. Lão Miệng được ăn, ai cũng k
+252/359 Hải Đăng 4.37s -18dB | Từ đó, cả năm bạn sống vui vẻ, mỗi người một việc, không ai tị nạnh ai nữa.
+253/359 Hải Đăng 1.27s -19dB | Sự tích cây nêu ngày Tết
+254/359 Hải Đăng 5.89s -18dB | Ngày xưa, ma quỷ chiếm hết đất đai. Con người phải làm thuê cho quỷ, làm được bao nhiêu lú
+255/359 Hải Đăng 7.03s -19dB | Quỷ đòi lấy phần ngọn, Bụt bảo người trồng khoai, củ ở dưới đất. Quỷ đòi lấy phần gốc, Bụt
+256/359 Hải Đăng 6.70s -18dB | Quỷ tức giận, đòi lại đất. Bụt bảo người xin quỷ một chỗ đất nhỏ, chỉ bằng bóng chiếc áo c
+257/359 Hải Đăng 7.30s -18dB | Người dựng một cây tre thật cao, treo áo cà sa lên ngọn. Bụt làm phép, áo rộng ra, bóng áo
+258/359 Hải Đăng 6.39s -19dB | Quỷ xin Bụt cho về thăm đất cũ mấy ngày Tết. Bụt cho phép, nhưng dặn người dựng cây nêu, t
+259/359 Hải Đăng 4.00s -18dB | Từ đó, mỗi dịp Tết, người ta dựng cây nêu trước nhà để xua điều xấu, đón điều lành.
+260/359 Hải Đăng 4.86s -18dB | Ngày nay, nhiều nơi vẫn giữ phong tục dựng cây nêu ngày Tết, cùng gói bánh chưng, chúc Tết
+261/359 Hải Đăng 2.77s -20dB | Ngọc Hoàng. Vị vua trên trời, thương người dưới trần gian.
+262/359 Hải Đăng 4.18s -19dB | Vị thần gieo hạt. Được giao mang hạt giống xuống trần gian nhưng làm việc vội vàng.
+263/359 Hải Đăng 2.63s -20dB | Bác nông dân. Người trồng lúa, rất quý con trâu.
+264/359 Hải Đăng 2.69s -19dB | Con trâu. To khỏe, hiền lành, giúp người cày ruộng.
+265/359 Hải Đăng 3.06s -18dB | Anh Khoai. Chàng trai nghèo, làm thuê cho nhà phú ông.
+266/359 Hải Đăng 2.48s -18dB | Phú ông. Người giàu có trong làng nhưng hay lừa người.
+267/359 Hải Đăng 2.21s -21dB | Ông Bụt. Ông tiên tốt bụng, hay giúp người hiền.
+268/359 Hải Đăng 3.07s -19dB | Con gái phú ông. Cô gái xinh đẹp, sau này lấy anh Khoai.
+269/359 Hải Đăng 3.50s -18dB | Người anh. Lấy hết của cải cha mẹ để lại, chỉ cho em một cây khế.
+270/359 Hải Đăng 3.31s -19dB | Người em. Nghèo nhưng chăm chỉ, chăm sóc cây khế rất chu đáo.
+271/359 Hải Đăng 2.93s -19dB | Chim thần. Con chim lạ đến ăn khế và trả ơn bằng vàng.
+272/359 Hải Đăng 2.67s -18dB | Vua Hùng. Nhà vua đã già, muốn chọn người nối ngôi.
+273/359 Hải Đăng 3.75s -18dB | Lang Liêu. Người con thứ mười tám của vua, sống giản dị, chăm trồng lúa.
+274/359 Hải Đăng 3.23s -19dB | Các lang. Những người anh của Lang Liêu, chỉ lo tìm của ngon vật lạ.
+275/359 Hải Đăng 3.33s -18dB | Vị thần. Hiện ra trong giấc mơ, chỉ cho Lang Liêu điều quý nhất.
+276/359 Hải Đăng 3.00s -20dB | Gióng. Cậu bé làng Gióng, lớn lên thành tráng sĩ đánh giặc.
+277/359 Hải Đăng 2.37s -19dB | Mẹ Gióng. Bà mẹ nghèo, thương con hết lòng.
+278/359 Hải Đăng 2.60s -20dB | Sứ giả. Người được vua sai đi tìm người tài đánh giặc.
+279/359 Hải Đăng 2.30s -18dB | Ngựa sắt. Con ngựa bằng sắt, biết phun lửa.
+280/359 Hải Đăng 2.77s -18dB | Con hổ. Con vật to khỏe nhưng chưa hiểu trí khôn là gì.
+281/359 Hải Đăng 2.85s -18dB | Bác nông dân. Người cày ruộng, nhỏ bé nhưng rất thông minh.
+282/359 Hải Đăng 2.30s -18dB | Con trâu. Bạn của bác nông dân, hay cười.
+283/359 Hải Đăng 3.00s -18dB | Mai An Tiêm. Con nuôi của vua Hùng, thông minh và chăm chỉ.
+284/359 Hải Đăng 2.78s -20dB | Vợ An Tiêm. Luôn ở bên chồng, cùng chồng vượt khó.
+285/359 Hải Đăng 2.86s -19dB | Vua Hùng. Nhà vua nóng giận nhưng biết nhận ra điều đúng.
+286/359 Hải Đăng 2.02s -19dB | Đàn chim. Mang hạt giống lạ đến hòn đảo.
+287/359 Hải Đăng 3.07s -18dB | Vua Hùng. Nhà vua muốn kén cho con gái một người chồng tài giỏi.
+288/359 Hải Đăng 2.06s -18dB | Mị Nương. Công chúa xinh đẹp, hiền dịu.
+289/359 Hải Đăng 2.47s -20dB | Sơn Tinh. Thần núi, có tài dời non, nâng đồi.
+290/359 Hải Đăng 2.43s -18dB | Thủy Tinh. Thần nước, có tài gọi mưa, hô gió.
+291/359 Hải Đăng 2.53s -19dB | Tấm. Cô gái mồ côi, hiền lành, chăm chỉ.
+292/359 Hải Đăng 3.34s -19dB | Cám. Em cùng cha khác mẹ của Tấm, lười biếng và hay ghen tị.
+293/359 Hải Đăng 2.40s -19dB | Dì ghẻ. Mẹ của Cám, đối xử tệ với Tấm.
+294/359 Hải Đăng 2.55s -18dB | Ông Bụt. Luôn hiện lên giúp Tấm mỗi khi Tấm khóc.
+295/359 Hải Đăng 2.27s -19dB | Nhà vua. Nhận ra Tấm nhờ chiếc giày và miếng trầu.
+296/359 Hải Đăng 3.34s -18dB | Sọ Dừa. Cậu bé tròn như quả dừa, thật ra là chàng trai tài giỏi.
+297/359 Hải Đăng 2.48s -19dB | Bà mẹ. Người mẹ nghèo, thương con hết lòng.
+298/359 Hải Đăng 3.49s -18dB | Cô út. Con gái út nhà phú ông, đối xử tử tế với Sọ Dừa.
+299/359 Hải Đăng 3.02s -18dB | Hai cô chị. Coi thường Sọ Dừa, sau lại ghen tị với em.
+300/359 Hải Đăng 4.77s -19dB | Lạc Long Quân. Vị thần nòi rồng sống dưới biển, giúp dân diệt yêu quái, dạy dân trồng trọt
+301/359 Hải Đăng 2.48s -20dB | Âu Cơ. Nàng tiên xinh đẹp sống trên núi cao.
+302/359 Hải Đăng 3.48s -18dB | Một trăm người con. Nở ra từ một bọc trăm trứng, khỏe mạnh như thần.
+303/359 Hải Đăng 2.91s -19dB | Vua Hùng. Người con trưởng, vị vua đầu tiên của nước Văn Lang.
+304/359 Hải Đăng 2.77s -18dB | Chàng tiều phu. Chàng trai nghèo, sống bằng nghề đốn củi.
+305/359 Hải Đăng 2.78s -18dB | Ông Bụt. Hiện lên giúp đỡ và thử lòng chàng tiều phu.
+306/359 Hải Đăng 3.99s -18dB | Các ông thầy bói. Năm ông thầy bói mù, ông nào cũng nghĩ mình hiểu biết nhất.
+307/359 Hải Đăng 3.32s -18dB | Con voi. Con vật to lớn, có vòi dài, tai to, chân như cột.
+308/359 Hải Đăng 2.04s -18dB | Người quản voi. Người chăm sóc con voi.
+309/359 Hải Đăng 2.85s -18dB | Con ếch. Sống lâu ngày trong giếng, tưởng mình là chúa tể.
+310/359 Hải Đăng 3.20s -18dB | Cua, ốc, nhái. Những con vật nhỏ bé sống trong giếng.
+311/359 Hải Đăng 1.72s -18dB | Chú trâu. Đi ngang qua cánh đồng.
+312/359 Hải Đăng 3.42s -18dB | Chú Cuội. Người tiều phu tốt bụng, dùng lá cây đa thần cứu người.
+313/359 Hải Đăng 2.85s -20dB | Vợ chú Cuội. Hay quên, lỡ quên mất lời chồng dặn.
+314/359 Hải Đăng 2.38s -19dB | Cây đa thần. Cây đa có lá chữa được bệnh.
+315/359 Hải Đăng 2.23s -20dB | Cóc. Nhỏ bé nhưng gan dạ và thông minh.
+316/359 Hải Đăng 3.26s -18dB | Các bạn của Cóc. Cua, Gấu, Cọp, Ong và Cáo cùng đi với Cóc.
+317/359 Hải Đăng 2.37s -20dB | Ngọc Hoàng. Vua trên trời, lo việc mưa nắng.
+318/359 Hải Đăng 2.46s -19dB | Thần Sét. Vị thần giữ việc làm sấm sét.
+319/359 Hải Đăng 2.85s -18dB | Lê Lợi. Người lãnh đạo nghĩa quân Lam Sơn, sau làm vua.
+320/359 Hải Đăng 2.68s -19dB | Lê Thận. Người đánh cá, kéo lưới được lưỡi gươm thần.
+321/359 Hải Đăng 2.67s -20dB | Long Quân. Vị thần cho nghĩa quân mượn gươm thần.
+322/359 Hải Đăng 2.54s -21dB | Rùa Vàng. Sứ giả của Long Quân, đến đòi lại gươm.
+323/359 Hải Đăng 2.52s -18dB | Cậu bé. Ham chơi, bỏ nhà đi khi bị mẹ mắng.
+324/359 Hải Đăng 2.19s -19dB | Người mẹ. Thương con, ngày ngày ngóng con về.
+325/359 Hải Đăng 2.40s -19dB | Cây vú sữa. Cây có quả ngọt như sữa mẹ.
+326/359 Hải Đăng 2.10s -20dB | Cô bé. Rất thương mẹ, thông minh, can đảm.
+327/359 Hải Đăng 2.75s -20dB | Người mẹ. Bị ốm nặng, được con gái hết lòng chăm sóc.
+328/359 Hải Đăng 3.22s -18dB | Ông cụ. Ông Bụt hóa thành ông cụ, chỉ đường cho cô bé.
+329/359 Hải Đăng 3.65s -19dB | Thạch Sanh. Chàng trai mồ côi, sống dưới gốc đa, có tài võ nghệ.
+330/359 Hải Đăng 2.96s -19dB | Lý Thông. Kẻ bán rượu, kết nghĩa với Thạch Sanh để lợi dụng.
+331/359 Hải Đăng 2.32s -18dB | Công chúa. Con gái nhà vua, được Thạch Sanh cứu.
+332/359 Hải Đăng 2.38s -19dB | Chằn tinh. Con trăn khổng lồ hung dữ trong vùng.
+333/359 Hải Đăng 3.28s -18dB | Anh thợ đẽo cày. Dốc hết vốn mua gỗ về đẽo cày để bán.
+334/359 Hải Đăng 2.47s -19dB | Những người qua đường. Mỗi người góp một ý khác nhau.
+335/359 Hải Đăng 2.31s -18dB | Mèo. Nhanh nhẹn, khéo léo, bắt chuột rất giỏi.
+336/359 Hải Đăng 2.48s -18dB | Hổ. To khỏe nhưng vụng về, sau lại vô ơn.
+337/359 Hải Đăng 2.90s -20dB | Hạt lúa thần. Hạt lúa to tròn, biết tự lăn về nhà.
+338/359 Hải Đăng 2.46s -19dB | Người phụ nữ lười. Không chịu dọn nhà, lại nóng nảy.
+339/359 Hải Đăng 3.07s -19dB | Bà con nông dân. Ngày nay phải cấy, gặt rất vất vả.
+340/359 Hải Đăng 2.72s -18dB | Tích Chu. Cậu bé được bà thương nhất, nhưng mải chơi.
+341/359 Hải Đăng 3.18s -18dB | Bà của Tích Chu. Thương cháu, có gì ngon cũng để dành cho cháu.
+342/359 Hải Đăng 2.21s -20dB | Bà tiên. Chỉ cho Tích Chu cách đưa bà trở về.
+343/359 Hải Đăng 3.17s -19dB | Bà lão. Nghèo, sống một mình, sống bằng nghề mò cua bắt ốc.
+344/359 Hải Đăng 3.16s -19dB | Nàng tiên Ốc. Nàng tiên sống trong vỏ ốc, chăm chỉ giúp bà.
+345/359 Hải Đăng 3.04s -18dB | Con ốc xinh. Vỏ biêng biếc, bà lão thương không nỡ bán.
+346/359 Hải Đăng 2.11s -19dB | Quạ. Tô màu rất tỉ mỉ, cẩn thận cho bạn.
+347/359 Hải Đăng 2.44s -20dB | Công. Có bộ lông đẹp nhưng nóng vội, thích khoe.
+348/359 Hải Đăng 3.18s -18dB | Bà cụ ăn xin. Một vị thần hóa thành bà cụ để thử lòng người.
+349/359 Hải Đăng 2.86s -18dB | Mẹ con bà góa. Nghèo nhưng tốt bụng, giúp đỡ bà cụ.
+350/359 Hải Đăng 2.36s -20dB | Dân làng. Chỉ lo ăn chơi, xua đuổi bà cụ.
+351/359 Hải Đăng 2.62s -21dB | Bầy chuột. Sợ mèo, họp nhau tìm cách đối phó.
+352/359 Hải Đăng 1.42s -19dB | Con mèo. Bắt chuột rất giỏi.
+353/359 Hải Đăng 1.58s -18dB | Cô Mắt. Nhìn mọi thứ xung quanh.
+354/359 Hải Đăng 2.44s -19dB | Cậu Chân, cậu Tay. Đi lại, cầm nắm, làm lụng.
+355/359 Hải Đăng 2.62s -20dB | Bác Tai. Lắng nghe mọi chuyện, hiểu ra trước tiên.
+356/359 Hải Đăng 1.74s -18dB | Lão Miệng. Ăn để nuôi cả cơ thể.
+357/359 Hải Đăng 2.38s -18dB | Ông Bụt. Giúp con người dùng trí khôn lấy lại đất.
+358/359 Hải Đăng 2.64s -21dB | Ma quỷ. Chiếm đất, bắt người làm thuê, rất tham lam.
+359/359 Hải Đăng 2.67s -19dB | Người nông dân. Chăm chỉ làm ruộng, nghe lời Bụt dạy.
+Lần này: Hải Đăng 359, Ngọc Huyền 0.
