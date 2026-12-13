@@ -26,7 +26,7 @@ Nút **EN** ở góc trên hiện lời giải thích tiếng Anh ngắn ở m�
 | `style.css` | Giao diện riêng của trang. Màu và phông trỏ sang biến `--ttv-*` của bộ mẫu chung |
 | `CLAUDE.md` | Nội quy chung của các trang Trường Tiếng Việt Của Em (chép từ CVCEC/mau-chung) |
 | `assets/` | Hình Trâu Con chính thức (không vẽ lại, không kéo giãn) |
-| `audio/` | File ghi âm giọng Elio (thêm sau) |
+| `audio/` | Tệp giọng đọc (giọng tạm VieNeu-TTS từ 13-12-2026, hoặc bản thu người thật) |
 | `robots.txt` | Chặn công cụ AI thu thập dữ liệu và chặn Google đưa ảnh lên kết quả tìm kiếm |
 | `AM-THANH.md` | Danh sách câu cần ghi âm và tên file tương ứng |
 | `tools/am-thanh.mjs` | Tạo lại `AM-THANH.md` sau khi sửa truyện và thêm câu mới vào `giong-ai/can-doc.tsv`: `node tools/am-thanh.mjs` |
@@ -56,16 +56,16 @@ Nút **EN** ở góc trên hiện lời giải thích tiếng Anh ngắn ở m�
 - Màn chào dùng cảnh trời – mây – ruộng (`.ttv-canh`); màn đọc truyện và màn chơi dùng nền kem trơn (`data-ttv-nen="don-gian"`).
 - Lời truyện và chữ tập đọc dùng phông Andika (`--ttv-phong-tap-doc`).
 
-## Giọng đọc (giọng AI Kore của trường, hoặc bản thu giọng người thật)
+## Giọng đọc (giọng tạm VieNeu-TTS, hoặc bản thu giọng người thật)
 
-Từ 25-11-2026 mọi góc học dùng chung giọng Trâu Con **giọng AI Kore** (Google Gemini, miền Bắc). Robot `giong-ai/` (GitHub Actions) đọc các trang truyện trong `giong-ai/can-doc.tsv` và lưu vào `audio/` (tiến độ: `giong-ai/trang-thai.md`; trần 15 lượt gọi/ngày trong `giong-ai/chay.txt`). Muốn thay bằng bản thu người thật: đặt tệp đúng tên đè lên tệp AI; robot không ghi đè tệp đã có.
+Từ 13-12-2026 (CVCEC duyệt) tệp giọng là giọng tạm **VieNeu-TTS** (gói `vieneu` 3.8.7, Apache-2.0), thay giọng AI Elio/Kore (Google Gemini) cũ: mọi câu (mở đầu `tNN-mo-dau`, tên truyện, lời truyện từng trang, thẻ nhân vật, chen vào trang `tNN-pKK-tc`, thông điệp) đọc bằng giọng Trâu Con, giọng nam **Hải Đăng** (CVCEC 13-12-2026) (bảng `giong-ai/giong.tsv`, luật ở `tools/phan_giong.py`); tạm dùng tới khi có giọng người thu. Robot `giong-ai/` (GitHub Actions, `tools/giong_vieneu.py`, không cần khoá API) đọc mọi câu trong `giong-ai/can-doc.tsv` và lưu vào `audio/` (tiến độ: `giong-ai/trang-thai.md`). Muốn thay bằng bản thu người thật: đặt tệp đúng tên đè lên tệp AI và xoá dòng của tệp trong `giong-ai/vieneu.tsv` (hoặc ghi vào `giong-ai/bo.txt`); robot không ghi đè tệp mà sổ chưa ghi.
 
 ### Ngoại lệ tạm thời: vẫn giữ giọng máy (speechSynthesis)
 
 Nội quy chung (`CLAUDE.md`, quy tắc 7) yêu cầu chỉ dùng tệp giọng chuẩn của trường, không dùng giọng máy của thiết bị. Riêng trang này **tạm thời** vẫn giữ giọng máy làm phương án dự phòng, vì:
 
 - Đọc to là phần chính của truyện: các bạn nhỏ đang tập đọc cần nghe lời truyện. Bỏ giọng máy khi chưa có đủ tệp ghi âm thì nút “Nghe đọc” sẽ không đọc được gì.
-- Robot đang tạo dần 290 tệp trong `audio/`; trang nào chưa có tệp thì vẫn cần giọng máy.
+- Robot tạo 442 tệp trong `audio/`; trang nào chưa có tệp (hoặc câu mới) thì vẫn cần giọng máy.
 
 Cách nút đọc to đang chạy (trong `app.js`, hàm `speak`; từ 17-11-2026 đi qua bộ mẫu `TTV.phat({ tep, chu })`, trang không gọi speechSynthesis trực tiếp):
 
@@ -86,14 +86,14 @@ Cách nút đọc to đang chạy (trong `app.js`, hàm `speak`; từ 17-11-2026
 - Mỗi thẻ nhân vật (phần 1) có nút loa 48px: đọc "Tên. Lời giới thiệu." – phát `audio/tNN-nvK.mp3` nếu có, chưa có thì bộ mẫu đọc bằng giọng máy qua `TTV.phat({ tep, chu })`.
 - Phần Đọc truyện có nút **Nghe cả truyện**: Trâu Con đọc tên truyện rồi lần lượt từng trang, tự lật trang, tô sáng đoạn đang đọc và cuộn tới đó. Bấm lại để **Tạm dừng** / **Tiếp tục**; người học tự lật trang hoặc rời phần này thì dừng. Chỉ bắt đầu khi người học bấm.
 - Nút **Đọc chậm**: tệp giọng phát `playbackRate` 0,8 giữ cao độ (`preservesPitch`); trang chưa có tệp thì giọng máy đọc với `toc` 0,62 qua `TTV.phat({ chu }, { toc })`. Tốc độ chỉ nhớ trong lúc mở trang (không thêm khoá localStorage).
-- Câu mới cần thu âm (152 câu: 30 lời mở đầu `tNN-mo-dau`, 99 thẻ nhân vật `tNN-nvK`, 23 lời Trâu Con chen vào `tNN-pKK-tc`) đã có trong `AM-THANH.md` và cuối `giong-ai/can-doc.tsv`; robot giong-ai tạo dần.
+- Câu mới cần thu âm (152 câu: 30 lời mở đầu `tNN-mo-dau`, 99 thẻ nhân vật `tNN-nvK`, 23 lời Trâu Con chen vào `tNN-pKK-tc`) đã có trong `AM-THANH.md` và cuối `giong-ai/can-doc.tsv`; từ 13-12-2026 robot VieNeu tạo (giọng Trâu Con Hải Đăng).
 
 ## Video kể chuyện 2D (thí điểm 04-12-2026; đủ 30 truyện từ 05-12-2026)
 
 - Thí điểm 04-12-2026: Ngày 18, 19, 23. CVCEC đồng ý ngày 05-12-2026 làm cho mọi truyện: nay đủ 30 truyện (Ngày 1–30), phụ đề tiếng Anh ở `tools/video/en/t01.json` … `t30.json` (dịch sát lời truyện, giữ tên riêng tiếng Việt; CVCEC soát lại trước khi công bố rộng).
 - Trang truyện có nút **Xem video kể chuyện** (phần Nhân vật và phần Đọc truyện) chỉ khi truyện có trong `video/danh-sach.js`. Video mở trong khung trên trang, không tự phát, không có nút tải về; phụ đề tiếng Việt nằm trong hình, phụ đề tiếng Anh là track `.en.vtt` (bật sẵn ở chế độ English).
 - Hình: cảnh 2D của chính truyện (`art.js`) trên nền trời – mây – đồi như banner; Trâu Con là ảnh PNG chính thức (chỉ dịch chuyển, phóng đều, xoay nhẹ). Tiếng: tệp giọng có sẵn trong `audio/` (tên truyện, các trang, thông điệp); nhạc nền tổng hợp bằng mã trong công cụ (ngũ cung, đàn tranh, sáo, mõ), ghi "Nhạc: CVCEC tự soạn" ở màn kết. Không dùng giọng máy.
-- Lời Trâu Con (mở đầu, chen vào) và thẻ nhân vật chưa có tệp giọng: video hiện lời chen vào bằng chữ, chưa có đoạn mở đầu và đoạn nhân vật. Có tệp rồi thì dựng lại, công cụ tự chèn. (CVCEC duyệt 152 câu này ngày 05-12-2026; lần chạy robot đầu tiên dừng vì tài khoản Gemini hết tiền trả trước – lỗi 402 trong `giong-ai/loi.tsv` – nên cả 30 video còn chờ các tệp đó.)
+- Lời Trâu Con (mở đầu, chen vào) và thẻ nhân vật chưa có tệp giọng: video hiện lời chen vào bằng chữ, chưa có đoạn mở đầu và đoạn nhân vật. Có tệp rồi thì dựng lại, công cụ tự chèn. (CVCEC duyệt 152 câu này ngày 05-12-2026; lần chạy robot Gemini đầu tiên dừng vì hết tiền trả trước; từ 13-12-2026 robot VieNeu tạo các tệp này. 30 video hiện có vẫn mang giọng Elio ghi sẵn, chưa dựng lại – CVCEC quyết khi nào dựng.)
 
 ### Dựng thêm hoặc dựng lại
 

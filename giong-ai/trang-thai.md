@@ -1,8 +1,9 @@
-# Giọng đọc AI – trạng thái (Truyện cổ tích)
+# Giọng đọc – trạng thái (Truyện cổ tích)
 
-- Lần chạy gần nhất: 2026-12-13 08:32 UTC
-- Mô hình: (chưa gọi được) · giọng Kore · miền Bắc
-- Đã có tiếng: **290 / 442** câu (lần này thêm 0, dùng 15 lượt gọi)
-- Câu Whisper nghe hơi khác chữ (cần nghe kỹ, xem kiem-tra.tsv): 16
-- Câu bỏ qua theo yêu cầu (bo.txt): 0 · câu lỗi: 20
-- Ghi chú: Dừng vì đủ thời gian / số lượt của lần chạy này – lần sau làm tiếp.
+- Giọng: VieNeu-TTS v3 Turbo (gói vieneu 3.8.7, CPU/ONNX) · CVCEC duyệt 13-12-2026 · Hải Đăng cho lời Trâu Con, Ngọc Huyền cho bài; tạm dùng tới khi có giọng người thu
+- Lần chạy gần nhất: 2026-12-13 18:33 UTC
+- Đã có tiếng VieNeu: **442 / 442** câu (Hải Đăng 442, Ngọc Huyền 0); lần này thêm/thay 359
+- Câu không đọc bằng VieNeu: bo.txt 0
+- Tệp có sẵn chưa ghi sổ (giữ nguyên, không ghi đè): 0
+- Tệp cần nghe kỹ (vieneu-kiem-tra.tsv): 0
+- Ghi chú: Đã tạo xong mọi câu.

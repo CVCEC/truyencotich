@@ -115,7 +115,7 @@
   }
   const sfx = { ok: () => tone([660, 880]), bad: () => tone([240, 190], 0.2, 'triangle'), flip: () => tone([420, 560], 0.07, 'triangle', 0.05, 0.08), win: () => tone([523, 659, 784, 1047], 0.2, 'sine', 0.12), pop: () => tone([720, 960], 0.08, 'sine', 0.06, 0.12) };
 
-  /* ── đọc to: ưu tiên file ghi âm (giọng Elio) trong audio/, chưa có thì giọng tiếng Việt của máy (ngoại lệ tạm thời của kho này).
+  /* ── đọc to: ưu tiên file ghi âm (giọng VieNeu tạm hoặc bản thu người thật) trong audio/, chưa có thì giọng tiếng Việt của máy (ngoại lệ tạm thời của kho này).
         Từ 17-11-2026 đi qua bộ mẫu: TTV.phat({ tep, chu }) phát tệp, tệp lỗi thì bộ mẫu đọc "chu" bằng giọng máy.
         Trang không gọi speechSynthesis trực tiếp; dừng đọc bằng TTV.giong.dung(). Lời đọc luôn là tiếng Việt. ── */
   let player = null;
