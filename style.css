@@ -410,6 +410,26 @@ body { overflow-x: clip; }
 .ct-bn .bar { background: var(--ttv-the); }
 @media (max-width: 760px) { .ct-bn .lead { font-size: 1.05rem; } .ct-bn .bar { background: var(--paper-2); } }
 
+/* Banner ảnh Trâu Con (CVCEC duyệt 14-12-2026): section có data-ttv-banner="truyen-co-tich", bộ mẫu chèn
+   img.ttv-banner-anh và lớp ttv-co-banner. Ảnh ở trên (bo góc), tên góc + phụ đề + nút nằm trên thẻ trắng đè nhẹ
+   mép dưới ảnh; tranh SVG và ảnh Trâu Con nhỏ ẩn đi (vẫn hiện nếu ảnh không tải được). */
+.bn2d.ttv-co-banner { display: flex; flex-direction: column; align-items: stretch; min-height: 0; overflow: visible;
+  background: none; border: 0; border-radius: 0; }
+.bn2d.ttv-co-banner > .ttv-banner-anh { order: 0; border-radius: 28px; border: 2px solid var(--ttv-vien); box-sizing: border-box; }
+.bn2d.ttv-co-banner > .bn2d-tranh { display: none; }
+.bn2d.ttv-co-banner > .bn2d-chu {
+  order: 1; width: auto; min-width: min(420px, calc(100% - 32px)); max-width: min(760px, calc(100% - 32px));
+  margin: -40px auto 0; padding: 18px 28px 20px; text-align: center; background: var(--ttv-the); border: 0;
+  border-radius: var(--ttv-bo-goc); box-shadow: 0 6px 18px rgba(0, 48, 96, .12);
+}
+.bn2d.ttv-co-banner .bn2d-chu h1, .bn2d.ttv-co-banner .bn2d-chu .bn-phu, .bn2d.ttv-co-banner .bn2d-chu .bn-nhan-nho { text-shadow: none; }
+.ct-bn.ttv-co-banner .row, .ct-bn.ttv-co-banner .progress { justify-content: center; }
+.ct-bn.ttv-co-banner .bar { background: var(--paper-2); }
+@media (max-width: 640px) {
+  .bn2d.ttv-co-banner > .ttv-banner-anh { border-radius: 18px; }
+  .bn2d.ttv-co-banner > .bn2d-chu { width: calc(100% - 24px); min-width: 0; max-width: none; margin-top: -20px; padding: 12px 16px 14px; border-radius: 18px; }
+}
+
 /* ── Loa thẻ nhân vật, Nghe cả truyện, video kể chuyện (CVCEC 04-12-2026) ── */
 .char { position: relative; }
 .nv-loa { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; min-width: 48px; border-radius: 50%; border: 2px solid var(--ttv-goc-dam); background: var(--card); color: var(--ttv-goc-dam); padding: 0; margin-top: auto; cursor: pointer; box-shadow: 0 3px 0 var(--line); }
